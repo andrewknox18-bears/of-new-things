@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Of New Things</title>
-<meta name="description" content="AI isn't taking most people's jobs. It's taking the first one. An essay on AI, the career ladder, and what comes next, with the evidence, the best case against it, and a model you can run yourself. By Andrew Knox.">
+<meta name="description" content="The first job is disappearing, and it's only the first sign. An essay on AI, work and what follows for money, purpose and politics, with the best case against it and a model you can run yourself. By Andrew Knox.">
 <meta name="author" content="Andrew Knox">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Of New Things">
@@ -349,6 +349,17 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .essay li{margin:6px 0}
 .essay table{width:100%}
 .mast .sub{font-style:italic}
+.essay{padding-top:4px}
+.deeper-body p{font-size:.94em}
+.lay{margin:14px 0 6px}
+.lay-row{display:grid;grid-template-columns:172px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.lay-row .who{font-size:16px;line-height:1.25}
+.lay-row .who span{display:block;font-family:var(--mono);font-size:11.5px;color:var(--mute)}
+.lay-row .bar{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12.5px;line-height:1.35}
+.lay-row .bar i{flex:none;display:block;height:16px;background:var(--red);border-radius:0 3px 3px 0}
+.lay-row .bar em{font-style:normal;min-width:0}
+.lay-row.part .bar i{background:none;border:1.5px dashed var(--red)}
+@media (max-width:600px){.lay-row{grid-template-columns:112px minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -359,81 +370,145 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 12 minutes to read</span>
+    <span>About 13 minutes to read · 18 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
-    <cite>Leo XIII, <a href="https://www.vatican.va/holy_father/leo_xiii/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum_en.html"><i>Rerum Novarum</i></a> ("Of New Things"), 1891, the letter that answered the first industrial revolution</cite>
+    <cite>Leo XIII, <a href="https://www.vatican.va/holy_father/leo_xiii/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum_en.html"><i>Rerum Novarum</i></a> ("Of New Things"), 1891, written as factories remade the world</cite>
   </blockquote>
 </header>
-<div class="col essay"><p>I'm 23. Over the past six months I built an AI system for a hedge fund that does a real share of what its junior analysts used to spend their days on: the research, the monitoring, the first drafts. It does it faster, and in a lot of cases, better. I don't have a computer science degree. I built it by telling AI what to build.</p>
-<p>That's when I stopped reading about this as news and started reading it as my generation's problem.</p>
-<p>Last month I wrote <strong><a href="https://andrewknox18-bears.github.io/signs-of-the-times/">an open letter to Santa Clara University</a></strong>, where I just graduated, about what this means for the value of a degree. It circulated among students and faculty, and one professor encouraged me to take a shorter version to a wider audience. This is that version.</p>
-<p>You shouldn't take my word for any of this, and you don't have to. Every number below links to its source. There's a model at the bottom you can run with your own assumptions. And there's a section on how I might be wrong, with dates, so you can check me later.</p>
-<p>I'm not selling anything. I'm writing this because if you're a parent, a manager, or anyone mid-career, this is about the people coming up behind you. And it's moving faster than the numbers you usually watch.</p>
-
+<div class="col essay"><p>History doesn't repeat itself, <em>but it often rhymes.</em> I've been obsessed with it for as long as I can remember, mostly the stretches where the rules people lived by got rewritten. The printing press. The factory. The two world wars. <strong>The people living through those moments rarely saw them clearly.</strong> They saw a bad year, or a strange season, or a job that didn't call back.</p>
+<p>There's a line people like to credit to Lenin, though <a href="https://quoteinvestigator.com/2020/07/13/decades-weeks/">nobody has found him saying it</a>: there are decades where nothing happens, and weeks where decades happen.</p>
+<p>Most Americans alive today have only really known the first kind. Even the big disruptions gave people room. They took years, sometimes decades, and they were scattered. One region's mills closed while another's opened. One country industrialized while its neighbor kept farming. There was usually somewhere else to go, and time to get there. <strong>This time is different.</strong> It's arriving everywhere at once, in every office with an internet connection, and it's moving faster than schools, laws or careers know how to move.</p>
+<p>I first tried ChatGPT the week it came out, in November 2022, as a college freshman. It was clumsy and it made things up. That feels like a decade ago. It was <em>just four years.</em></p>
+<p>I'm 23 now. Over the past six months I built an AI system for a hedge fund that does a real share of what junior analysts used to spend their days on: the research, the monitoring, the first drafts. I studied economics and history. I don't have a computer science degree. I built it by telling AI what to build. <strong>If I can do that, so can every firm with a budget and a reason to try.</strong></p>
+<p>Which is when it got personal. The work I'd automated was the kind of job I once planned to apply for. It's the kind my friends <em>are</em> applying for.</p>
+<p>Here's what I've come to believe. <strong>The first job is disappearing, and that isn't the whole story. It's the first sign.</strong> What scares me isn't only what's coming. It's how small our picture of it is.</p>
+<p>Last month I wrote <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">an open letter to Santa Clara University</a>, where I just graduated, about what this does to the value of a degree. One professor encouraged me to take a shorter version to a wider audience. This is the version for everyone else.</p>
+<p>You shouldn't take my word for any of it. The key numbers link to their sources. There's a model at the bottom you can run with your own assumptions, and a section on how I might be wrong, with dates, so you can check me later. If you only have ten minutes, read straight through and skip the drawers. If you want the evidence, open them.</p>
+<p>I'm not selling anything. I just think this should be a dinner-table conversation <em>before</em> it's an emergency.</p>
 </div>
 <div class="col essay"><h2>The short version</h2>
 <ol>
-<li>AI can now do much of the work new graduates get hired to do.</li>
-<li>So firms are hiring fewer of them. Not firing. Just not hiring.</li>
-<li>That's a problem bigger than one class of graduates, because the entry-level job is where people learn the judgment that makes them worth hiring later. Seniors are made out of juniors.</li>
+<li><strong>What's happening:</strong> AI can now do much of the work people used to start their careers on. It began with companies not hiring. In 2026, more of them started cutting.</li>
+<li><strong>Why it won't stop on its own:</strong> any company that holds back loses to one that doesn't, and the technology is improving faster than most people realize.</li>
+<li><strong>What follows:</strong> a first job isn't only a paycheck. It's how people earn money, learn judgment, and feel needed. Pull that out and it reaches the economy, then families, then politics.</li>
+<li><strong>What I'm not saying:</strong> that the world is ending, or that I know the timing. I'm saying the range of what could happen is much wider than what most of us are picturing.</li>
 </ol>
-<p>None of this shows up in the unemployment rate yet. That's the point. Unemployment counts people who lose jobs. It doesn't count jobs that were never posted.</p>
-
 </div>
-<div class="col essay"><h2>What I've seen from the inside</h2>
-<p>I've worked at a law firm, a commercial real estate firm and a hedge fund. Short stints, entry-level, the bottom of the org chart. Which is exactly the view that matters here.</p>
-<p>At the law firm, the junior work was reviewing depositions, running background checks, and redacting personal information from enormous stacks of documents, page by page. The paralegals I worked next to spent their days organizing case files, pulling quotes and building trial binders. Almost all of it happened at a keyboard. Almost all of it is work AI can now do.</p>
-<p>At the real estate firm, my end-of-summer project was to take a small strip mall, break down the rent roll, build the financial model in Excel, research the local demographics, and turn it into a presentation. A junior analyst might spend a full day or a full week on a deal like that. Every step of it, the model, the research, the deck, the memo, is now something AI can draft.</p>
-<p>People push back with "you still need a human to check it." Sure. But the bar isn't perfection. The bar is a tired 23-year-old at 11 p.m., who also makes mistakes. Once the machine's error rate is lower than the junior's, the math changes, and firms can do math.</p>
-<p>None of this is a forecast about robots. It's a description of what entry-level white-collar work actually is: reading, summarizing, organizing and building first drafts on a computer. That's the exact list of things AI got good at first.</p>
-
-</div>
-<div class="col essay"><h2>The trunk, and the branches</h2>
-<p>The argument rests on one claim: <strong>AI is making the work juniors used to learn on cheap, so the career ladder is thinning from the bottom.</strong> I don't think you should believe that because of any single study. So here are six independent ways of looking at it. Each one reaches the same place on its own.</p>
-<h3>1. The job market: hiring, not firing</h3>
+<div class="col essay"><h2>1. What's happening</h2>
+<p>I've had summer jobs at a law firm and a commercial real estate firm, and I've spent the past six months building software for a hedge fund. I've mostly seen offices from the bottom of the org chart. That's the view that matters here.</p>
+<p>At the law firm, the junior work was reviewing depositions, running background checks, and redacting personal information from enormous stacks of documents, page by page. The paralegals next to me organized case files, pulled quotes, built trial binders, and sat on the phone with hospitals and courts chasing records. At the real estate firm, my end-of-summer project was one small strip mall: break down the rent roll, build the model in Excel, research the neighborhood, turn it into a presentation. An analyst might spend a day on that, or a week.</p>
+<p>Almost all of it happened at a keyboard. <strong>Almost all of it is work AI can now at least draft.</strong></p>
+<p>People push back with "you still need a human to check it." Sure. But the bar isn't perfection. The bar is a tired 23-year-old at 9 p.m., who also makes mistakes. Once the machine's error rate is lower than the junior's, the math changes. And firms can do math.</p>
+<p><strong>You can already see it at the bottom of the ladder.</strong></p>
 <ul>
-<li>Entry-level job postings fell <strong><a href="https://hiringlab.indeed.com/2026/07/23/the-labor-market-is-tilting-toward-seniority/">7.5% in a year</a></strong> while senior postings rose <strong>14.7%</strong> (Indeed). Firms still want people. They want experienced ones.</li>
-<li>New-grad hiring at the 12 biggest tech firms is down <strong><a href="https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026">65% from 2019</a></strong>. Engineering hiring overall is down only 11%. (2019 was a hiring boom, which exaggerates the drop, but not the gap.)</li>
-<li>Stanford economists using payroll data from millions of workers find employment of 22-to-25-year-olds in AI-exposed jobs is <strong><a href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/">19% below</a></strong> where it would otherwise be. Older workers in the same jobs are fine. The authors call these "canaries in the coal mine."</li>
-<li><strong><a href="https://www.newyorkfed.org/research/college-labor-market">42.5%</a></strong> of recent college graduates are working jobs that don't require a degree (NY Fed). Recent computer science grads had <strong>7.0%</strong> unemployment; computer engineering, <strong>7.8%</strong>. Those were supposed to be the safe majors.</li>
+<li>Since January 2025, senior job postings are up <a href="https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/">19%</a>. Entry-level postings are <em>down</em> about 4%. Companies still want people. They want people somebody else already trained.</li>
+<li>In the jobs most exposed to AI, entry-level roles went from <a href="https://keyt.com/stacker-jobs/2026/11/18/employers-are-posting-more-professional-jobs-but-hiring-fewer-people/">29% of postings in 2021 to 10% in 2026</a>.</li>
+<li>A year after graduating, <a href="https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/">half of the class of 2025</a> was working a job that doesn't need a degree. For most of the past decade, that number was under 40%.</li>
 </ul>
-<p>What this looks like on the ground: friends of mine, smart people with good networks, applying to hundreds of jobs and hearing back from a handful. Six months after graduation, some are still looking. And there's a new layer: students now use AI to write and send applications, and firms use AI to decide which ones a human ever sees. The application got easier. Getting read by a person got harder. The ones who landed jobs mostly had someone on the inside, which tells you what still works when the front door gets automated.</p>
-<h3>2. Firm incentives: why companies can't hold back</h3>
-<p>It's tempting to think firms will see the problem and restrain themselves. Economists Brett Hemenway Falk and Gerry Tsoukalas show why they won't. In <strong><a href="https://arxiv.org/abs/2603.20617">their model</a></strong>, each firm keeps the full savings from automating a job, while the lost spending of the displaced worker is spread across every firm. So automating is every company's best move no matter what its competitors do, even when everyone can see it hurting the industry. More competition makes it worse, not better.</p>
-<p>You can see the result in the numbers. From 2022 to 2025, <strong><a href="https://www.drorpoleg.com/charts/big-tech-revenue-drivers-2022-2025/">94% of Big Tech's revenue growth</a></strong> came from more revenue per employee, not more employees. Meta grew revenue 72% with 11% fewer people.</p>
-<p>And you can see it in what CEOs write down. Shopify's CEO told his teams that before asking for headcount, they must <strong><a href="https://techcrunch.com/2025/04/07/shopify-ceo-tells-teams-to-consider-using-ai-before-growing-headcount">show why AI can't do the job</a></strong>. The share of CEOs planning to cut junior roles <strong><a href="https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608">jumped from 17% to 43%</a></strong> in a year. Even the hiring process is changing: employers are starting to test whether a candidate can tear apart an AI-written answer, not whether they can produce one.</p>
-<p>Some industries will cut later, not less. Law firms bill by the hour, and junior hours are where the profit is, so they have every reason to keep juniors busy and little reason to tell clients the work got faster. That delays the cut. It doesn't cancel it. The cheapest move isn't firing anyone. It's shrinking the next incoming class.</p>
-<h3>3. Capital vs. labor: where the money goes</h3>
-<p>Last quarter, business output grew <strong><a href="https://www.bls.gov/news.release/archives/prod2_12082026.htm">4.9% while hours worked didn't grow at all</a></strong>. The share of what businesses produce that goes to workers hit <strong>52.7%</strong>, the lowest since records began in 1947.</p>
-<p>Meanwhile Microsoft, Alphabet, Amazon and Meta spent <strong>more than $200 billion on capital in a single quarter</strong>, roughly double a year earlier, mostly on AI. Companies don't spend like that on a fad. They spend like that on a replacement.</p>
-<h3>4. What AI can actually do</h3>
-<p>The length of task an AI can finish on its own has been <strong><a href="https://metr.org/blog/2026-01-29-time-horizon-1-1/">doubling about every seven months</a></strong>, according to METR, an independent research group. Earlier this year, AI passed people on <strong><a href="https://openai.com/index/introducing-gpt-5-5/">the standard test of operating ordinary office software</a></strong>: clicking, typing, filling in spreadsheets.</p>
-<p>To be fair about the limits: on long, messy, real-world tasks, the kind that take a person an hour and a half, the best model tested in June finished only <strong><a href="https://arxiv.org/abs/2606.29537">about one in five</a></strong> outright. Passing the test is not doing the job. But a year ago this conversation was about chatbots. The gap between passing the test and doing the job is where the next two years get decided, and it's closing in one direction.</p>
-<p>For a look at where this could be heading, take the companies building it. In October, Anthropic had <strong><a href="https://www.anthropic.com/institute/scaling-agents">about 43,000 AI agents running at once</a></strong> on its main internal platform, next to about 5,300 employees. The agents aren't magic. One team of them buried itself in paperwork, asking another agent for permission 61,435 times in a single day. AI reinvented the office, including the worst parts.</p>
-<p>Three cautions. This is a company describing its own product. (I also used that product, Claude, to help draft this essay and build the model below.) Anthropic says the volume of messages and code "almost certainly overstates" the real productivity gain. And its headcount kept growing on trend, so this is not a story about agents replacing the staff. What it does show is how fast the amount of work handed to AI can grow once a company is set up for it.</p>
-<h3>5. History: this has happened before, just slower</h3>
-<p>When ATMs spread, <strong><a href="https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm">bank-teller jobs didn't fall</a></strong>. Cheaper branches meant more branches, and tellers moved into sales and service. That's the best argument against me, and it's real. But the same story shows where it breaks: teller jobs did fall in the 2010s, once technology took over the whole transaction instead of part of it. Tools that do part of a job tend to grow it. Tools that do the whole task shrink it. AI is crossing that line on entry-level desk work.</p>
-<p>The other lesson from history is about who pays. Around 1790, roughly nine in ten Americans farmed. Today it's under 2%. That worked out, eventually, over a century and a half, spread across generations. "It worked out" usually means it worked out for someone's grandchildren. The question now is what happens when a shift that size gets compressed into one working life.</p>
-<h3>6. What a degree is worth</h3>
-<p>Here's the mechanism that ties it together. AI learns from what's been written down: textbooks, documentation, everything a new graduate brings to their first job. It's much worse at what experienced people carry around in their heads: judgment, context, knowing when something is off. So AI substitutes for the new grad and complements the 45-year-old.</p>
-<p>That's why the first rung goes first. And it's why this isn't just a problem for 22-year-olds. </p>
-<p>Jensen Huang, who runs Nvidia and sells the chips all of this runs on, <strong><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-advises-against-learning-to-code-leave-it-up-to-ai">told a summit in Dubai in 2024</a></strong> that kids no longer need to learn to code. "Everybody in the world is now a programmer," he said. What matters now is knowing a field: biology, teaching, manufacturing, farming. I'm living proof of the first half. But the second half raises a question he didn't answer. Where does anyone get that expertise, if the job where you used to pick it up is gone?</p>
-<p><strong>Seniors are made out of juniors.</strong> Law, accounting, consulting, finance and engineering all run on apprenticeship. A firm that stops hiring juniors saves money now. An industry that does it runs out of experienced people in ten years.</p>
-
+<p>What that looks like up close: smart friends of mine sending out hundreds of applications and hearing back from a handful. Students use AI to write the applications. Firms use AI to decide which ones a person ever sees. Applying got easier. <em>Getting read by a human got harder.</em> Most of the people I know who landed something had someone on the inside.</p>
+<p>It started with hiring, because the cheapest way to shrink a team is to not post the job. Nobody gets fired. Nobody writes a story about it. Unemployment counts people who are looking for work. <strong>It doesn't count the job that was never posted.</strong></p>
+<p>Then, in 2026, more companies started saying it out loud. Through November, U.S. employers named AI as a reason for <a href="https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf">142,393 announced job cuts</a>. Over the same months of 2025, it was 54,694.</p>
+<figure class="fig" id="layoffs">
+<p class="fig-title">The year companies said it out loud</p>
+<p class="fig-sub">Job cuts announced in 2026 that the company itself linked to AI, by share of workforce</p>
+<div class="lay">
+<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Block</a><span>Payments · Feb</span></div><div class="bar"><i style="width:50.0%"></i><em>~40% · ~4,000 jobs</em></div></div>
+<div class="lay-row part"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Kroger</a><span>Grocery · Oct</span></div><div class="bar"><i style="width:46.25%"></i><em>~37% of corporate staff · ~3,000</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">WiseTech</a><span>Logistics software · Feb</span></div><div class="bar"><i style="width:37.5%"></i><em>~30% · ~2,000</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">PayPal</a><span>Finance · May</span></div><div class="bar"><i style="width:25.0%"></i><em>~20% · ~4,500, over 2–3 years</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Cloudflare</a><span>Tech · May</span></div><div class="bar"><i style="width:25.0%"></i><em>~20% · ~1,100</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Snap</a><span>Tech · Apr</span></div><div class="bar"><i style="width:20.0%"></i><em>~16% · ~1,000</em></div></div>
+<div class="lay-row part"><div class="who"><a href="https://thenextweb.com/news/standard-chartered-ai-7800-back-office-jobs-2030">Standard Chartered</a><span>Banking · May</span></div><div class="bar"><i style="width:18.75%"></i><em>15%+ of back-office roles · 7,000+ by 2030</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Coinbase</a><span>Crypto · May</span></div><div class="bar"><i style="width:17.5%"></i><em>14% · ~700</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Oracle</a><span>Tech · year to June</span></div><div class="bar"><i style="width:16.25%"></i><em>~13% · ~21,000</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Meta</a><span>Tech · May</span></div><div class="bar"><i style="width:12.5%"></i><em>~10% · ~8,000</em></div></div>
+<div class="lay-row part"><div class="who"><a href="https://www.legalcheek.com/2026/02/baker-mckenzie-to-cut-business-services-roles-as-ai-use-grows/">Baker McKenzie</a><span>Law · Feb</span></div><div class="bar"><i style="width:12.5%"></i><em>under 10% of business staff · ~600 (press estimate)</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Commerzbank</a><span>Banking · May</span></div><div class="bar"><i style="width:10.0%"></i><em>~8% · ~3,000</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Visa</a><span>Finance · Jul</span></div><div class="bar"><i style="width:8.75%"></i><em>~7% · ~2,600</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Barclays</a><span>Banking · Oct</span></div><div class="bar"><i style="width:6.25%"></i><em>~5% · ~5,000</em></div></div>
+<div class="lay-row"><div class="who"><a href="https://qz.com/american-express-job-cuts-ai-restructuring-workforce-102326">American Express</a><span>Finance · Oct</span></div><div class="bar"><i style="width:6.25%"></i><em>5% · ~3,500</em></div></div>
 </div>
-<div class="col essay"><h2>Where I might be wrong</h2>
-<p>I'd be doing you a disservice if I only gave you my side, so here's the other one at full strength.</p>
+<figcaption>Solid bars: share of the whole company. Dashed bars: share of one part of it, so don't compare the two directly. This is a selection, not a full count, and most of these companies gave AI as one reason among several. Some may be using it as cover for cuts they wanted anyway. Total announced U.S. job cuts, for all reasons, are actually down 41% this year. Company names link to the source.</figcaption>
+</figure>
+
+<details class="deeper">
+<summary>Go deeper: more evidence, and how solid it is</summary>
+<div class="deeper-body">
+<p><strong>Payroll data.</strong> Stanford economists, using payroll records from ADP, find employment of 22-to-25-year-olds in AI-exposed jobs is <a href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/">19% below</a> where it would be if it had kept pace with less-exposed jobs. Older workers in the same jobs show no comparable gap. They call these young workers "canaries in the coal mine." In November, employment for that age group in the most exposed jobs was <a href="https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2">down 4.2% from a year earlier</a>, against 1.3% in the least exposed.</p>
+<p><strong>A second look, with a smaller answer.</strong> A December paper ran a similar test on <a href="https://arxiv.org/pdf/2612.08082">government survey data</a>. It found the same direction but only about half the size, and it doesn't prove AI is the cause. Neither does Stanford's. I'd treat the direction as solid and the exact size as unsettled.</p>
+<p><strong>Big tech.</strong> New-grad hiring at 12 of the biggest tech firms is down <a href="https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026">65% from 2019</a>, while engineering hiring overall is down 11%. 2019 was a boom year, which exaggerates the drop but not the gap.</p>
+<p><strong>The "safe" majors.</strong> <a href="https://www.newyorkfed.org/research/college-labor-market">42.5%</a> of all recent graduates work jobs that don't need a degree. Recent computer science grads had 7.0% unemployment. Computer engineering, 7.8%.</p>
+</div>
+</details>
+</div>
+<div class="col essay"><h2>2. Why it won't stop on its own</h2>
+<p>It's tempting to think companies will see the problem and hold back. Two economists, Brett Hemenway Falk and Gerry Tsoukalas, <a href="https://arxiv.org/abs/2603.20617">worked out why they won't</a>. When a company automates a job, it keeps all the savings. The lost spending from the person who used to have that job gets spread across every company in the economy. So automating is each company's best move <em>even when everyone can see where it leads.</em> More competition makes it worse, not better.</p>
+<p>You can watch it happen. Last quarter, Meta's revenue grew <a href="https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm">26% while its headcount fell 15%</a>. Shopify's CEO told his teams that before they ask for another person, they have to <a href="https://techcrunch.com/2025/04/07/shopify-ceo-tells-teams-to-consider-using-ai-before-growing-headcount">show why AI can't do the job</a>. The share of CEOs planning to cut junior roles <a href="https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608">went from 17% to 43%</a> in a year.</p>
+<p><strong>The other reason is the technology itself.</strong> This is where I think most people's picture is furthest out of date.</p>
+<p>There's a test called the Remote Labor Index. It takes 240 real freelance projects that real clients paid real professionals to do, hands them to AI, and asks whether the result is at least as good. The average project took a person about 29 hours. In October 2025, the best AI passed 2.5% of them. <em>Thirteen months later, the best one passed <a href="https://labs.scale.com/leaderboard/rli">41%</a>.</em></p>
+<p>METR, an independent research group, measures how long a task AI can finish on its own. In May 2024 the answer was about seven minutes. As of November it's <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">about 40 hours</a>, a full work week, at a coin-flip success rate. It has been doubling roughly every three and a half months.</p>
+<p>Neither test is the same as doing a job. Passing 41% means failing 59%, and you couldn't leave a coworker like that alone. But think about that strip mall, the one that takes a junior analyst a day or a week. <strong>It's now inside the range of what these systems attempt.</strong> And look at where they're strongest: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. <em>The gap is closing from the bottom up.</em></p>
+<p>Desks come first because the work is already on a screen. Hands are harder. Tesla still hasn't shown its newest Optimus robot, <a href="https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html">eight months past its own deadline</a>, so anyone telling you the plumbers are next is guessing. But I think that work is later in line, not out of it. When people see a humanoid robot do a full shift at a real job, a lot of them will update their picture overnight.</p>
+<details class="deeper">
+<summary>Go deeper: how much to trust the capability numbers</summary>
+<div class="deeper-body">
+<p><strong>The 40-hour figure is rough.</strong> METR's plausible range for one of the two top models runs from 13 hours to more than 2,600. Its tasks lean toward software, not real estate. And it finds AI still trails top experts on work that takes judgment. Even the low end is longer than a junior's workday.</p>
+<p><strong>The 41% is one model.</strong> The next best scored about 21%. The projects are mostly things like design, 3D modeling, video, data and web work, so it isn't a map of every office job. Half of them took a person under 12 hours.</p>
+<p><strong>The view from inside an AI company.</strong> In October, Anthropic had <a href="https://www.anthropic.com/institute/scaling-agents">about 43,000 AI agents running at once</a>, next to about 5,300 employees. One team of agents buried itself in so much paperwork that it asked another agent for permission 61,435 times in a day. Anthropic says the volume "almost certainly overstates" the real productivity gain, and its headcount kept growing. So it isn't a story about replacing staff. It matters because it shows the quiet version: a company can take on far more work <em>without the next batch of juniors.</em></p>
+<p><strong>What a year looks like.</strong> This month, an Anthropic employee gave the company's best model from January and its newest one <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">the same one-line prompt</a> about a pelican riding a bicycle. The old one made a simple 14-second sketch. The new one made a nearly two-minute 3D short film with its own story and music, all in code. It's a company showing off its product, and it isn't office work. But it's one year.</p>
+<p><strong>My own bias.</strong> I used Claude, which Anthropic makes, to help draft this essay and build the model below. Two of the examples here come from that company. Weigh them accordingly.</p>
+</div>
+</details>
+<details class="deeper">
+<summary>Go deeper: which industries go slower, and why</summary>
+<div class="deeper-body">
+<p>Law firms bill by the hour, and junior hours are where a lot of the profit is. So they have every reason to keep juniors busy and little reason to tell clients the work got faster. I think that delays the cut without canceling it. The cheap move is still shrinking the next incoming class.</p>
+<p>Then there's the phone work: requesting medical records, chasing a client's authorization, getting a file from a clerk's office. It's forms, follow-ups and waiting. An agent that can send the request, chase it and file what comes back doesn't need a scientific breakthrough. It needs hospitals and courts to connect their systems, which could take a long time. I'd bet on it happening. I wouldn't bet on the year.</p>
+</div>
+</details>
+</div>
+<div class="col essay"><h2>3. What follows</h2>
+<p>This is the part I think we're not picturing.</p>
+<p>We've lived through a fast shock. Covid shut down the world in about two weeks. It proved how quickly ordinary life can change. But most of ordinary life came back, because a virus passes. <strong>You can't un-invent a technology.</strong> Offices reopened after Covid. If this goes the way I think it will, there's no reopening.</p>
+<p>And the polls suggest people sense it. <a href="https://www.fingerlakes1.com/2026/12/18/71-of-americans-expect-ai-to-leave-fewer-jobs-pew-finds/">71% of Americans</a> expect AI to leave fewer jobs over the next twenty years. But being worried isn't the same as picturing it. Twenty years is a comfortable distance. Most of us, when we try to imagine disruption, picture a rough patch: a bad few years, then normal. I catch myself doing it too.</p>
+<p>Here's what I think a wider picture includes.</p>
+<h3>The money</h3>
+<p>For most of modern life there's been a deal. You work, the economy grows, and you get a share. That share is shrinking. Workers now get <a href="https://www.bls.gov/news.release/archives/prod2_12082026.htm">52.7%</a> of what American businesses produce, the lowest since records began in 1947. Last quarter, output grew at a 4.9% annual rate <em>while hours worked didn't grow at all.</em></p>
+<p>At the same time, Microsoft, Alphabet, Amazon and Meta spent <a href="https://andrewknox18-bears.github.io/signs-of-the-times/#src-capex">more than $200 billion</a> on capital in a single quarter, about double the year before, much of it for AI.</p>
+<p>If that keeps going, the question stops being "how do I climb the ladder?" and becomes "do I own any of it?" Most people don't own much. Their wealth <em>is</em> their job. <strong>An economy that needs fewer workers still needs customers, and right now those are the same people.</strong></p>
+<h3>The skill</h3>
+<p>Jensen Huang runs Nvidia, which sells the chips all of this runs on. In 2024 he <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-advises-against-learning-to-code-leave-it-up-to-ai">told a summit in Dubai</a> that kids no longer need to learn to code. "Everybody in the world is now a programmer." What matters now, he said, is really knowing a field: biology, teaching, manufacturing, farming.</p>
+<p>I'm living proof of the first half. But the second half raises a question he didn't answer. <em>Where does anyone get that expertise, if the job where you used to pick it up is gone?</em></p>
+<p>AI learns from what's been written down, which is most of what a new graduate brings. It's weaker at what experienced people carry in their heads: judgment, context, knowing when something is off. So it replaces the 22-year-old and helps the 45-year-old. That works great, for a while. But <strong>seniors are made out of juniors.</strong> A firm that stops hiring juniors saves money this year. An industry that does it could run out of experienced people in ten.</p>
+<h3>The purpose</h3>
+<p>Say I'm wrong about the bad version. AI cures diseases, prices fall, and everyone gets a check. I'd still have a question: <em>what do people do on a Tuesday?</em></p>
+<p>A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check can cover the rent. <strong>It can't need you.</strong></p>
+<details class="deeper">
+<summary>Go deeper: what the research says about losing work</summary>
+<div class="deeper-body">
+<p>The psychologist Marie Jahoda argued that a job quietly gives people five things besides money: structure to the day, contact with other people, status, activity, and the sense of being useful. A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10017486">2023 review of the studies</a> found that people with jobs had more of all five than people without them. Retirees were missing them almost as much as the unemployed were.</p>
+<p>It isn't destiny. All of it together, money included, explained about 19% of the differences in mental health, and plenty of people build a good life outside of work. But it means "we'll send everyone a check" answers half the question.</p>
+</div>
+</details>
+<h3>The politics</h3>
+<p>In the summer of 1932, about <a href="https://en.wikipedia.org/wiki/Bonus_Army">17,000 World War I veterans</a>, more than 40,000 people with their families and supporters, came to Washington. They'd been promised a bonus for their service, payable in 1945. In the middle of the Depression, they needed it now. The largest camp was a shantytown <a href="https://www.nps.gov/places/000/information-panel-bonus-army.htm">on the Anacostia Flats</a>, across the river from the Navy Yard. Congress said no. In July the Army, led by Douglas MacArthur, drove them out with tear gas, and the camp burned. Four years later, Congress <a href="https://www.va.gov/northeast-ohio-health-care/stories/wwi-veterans-marched-on-washington-for-promised-payment-in-1932/">paid the bonus anyway</a>, over the president's veto.</p>
+<p>They had a promise in writing. Today's graduates don't. What they had was the unwritten version: <em>do well in school, borrow the money, get the degree, and there will be a place for you.</em> Nobody signed it. But a whole generation organized their lives around it, and so did their parents.</p>
+<p>That's where the comparison breaks, and it cuts both ways. Without one check to demand, it's harder to organize. But the group is far bigger. The Bonus Army was one kind of person with one claim. This could be the new graduate, the laid-off paralegal, the 50-year-old analyst, and the parents still paying the loan. Already, <a href="https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society">62% of Americans</a> want more regulation of AI, with majorities in both parties.</p>
+<p><strong>My bet, and it is a bet: this becomes one of the defining fights in American politics before the decade is out, and it won't split neatly into left and right.</strong></p>
+</div>
+<div class="col essay"><h2>4. Where I might be wrong</h2>
+<p>I'd be doing you a disservice if I only gave you my side. Here's the other one at full strength.</p>
 <ul>
-<li>Employers told the national association of college recruiters they plan to hire <strong><a href="https://naceweb.org/about-us/press/2026/outlook-brightens-for-college-class-of-2026-entry-level-hiring">5.6% more</a></strong> graduates from the class of 2026.</li>
-<li>Yale's Budget Lab finds <strong><a href="https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs">no economy-wide change</a></strong> in the mix of jobs since ChatGPT.</li>
-<li>MIT's Daron Acemoglu estimates AI adds <strong><a href="https://nber.org/papers/w32487">no more than 0.66%</a></strong> to productivity over ten years.</li>
-<li>Hiring is down across the whole economy, including restaurants and hotels, which AI barely touches. Some of what I'm describing is just a cooling job market after a pandemic hiring binge.</li>
-<li>Electricity took about 40 years to show up in productivity numbers, because factories had to be rebuilt around it. AI could follow the same slow path.</li>
+<li><strong>Employers say they're about to hire more graduates, not fewer.</strong> In this fall's survey by the national association of college recruiters, they projected <a href="https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027">14% more hires</a> from the class of 2027. Only 1% said they were considering replacing entry-level workers with AI, <em>down from 11% a year earlier.</em> This is the best evidence against me.</li>
+<li><strong>The whole economy hasn't cracked.</strong> Yale's Budget Lab finds <a href="https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs">no economy-wide change</a> in the mix of jobs since ChatGPT. Unemployment for recent graduates <a href="https://www.newyorkfed.org/research/college-labor-market">fell to 5.2%</a> in the third quarter.</li>
+<li><strong>Some of this is just a hangover.</strong> Companies overhired in 2021 and 2022, interest rates rose, and young workers always feel that first.</li>
+<li><strong>Big technologies are usually slow.</strong> Electricity took about 40 years to show up in productivity numbers, because factories had to be rebuilt around it. MIT's Daron Acemoglu estimates AI adds <a href="https://nber.org/papers/w32487">no more than 0.66%</a> to productivity over ten years.</li>
+<li><strong>We've heard this before.</strong> People have predicted the end of work since the loom, and so far they've been wrong.</li>
 </ul>
-<p>Here's why I still land where I do. Most of those numbers measure the whole economy, and the whole economy is mostly mid-career people, protected by exactly the experience AI doesn't replace. They can't see an entry-level effect, by design. And the slow-adoption argument applies to rebuilding a company, not to the cheapest move a company can make: simply not posting the junior job. That needs no rebuilding at all.</p>
-<p>But I could be wrong on timing, and maybe on size. So here's how you'll know:</p>
+<p>Here's why I still land where I do. Plans aren't hires: that survey's projection comes from about 150 employers, and the same group planned to hire 5.6% more from the class of 2026, in a year when entry-level postings slipped. The economy-wide numbers are mostly made of mid-career people, protected by exactly the experience AI doesn't replace yet. And slow adoption is about rebuilding a company. <em>Not posting the junior job needs no rebuilding at all.</em></p>
+<p>But if employers really do hire 14% more graduates next year, I'll have to rethink this. So here's how you'll know.</p>
 <div class="tablewrap"><table>
 <thead>
 <tr>
@@ -443,7 +518,7 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </thead>
 <tbody>
 <tr>
-<td>Entry-level job postings rise faster than senior postings for a full year</td>
+<td>Entry-level job postings grow faster than senior postings for a full year</td>
 <td>End of 2027</td>
 </tr>
 <tr>
@@ -451,34 +526,39 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
 <td>End of 2027</td>
 </tr>
 <tr>
-<td>Workers' share of output climbs back above 55% for four quarters</td>
+<td>Workers' share of what businesses produce climbs back above 55% for four quarters</td>
 <td>End of 2028</td>
+</tr>
+<tr>
+<td>AI and jobs is barely an issue in the presidential election</td>
+<td>November 2028</td>
 </tr>
 </tbody>
 </table></div>
 <p>If those happen, I'll say so.</p>
-
+<details class="deeper">
+<summary>Go deeper: the ATM, the farm, and what history really says</summary>
+<div class="deeper-body">
+<p><strong>The ATM is the best historical case against me.</strong> When ATMs spread, <a href="https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm">bank-teller jobs didn't fall</a>. Cheaper branches meant more branches, and tellers moved into sales and service. But the story didn't end there. The U.S. had <a href="https://www.bls.gov/careeroutlook/2012/spring/spring2012ooq.pdf">560,000 tellers in 2010</a>. By 2025 it had <a href="https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm">339,200</a>. Once phones could handle the whole transaction instead of part of it, the jobs went. A tool that does part of a job can grow the job. A tool that does the whole task shrinks it. The open question is which one AI turns out to be.</p>
+<p><strong>The farm is about who pays.</strong> In 1790, roughly nine in ten American workers farmed. Today it's under 2%. That worked out, over a century and a half, spread across generations. When people say "it worked out," they usually mean it worked out for someone's grandchildren. I don't know what happens when a shift that size gets squeezed into one working life. I don't think anyone does.</p>
 </div>
-<div class="col essay"><h2>What if everything goes right?</h2>
-<p>Say I'm wrong about the bad version. AI cures diseases, prices fall, and everyone gets a check. I'd still have a question: what do people do on a Tuesday?</p>
-<p>A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check can cover the rent. It can't do that.</p>
-<p>There's research behind this. The psychologist Marie Jahoda argued that a job quietly gives people five things besides money: structure to the day, contact with other people, status, activity, and the sense of being useful. A <strong><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10017486">2023 review of the studies</a></strong> found that people with jobs had more of all five than people without them. Retirees were missing them almost as much as the unemployed were. It isn't destiny. All of it together, money included, explained about 19% of the differences in mental health, and plenty of people build a good life outside of work.</p>
-<p>But it means "we'll just send everyone a check" answers only half the question. The other half is who needs you, and for what.</p>
-
+</details>
 </div>
-<div class="col essay"><h2>What this means for you</h2>
-<p><strong>If you're a student:</strong> AI fluency is the floor, not the advantage. Everyone will have it. What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And relationships matter more, not less, when the application pile is being read by a machine.</p>
-<p><strong>If you're a parent:</strong> the question to ask about college is no longer just "will it get them a job?" It's "where will they learn judgment if the entry-level job that used to teach it is gone?" Push for internships, projects and responsibility early. The transcript proves less every year.</p>
-<p><strong>If you're mid-career:</strong> you're probably fine, for now, and that's exactly the trap. Your experience is what AI complements. But your firm's pipeline is what AI is thinning. Ask who's going to be doing your job in ten years, and how they're going to learn it.</p>
-<p><strong>If you're the one doing the hiring:</strong> the junior you don't hire this year is the senior you can't find in 2035. The firms I'd bet on are the ones redesigning junior roles around AI, not deleting them. IBM is <strong><a href="https://www.ibm.com/think/news/entry-level-roles-get-reset-ai">tripling entry-level hiring</a></strong> after rewriting what those jobs are. That's the counterexample worth studying.</p>
-
+<div class="col essay"><h2>5. What this means for you</h2>
+<p><strong>If you're a student:</strong> knowing how to use AI is the floor. Everyone will have it. What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And meet people in person. When the pile of applications is being read by a machine, a human who knows you is worth more than ever.</p>
+<p><strong>If you're a parent:</strong> the question about college used to be "will it get them a job?" Now it's "where will they learn judgment if the job that used to teach it is gone?" Push for responsibility early. And if your kid is six months out of school and still looking, <em>it might not be them.</em></p>
+<p><strong>If you're mid-career:</strong> you're probably fine for now, and that's the trap. AI makes your experience more valuable today. Ask who's going to be doing your job in ten years, and who's teaching them.</p>
+<p><strong>If you do the hiring:</strong> the junior you don't hire this year is the senior you can't find in 2035. The companies I'd bet on are redesigning junior jobs around AI, not deleting them. IBM says it's <a href="https://www.ibm.com/think/news/entry-level-roles-get-reset-ai">tripling entry-level hiring</a> after rewriting what those jobs are. That's worth studying.</p>
+<p><strong>If you're none of those:</strong> talk about it. Ask the 22-year-old at the table how the search is going, and really listen to the answer.</p>
 </div>
-<div class="col essay"><h2>Why I'm writing this</h2>
-<p>I'm commissioning as a Navy officer this year, so I'm not competing for these jobs. Part of why I chose that path is that I think what stays scarce is judgment, leadership and trust earned under real stakes, and I'd rather build those than bet on a ladder I think is thinning. <em>[Confirm board results before publishing.]</em></p>
-<p>The career ladder we're all used to, start at the bottom, climb one organization's ranks, is about a hundred years old. It's not a law of nature. For most of history, people learned by apprenticing and proved themselves by what they made. Something replaces the ladder. The people who see that early get to help decide what.</p></div>
+<div class="col essay"><h2>Of new things</h2>
+<p>I've applied to be a Navy officer. If that goes how I hope, I won't be competing for these jobs. Part of the reason is that I think judgment, leadership and trust earned under real pressure will only get more valuable, and I'd rather spend the next few years building those.</p>
+<p>The title comes from a letter. In 1891, with factories remaking the world and workers paying for it, Pope Leo XIII wrote about what people owe each other when the machinery changes. It opened with two Latin words, <em>Rerum Novarum.</em> It's usually translated "of new things." It didn't stop the machines, and it didn't try to. It asked who they were for.</p>
+<p>The career ladder most of us grew up expecting is only about a hundred years old. Before it, people learned by apprenticing and proved themselves by what they made. Something will replace it. I don't know what. I just know that the last time the world changed this much, most people only understood it afterward.</p>
+<p><strong>We still have time to see this one coming. But not if we keep picturing something smaller.</strong></p></div>
 <div class="um-wide">
   <h2 id="model">Run it yourself</h2>
-  <p class="um-intro">Everything in this letter turns on a chain of three questions. Can AI do the work a new graduate does? Will firms actually use it? Does cheaper work create more junior jobs or fewer? The answers decide what a degree is worth. The degree step uses Santa Clara's price as its worked example. Walk the chain one step at a time; every setting carries forward.</p>
+  <p class="um-intro">The first half of this essay turns on a chain of three questions. Can AI do the work a new graduate does? Will firms actually use it? Does cheaper work create more junior jobs or fewer? The answers decide what a degree is worth. The degree step uses Santa Clara's price as its worked example. Walk the chain one step at a time; every setting carries forward.</p>
   <div class="lab-panel" id="um">
     <div class="um-bar" id="um-bar" aria-label="Current result of the chain, updates as you change settings"></div>
     <div class="um-top">
@@ -575,15 +655,15 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
       </div>
       <div class="um-drivers"><p class="um-sub">Which question matters most</p><div id="um-drv"></div><p class="um-take" id="um-drvt" style="font-size:16px;margin:10px 0 6px"></p><p class="note" style="margin-top:4px">How far entry-level jobs in 2030 (the year the class entering now graduates) move when each setting swings across its full range, holding the others where you set them. The second number is the same swing measured in 2035, when adoption has mostly run its course and timing matters less. AI speed ranks low here because capability is not this model's bottleneck: on METR's measure, AI already finishes a day-long task about half the time, so 2030 depends on how fast firms adopt and how much of the job is AI-shaped. The crossover chart dates when replacing a junior role becomes viable; this panel shows what happens once it is.</p></div>
       <details class="adv"><summary>How this model works, in four lines</summary>
-        <p class="note" style="font-size:13px;line-height:1.6">1. <b>Capability:</b> the task length AI can finish on its own doubles every N months from METR's 2026 level. The share of entry work it <i>can</i> do rises as that length passes a typical day-long junior task, up to the ceiling you set, scaled by each field's exposure.<br>2. <b>Adoption:</b> firms put it to work on an S-curve, half of firms by the year you choose, calibrated to Census's 25% in October 2026. With the Layoff Trap on, once AI reliably does the day-long task, every firm follows within about a year and a half. Work actually done = can do × adopted.<br>3. <b>Jobs:</b> if AI does a share θ of the work, each junior produces 1/(1−θ) as much. Junior jobs then scale as (1−θ)<sup>1−ε</sup>, where ε is the step 3 setting. A final term cuts jobs as AI nears doing the <i>whole</i> task, the point where the ATM story broke for tellers.<br>4. <b>Return:</b> the share of graduates who land a ladder job equals the 2030 job index (capped at 100%); the rest earn about what a high-school graduate earns. Those who land one earn their major's NY Fed pay, with the same spread across people as Section VI (σ = 0.35), and their edge narrows if the ladder keeps shrinking. The return is the rate that makes four years of cost equal the lifetime pay edge, compared with 7% for stocks. All four rules are simplifications I chose; the numbers are illustrative, not forecasts.</p>
+        <p class="note" style="font-size:13px;line-height:1.6">1. <b>Capability:</b> the task length AI can finish on its own doubles every N months from METR's 2026 level. The share of entry work it <i>can</i> do rises as that length passes a typical day-long junior task, up to the ceiling you set, scaled by each field's exposure.<br>2. <b>Adoption:</b> firms put it to work on an S-curve, half of firms by the year you choose, calibrated to Census's 25% in October 2026. With the Layoff Trap on, once AI reliably does the day-long task, every firm follows within about a year and a half. Work actually done = can do × adopted.<br>3. <b>Jobs:</b> if AI does a share θ of the work, each junior produces 1/(1−θ) as much. Junior jobs then scale as (1−θ)<sup>1−ε</sup>, where ε is the step 3 setting. A final term cuts jobs as AI nears doing the <i>whole</i> task, the point where the ATM story broke for tellers.<br>4. <b>Return:</b> the share of graduates who land a ladder job equals the 2030 job index (capped at 100%); the rest earn about what a high-school graduate earns. Those who land one earn their major's NY Fed pay, with the same spread across people as in Reading the Signs of the Times (σ = 0.35), and their edge narrows if the ladder keeps shrinking. The return is the rate that makes four years of cost equal the lifetime pay edge, compared with 7% for stocks. All four rules are simplifications I chose; the numbers are illustrative, not forecasts.</p>
       </details>
     </div>
 
     <div class="um-nav"><button type="button" id="um-prev">← Back</button><button type="button" id="um-next" class="pri">Next →</button></div>
   </div>
-  <p class="bridge">Whatever the exact date, the turning point lands while today's students are still enrolled. That makes this a planning problem for the university now, not a forecast to revisit later. Section VIII is what Santa Clara can do.</p>
+  <p class="bridge">Whatever the exact date, these are illustrations, not forecasts. Change the settings until they match what you believe, then see what follows.</p>
 </div>
-<footer class="end col">Andrew Knox · Draft 1 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 3 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 <script id="signal-data" type="application/json">
 {"asof":"2026-11-14",
@@ -1093,7 +1173,7 @@ beat stocks= L × P(f > f*),  ln f ~ Normal(0, 0.35)      <span class="c">f* = p
    ["7%","stocks","v","Long-run stock return the <a href='https://libertystreeteconomics.newyorkfed.org/2019/06/despite-rising-costs-college-is-still-a-good-investment'>New York Fed</a> uses as its benchmark."],
    ["12.5%","U.S. degree","v","NY Fed's 2024 estimate for the typical bachelor's, at about $180K total cost (<a href='https://libertystreeteconomics.newyorkfed.org/2025/04/when-college-might-not-be-worth-it/'>2025</a>)."],
    ["$25,000","lost wages / yr","a","What a student would earn instead of attending."],
-   ["0.35","σ","a","Spread of pay across graduates, same as Section VI. Wider = more graduates far above or below the median."],
+   ["0.35","σ","a","Spread of pay across graduates, same as in Reading the Signs of the Times. Wider = more graduates far above or below the median."],
    ["HS pay","if no ladder","a","Graduates who miss the ladder earn about what a high-school graduate earns. Harsh: underemployed graduates usually earn somewhat more."],
    ["1.00×","SCU edge","a","Santa Clara graduates earn the national median for their major. Conservative: Scorecard's $117,193 ten-year median suggests more."]])}`}}
 function umLine(id,ser,o){const W=640,H=o.h||230,m={l:52,r:130,t:12,b:26};const [box,svg]=fresh(id,W,H,o.aria);

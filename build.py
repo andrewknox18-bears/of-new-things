@@ -5,8 +5,8 @@ import re, sys, markdown
 SITE = "https://andrewknox18-bears.github.io/of-new-things/"
 TITLE = "Of New Things"
 SUB = "The last time machines rewrote work, it took a century. This time it won't."
-DESC = ("AI isn't taking most people's jobs. It's taking the first one. An essay on AI, "
-        "the career ladder, and what comes next, with the evidence, the best case against it, "
+DESC = ("The first job is disappearing, and it's only the first sign. An essay on AI, work and "
+        "what follows for money, purpose and politics, with the best case against it "
         "and a model you can run yourself. By Andrew Knox.")
 
 scu = open(sys.argv[1] if len(sys.argv) > 1 else "../signs-of-the-times/index.html").read()
@@ -42,7 +42,14 @@ model = model.replace('<h3 id="model">The whole argument in one model</h3>',
 model = model.replace("The answers decide what a Santa Clara degree is worth.",
                       "The answers decide what a degree is worth. The degree step uses Santa Clara's price as its worked example.")
 
-body = markdown.markdown(open("src/essay.md").read(), extensions=["tables"])
+def swap(s, a, c):
+    assert a in s, a
+    return s.replace(a, c)
+model = swap(model, "Everything in this letter turns on", "The first half of this essay turns on")
+model = swap(model, "same spread across people as Section VI (", "same spread across people as in Reading the Signs of the Times (")
+model = re.sub(r'<p class="bridge">.*?</p>', '<p class="bridge">Whatever the exact date, these are illustrations, not forecasts. Change the settings until they match what you believe, then see what follows.</p>', model, flags=re.S)
+js = swap(js, "same as Section VI.", "same as in Reading the Signs of the Times.")
+body = markdown.markdown(open("src/essay.md").read(), extensions=["tables", "md_in_html"])
 body = body.replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
 body = body.replace("<hr />", "")
 # wrap each h2 section in the reading column
@@ -81,6 +88,17 @@ html = f"""<!DOCTYPE html>
 .essay li{{margin:6px 0}}
 .essay table{{width:100%}}
 .mast .sub{{font-style:italic}}
+.essay{{padding-top:4px}}
+.deeper-body p{{font-size:.94em}}
+.lay{{margin:14px 0 6px}}
+.lay-row{{display:grid;grid-template-columns:172px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}}
+.lay-row .who{{font-size:16px;line-height:1.25}}
+.lay-row .who span{{display:block;font-family:var(--mono);font-size:11.5px;color:var(--mute)}}
+.lay-row .bar{{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12.5px;line-height:1.35}}
+.lay-row .bar i{{flex:none;display:block;height:16px;background:var(--red);border-radius:0 3px 3px 0}}
+.lay-row .bar em{{font-style:normal;min-width:0}}
+.lay-row.part .bar i{{background:none;border:1.5px dashed var(--red)}}
+@media (max-width:600px){{.lay-row{{grid-template-columns:112px minmax(0,1fr)}}}}
 </style>
 </head>
 <body>
@@ -91,16 +109,16 @@ html = f"""<!DOCTYPE html>
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 12 minutes to read</span>
+    <span>About 13 minutes to read · 18 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
-    <cite>Leo XIII, <a href="https://www.vatican.va/holy_father/leo_xiii/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum_en.html"><i>Rerum Novarum</i></a> ("Of New Things"), 1891, the letter that answered the first industrial revolution</cite>
+    <cite>Leo XIII, <a href="https://www.vatican.va/holy_father/leo_xiii/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum_en.html"><i>Rerum Novarum</i></a> ("Of New Things"), 1891, written as factories remade the world</cite>
   </blockquote>
 </header>
 {body}
 {model}
-<footer class="end col">Andrew Knox · Draft 1 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 3 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 {data}
 <script>{js}</script>
