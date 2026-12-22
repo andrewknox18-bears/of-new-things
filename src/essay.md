@@ -47,28 +47,7 @@ It started with hiring, because the cheapest way to shrink a team is to not post
 
 Then, in 2026, more companies started saying it out loud. Through November, U.S. employers named AI as a reason for [142,393 announced job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf). Over the same months of 2025, it was 54,694.
 
-<figure class="fig" id="layoffs">
-<p class="fig-title">The year companies said it out loud</p>
-<p class="fig-sub">Job cuts announced in 2026 that the company itself linked to AI, by share of workforce</p>
-<div class="lay">
-<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Block</a><span>Payments · Feb</span></div><div class="bar"><i style="width:50.0%"></i><em>~40% · ~4,000 jobs</em></div></div>
-<div class="lay-row part"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Kroger</a><span>Grocery · Oct</span></div><div class="bar"><i style="width:46.25%"></i><em>~37% of corporate staff · ~3,000</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">WiseTech</a><span>Logistics software · Feb</span></div><div class="bar"><i style="width:37.5%"></i><em>~30% · ~2,000</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">PayPal</a><span>Finance · May</span></div><div class="bar"><i style="width:25.0%"></i><em>~20% · ~4,500, over 2–3 years</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Cloudflare</a><span>Tech · May</span></div><div class="bar"><i style="width:25.0%"></i><em>~20% · ~1,100</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Snap</a><span>Tech · Apr</span></div><div class="bar"><i style="width:20.0%"></i><em>~16% · ~1,000</em></div></div>
-<div class="lay-row part"><div class="who"><a href="https://thenextweb.com/news/standard-chartered-ai-7800-back-office-jobs-2030">Standard Chartered</a><span>Banking · May</span></div><div class="bar"><i style="width:18.75%"></i><em>15%+ of back-office roles · 7,000+ by 2030</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Coinbase</a><span>Crypto · May</span></div><div class="bar"><i style="width:17.5%"></i><em>14% · ~700</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://qz.com/companies-cutting-most-jobs">Oracle</a><span>Tech · year to June</span></div><div class="bar"><i style="width:16.25%"></i><em>~13% · ~21,000</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Meta</a><span>Tech · May</span></div><div class="bar"><i style="width:12.5%"></i><em>~10% · ~8,000</em></div></div>
-<div class="lay-row part"><div class="who"><a href="https://www.legalcheek.com/2026/02/baker-mckenzie-to-cut-business-services-roles-as-ai-use-grows/">Baker McKenzie</a><span>Law · Feb</span></div><div class="bar"><i style="width:12.5%"></i><em>under 10% of business staff · ~600 (press estimate)</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Commerzbank</a><span>Banking · May</span></div><div class="bar"><i style="width:10.0%"></i><em>~8% · ~3,000</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Visa</a><span>Finance · Jul</span></div><div class="bar"><i style="width:8.75%"></i><em>~7% · ~2,600</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://thebriefscript.com/ai-layoffs/">Barclays</a><span>Banking · Oct</span></div><div class="bar"><i style="width:6.25%"></i><em>~5% · ~5,000</em></div></div>
-<div class="lay-row"><div class="who"><a href="https://qz.com/american-express-job-cuts-ai-restructuring-workforce-102326">American Express</a><span>Finance · Oct</span></div><div class="bar"><i style="width:6.25%"></i><em>5% · ~3,500</em></div></div>
-</div>
-<figcaption>Solid bars: share of the whole company. Dashed bars: share of one part of it, so don't compare the two directly. This is a selection, not a full count, and most of these companies gave AI as one reason among several. Some may be using it as cover for cuts they wanted anyway. Total announced U.S. job cuts, for all reasons, are actually down 41% this year. Company names link to the source.</figcaption>
-</figure>
+<div id="chart-cuts"></div>
 
 <details class="deeper" markdown="1"><summary>Go deeper: more evidence, and how solid it is</summary>
 <div class="deeper-body" markdown="1">
@@ -88,6 +67,14 @@ Then, in 2026, more companies started saying it out loud. Through November, U.S.
 It's tempting to think companies will see the problem and hold back. Two economists, Brett Hemenway Falk and Gerry Tsoukalas, [worked out why they won't](https://arxiv.org/abs/2603.20617). When a company automates a job, it keeps all the savings. The lost spending from the person who used to have that job gets spread across every company in the economy. So automating is each company's best move *even when everyone can see where it leads.* More competition makes it worse, not better.
 
 You can watch it happen. Last quarter, Meta's revenue grew [26% while its headcount fell 15%](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm). Shopify's CEO told his teams that before they ask for another person, they have to [show why AI can't do the job](https://techcrunch.com/2025/04/07/shopify-ceo-tells-teams-to-consider-using-ai-before-growing-headcount). The share of CEOs planning to cut junior roles [went from 17% to 43%](https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608) in a year.
+
+**So what do they say comes next?** They don't agree. At JPMorgan, Jamie Dimon says AI has already cut some teams [by 30 to 40%](https://www.metaintro.com/blog/jpmorgan-ai-40-percent-some-teams-hiring-2026), with most of those people offered other jobs, and that the bank will need fewer people down the road. Cognizant and IBM say they're hiring *more* beginners.
+
+<div id="chart-next"></div>
+
+Two things stand out to me. The first is size. A little over half of CEOs say AI is adding entry-level jobs. At companies with more than $10 billion in revenue, it's 13%.
+
+The second is how quietly it can happen. Bank of America didn't need a big layoff to shrink this year. People retired and some of the jobs weren't refilled. *Someone leaves, and the job leaves with them.*
 
 **The other reason is the technology itself.** This is where I think most people's picture is furthest out of date.
 

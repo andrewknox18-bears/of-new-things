@@ -1,6 +1,8 @@
 # Builds index.html from src/essay.md, reusing the design and the scenario model
 # from Reading the Signs of the Times. Usage: python3 build.py ../signs-of-the-times/index.html
 import re, sys, markdown
+sys.path.insert(0, "src")
+import charts
 
 SITE = "https://andrewknox18-bears.github.io/of-new-things/"
 TITLE = "Of New Things"
@@ -52,6 +54,8 @@ js = swap(js, "same as Section VI.", "same as in Reading the Signs of the Times.
 body = markdown.markdown(open("src/essay.md").read(), extensions=["tables", "md_in_html"])
 body = body.replace("<table>", '<div class="tablewrap"><table>').replace("</table>", "</table></div>")
 body = body.replace("<hr />", "")
+body = swap(body, '<div id="chart-cuts"></div>', charts.cuts())
+body = swap(body, '<div id="chart-next"></div>', charts.nxt())
 # wrap each h2 section in the reading column
 parts = re.split(r'(?=<h2>)', body)
 body = "\n".join(f'<div class="col essay">{p}</div>' for p in parts if p.strip())
@@ -90,15 +94,7 @@ html = f"""<!DOCTYPE html>
 .mast .sub{{font-style:italic}}
 .essay{{padding-top:4px}}
 .deeper-body p{{font-size:.94em}}
-.lay{{margin:14px 0 6px}}
-.lay-row{{display:grid;grid-template-columns:172px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}}
-.lay-row .who{{font-size:16px;line-height:1.25}}
-.lay-row .who span{{display:block;font-family:var(--mono);font-size:11.5px;color:var(--mute)}}
-.lay-row .bar{{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12.5px;line-height:1.35}}
-.lay-row .bar i{{flex:none;display:block;height:16px;background:var(--red);border-radius:0 3px 3px 0}}
-.lay-row .bar em{{font-style:normal;min-width:0}}
-.lay-row.part .bar i{{background:none;border:1.5px dashed var(--red)}}
-@media (max-width:600px){{.lay-row{{grid-template-columns:112px minmax(0,1fr)}}}}
+{charts.CSS}
 </style>
 </head>
 <body>
@@ -109,7 +105,7 @@ html = f"""<!DOCTYPE html>
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 13 minutes to read · 18 with the drawers open</span>
+    <span>About 14 minutes to read · 18 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
@@ -122,6 +118,7 @@ html = f"""<!DOCTYPE html>
 </div>
 {data}
 <script>{js}</script>
+<script>{charts.JS}</script>
 {goat}
 </body>
 </html>
