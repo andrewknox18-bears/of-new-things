@@ -22,7 +22,7 @@ I'm not selling anything. I just think this should be a dinner-table conversatio
 
 1. **What's happening:** AI can now do much of the work people used to start their careers on. It began with companies not hiring. In 2026, more of them started cutting.
 2. **Why it won't stop on its own:** any company that holds back loses to one that doesn't, and the technology is improving faster than most people realize.
-3. **What follows:** a first job isn't only a paycheck. It's how people earn money, learn judgment, and feel needed. Pull that out and it reaches the economy, then families, then politics.
+3. **What follows:** a first job isn't only a paycheck. It's how people earn money, learn judgment, and feel needed. Pull that out and it reaches the father, the deli and the town budget, and then it reaches politics.
 4. **What I'm not saying:** that the world is ending, or that I know the timing. I'm saying the range of what could happen is much wider than what most of us are picturing.
 
 ## 1. What's happening
@@ -39,7 +39,6 @@ People push back with "you still need a human to check it." Sure. But the bar is
 
 - Since January 2025, senior job postings are up [19%](https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/). Entry-level postings are *down* about 4%. Companies still want people. They want people somebody else already trained.
 - In the jobs most exposed to AI, entry-level roles went from [29% of postings in 2021 to 10% in 2026](https://keyt.com/stacker-jobs/2026/11/18/employers-are-posting-more-professional-jobs-but-hiring-fewer-people/).
-- A year after graduating, [half of the class of 2025](https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/) was working a job that doesn't need a degree. For most of the past decade, that number was under 40%.
 
 What that looks like up close: smart friends of mine sending out hundreds of applications and hearing back from a handful. Students use AI to write the applications. Firms use AI to decide which ones a person ever sees. Applying got easier. *Getting read by a human got harder.* Most of the people I know who landed something had someone on the inside.
 
@@ -57,6 +56,8 @@ Then, in 2026, more companies started saying it out loud. Through November, U.S.
 **A second look, with a smaller answer.** A December paper ran a similar test on [government survey data](https://arxiv.org/pdf/2612.08082). It found the same direction but only about half the size, and it doesn't prove AI is the cause. Neither does Stanford's. I'd treat the direction as solid and the exact size as unsettled.
 
 **Big tech.** New-grad hiring at 12 of the biggest tech firms is down [65% from 2019](https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026), while engineering hiring overall is down 11%. 2019 was a boom year, which exaggerates the drop but not the gap.
+
+**Settling.** A year after graduating, [half of the class of 2025](https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/) was working a job that doesn't need a degree. For most of the past decade, that number was under 40%.
 
 **The "safe" majors.** [42.5%](https://www.newyorkfed.org/research/college-labor-market) of all recent graduates work jobs that don't need a degree. Recent computer science grads had 7.0% unemployment. Computer engineering, 7.8%.
 
@@ -84,8 +85,6 @@ METR, an independent research group, measures how long a task AI can finish on i
 
 Neither test is the same as doing a job. Passing 41% means failing 59%, and you couldn't leave a coworker like that alone. But think about that strip mall, the one that takes a junior analyst a day or a week. **It's now inside the range of what these systems attempt.** And look at where they're strongest: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. *The gap is closing from the bottom up.*
 
-Desks come first because the work is already on a screen. Hands are harder. Tesla still hasn't shown its newest Optimus robot, [eight months past its own deadline](https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html), so anyone telling you the plumbers are next is guessing. But I think that work is later in line, not out of it. When people see a humanoid robot do a full shift at a real job, a lot of them will update their picture overnight.
-
 <details class="deeper" markdown="1"><summary>Go deeper: how much to trust the capability numbers</summary>
 <div class="deeper-body" markdown="1">
 
@@ -104,35 +103,59 @@ Desks come first because the work is already on a screen. Hands are harder. Tesl
 <details class="deeper" markdown="1"><summary>Go deeper: which industries go slower, and why</summary>
 <div class="deeper-body" markdown="1">
 
-Law firms bill by the hour, and junior hours are where a lot of the profit is. So they have every reason to keep juniors busy and little reason to tell clients the work got faster. I think that delays the cut without canceling it. The cheap move is still shrinking the next incoming class.
+**Hands.** Desks come first because the work is already on a screen. Hands are harder. Tesla still hasn't shown its newest Optimus robot, [eight months past its own deadline](https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html), so anyone telling you the plumbers are next is guessing. But I think that work is later in line, not out of it. When people see a humanoid robot do a full shift at a real job, a lot of them will update their picture overnight.
 
-Then there's the phone work: requesting medical records, chasing a client's authorization, getting a file from a clerk's office. It's forms, follow-ups and waiting. An agent that can send the request, chase it and file what comes back doesn't need a scientific breakthrough. It needs hospitals and courts to connect their systems, which could take a long time. I'd bet on it happening. I wouldn't bet on the year.
+**Law firms.** They bill by the hour, and junior hours are where a lot of the profit is. So firms have every reason to keep juniors busy and little reason to tell clients the work got faster. I think that delays the cut without canceling it. The cheap move is still shrinking the next incoming class.
+
+**Phone work.** This means requesting medical records, chasing a client's authorization, getting a file from a clerk's office. It's forms, follow-ups and waiting. An agent that can send the request, chase it and file what comes back doesn't need a scientific breakthrough. It needs hospitals and courts to connect their systems, which could take a long time. I'd bet on it happening. I wouldn't bet on the year.
 
 </div></details>
 
 ## 3. What follows
 
-This is the part I think we're not picturing.
+This is the part I think we're not picturing. So let me try to give it a size, and then a street.
 
-We've lived through a fast shock. Covid shut down the world in about two weeks. It proved how quickly ordinary life can change. But most of ordinary life came back, because a virus passes. **You can't un-invent a technology.** Offices reopened after Covid. If this goes the way I think it will, there's no reopening.
+### The size
 
-And the polls suggest people sense it. [71% of Americans](https://www.fingerlakes1.com/2026/12/18/71-of-americans-expect-ai-to-leave-fewer-jobs-pew-finds/) expect AI to leave fewer jobs over the next twenty years. But being worried isn't the same as picturing it. Twenty years is a comfortable distance. Most of us, when we try to imagine disruption, picture a rough patch: a bad few years, then normal. I catch myself doing it too.
+The last time a whole kind of work disappeared in America, it was in factories. Between about 2001 and 2011, cheap imports from China cost the country [about 2.4 million jobs](https://news.mit.edu/2021/david-autor-china-shock-persists-1206). Economists call it the China shock. You know it as the boarded-up main street, the furniture town without a furniture factory.
 
-Here's what I think a wider picture includes.
+Researchers have since tied it to [more early deaths, more single-parent homes and more children in poverty](https://www.brookings.edu/wp-content/uploads/2021/08/6a_ADH-BPEA-Slides-Final.pdf) in the places it hit hardest. It changed how those places vote. And when jobs finally came back, they went [mostly to new people](https://www2.census.gov/ces/wp/2024/CES-WP-24-78.pdf), including many who'd been kids when the factories closed. *The towns got jobs again. A lot of the people who lost theirs didn't.*
+
+That was 2.4 million. Now count the desks.
+
+<div id="chart-size"></div>
+
+I'm not predicting one in ten. The government's own forecast has office support jobs shrinking just 4% by 2035, and business and finance jobs *growing*. I'm saying this is how much is exposed, and that it wouldn't take much of it to be bigger than something we still haven't recovered from.
+
+There's one more difference. The factories were clustered, so if you didn't live near one, you could look away. **Desks are everywhere.**
+
+### The street
+
+So picture a commuter town. Good schools, a train to the city. I come from one. This one is made up, and so is the family in it. It's the bad version, not a forecast.
+
+**The first year, nothing happens.** The daughter down the street graduates with a good degree and moves back into her old bedroom. Everyone tells her it's a tough market. Her parents are a little embarrassed. So are the parents two doors down. Nobody compares notes.
+
+**The third year, it's her father.** He's 52 and runs a team of nine at an insurance company. Then people leave and don't get replaced, and it's a team of three, and nobody needs a manager for three. He gets a package and a kind email. He figures it'll take six months. Every job he applies for has four hundred people just like him.
+
+**The fifth year, it reaches people who've never touched AI.** The deli by the station lived on commuters' breakfasts. The contractor used to have four kitchens lined up, and now he has one. Three houses on the same street go up for sale in the same spring. They were all bought on two office salaries, and there aren't as many people with two office salaries. The town runs on property taxes, so the next fight is over which teachers to keep.
+
+Nobody in that story did anything wrong. They got the degree, the job and the house. When the factories closed, people in those towns were told to go get an education. **What do you tell the people who already did?**
+
+Maybe only half of it happens. Maybe it's slower, or it happens somewhere else. But notice that it never looked like robots taking over. It looked like a tough market, then a bad break, then a slow spring at the deli. *From the inside, every piece of it looks like bad luck.*
+
+And it isn't like Covid. Covid proved how fast ordinary life can change, but most of it came back, because a virus passes. **You can't un-invent a technology.** If this goes the way I think it could, there's no reopening.
+
+Underneath that street, four things are giving way.
 
 ### The money
 
 For most of modern life there's been a deal. You work, the economy grows, and you get a share. That share is shrinking. Workers now get [52.7%](https://www.bls.gov/news.release/archives/prod2_12082026.htm) of what American businesses produce, the lowest since records began in 1947. Last quarter, output grew at a 4.9% annual rate *while hours worked didn't grow at all.*
 
-At the same time, Microsoft, Alphabet, Amazon and Meta spent [more than $200 billion](https://andrewknox18-bears.github.io/signs-of-the-times/#src-capex) on capital in a single quarter, about double the year before, much of it for AI.
-
 If that keeps going, the question stops being "how do I climb the ladder?" and becomes "do I own any of it?" Most people don't own much. Their wealth *is* their job. **An economy that needs fewer workers still needs customers, and right now those are the same people.**
 
 ### The skill
 
-Jensen Huang runs Nvidia, which sells the chips all of this runs on. In 2024 he [told a summit in Dubai](https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-advises-against-learning-to-code-leave-it-up-to-ai) that kids no longer need to learn to code. "Everybody in the world is now a programmer." What matters now, he said, is really knowing a field: biology, teaching, manufacturing, farming.
-
-I'm living proof of the first half. But the second half raises a question he didn't answer. *Where does anyone get that expertise, if the job where you used to pick it up is gone?*
+Jensen Huang, who runs Nvidia, [told a summit in 2024](https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-advises-against-learning-to-code-leave-it-up-to-ai) that kids no longer need to learn to code. What matters now, he said, is really knowing a field. I'm living proof of the first half. The second half raises a question he didn't answer: *where does anyone get that expertise, if the job where you used to pick it up is gone?*
 
 AI learns from what's been written down, which is most of what a new graduate brings. It's weaker at what experienced people carry in their heads: judgment, context, knowing when something is off. So it replaces the 22-year-old and helps the 45-year-old. That works great, for a while. But **seniors are made out of juniors.** A firm that stops hiring juniors saves money this year. An industry that does it could run out of experienced people in ten.
 
@@ -153,7 +176,7 @@ It isn't destiny. All of it together, money included, explained about 19% of the
 
 ### The politics
 
-In the summer of 1932, about [17,000 World War I veterans](https://en.wikipedia.org/wiki/Bonus_Army), more than 40,000 people with their families and supporters, came to Washington. They'd been promised a bonus for their service, payable in 1945. In the middle of the Depression, they needed it now. The largest camp was a shantytown [on the Anacostia Flats](https://www.nps.gov/places/000/information-panel-bonus-army.htm), across the river from the Navy Yard. Congress said no. In July the Army, led by Douglas MacArthur, drove them out with tear gas, and the camp burned. Four years later, Congress [paid the bonus anyway](https://www.va.gov/northeast-ohio-health-care/stories/wwi-veterans-marched-on-washington-for-promised-payment-in-1932/), over the president's veto.
+In the summer of 1932, about [17,000 World War I veterans](https://en.wikipedia.org/wiki/Bonus_Army), more than 40,000 people with their families and supporters, came to Washington. They'd been promised a bonus for their service, payable in 1945. In the middle of the Depression, they needed it now. Congress said no. In July the Army, led by Douglas MacArthur, drove them out with tear gas, and their camp [on the Anacostia Flats](https://www.nps.gov/places/000/information-panel-bonus-army.htm) burned. Four years later, Congress [paid the bonus anyway](https://www.va.gov/northeast-ohio-health-care/stories/wwi-veterans-marched-on-washington-for-promised-payment-in-1932/), over the president's veto.
 
 They had a promise in writing. Today's graduates don't. What they had was the unwritten version: *do well in school, borrow the money, get the degree, and there will be a place for you.* Nobody signed it. But a whole generation organized their lives around it, and so did their parents.
 

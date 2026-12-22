@@ -121,7 +121,27 @@ def nxt():
 {table(["Company","Who","The short version","The detail"], rows)}
 </figure>'''
 
+def size():
+    def grid(n, red, cols):
+        rows = -(-n // cols)
+        d = "".join(f'<circle cx="{(i%cols)*10+5}" cy="{(i//cols)*10+5}" r="3.6"{X if i < red else ""}/>' for i in range(n))
+        return f'<svg viewBox="0 0 {cols*10} {rows*10}" aria-hidden="true">{d}</svg>'
+    a = tipattrs("The China shock", "about 2.4 million jobs, roughly 2001 to 2011", "About 1 million were factory jobs. The rest were jobs that depended on them: suppliers, shops, services.")
+    b = tipattrs("Two kinds of desk work", "about 30.2 million jobs in 2025", "18.8 million in office and administrative support, 11.4 million in business and financial operations. Lawyers, programmers, managers and salespeople aren't counted here.")
+    return f'''<figure class="fig" id="size">
+<p class="fig-title">What we lived through, and what's exposed</p>
+<p class="fig-sub">Each dot is 100,000 American jobs. <span class="hint">Hover or tap either one.</span></p>
+<button type="button" class="szb tipon" {a}><b>Jobs lost in the China shock</b><span>2.4 million</span>{grid(24,24,30)}</button>
+<button type="button" class="szb tipon" {b}><b>Jobs in just two kinds of desk work</b><span>30.2 million. The red dots are one in ten.</span>{grid(302,30,30)}</button>
+<figcaption>Exposed doesn't mean lost. This compares sizes, and it isn't a forecast. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a> for the China shock, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a> for jobs in 2025 and the 2035 forecast.</figcaption>
+</figure>'''
+
 CSS = '''
+.szb{display:block;width:100%;margin-top:20px!important}
+.szb b{display:block;font-size:17px;line-height:1.25;font-weight:600}
+.szb span{display:block;font-family:var(--mono);font-size:12.5px;color:var(--mute);margin:2px 0 8px}
+.szb svg{display:block;width:100%}
+.szb circle{fill:var(--strong)} .szb circle.x{fill:var(--s3)}
 :where(.fig button){font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer}
 .fig .tipon:focus-visible{outline:2px solid var(--s1);outline-offset:3px}
 .fig-part{font-family:var(--mono);font-size:12.5px;color:var(--soft);margin:22px 0 10px;line-height:1.45}

@@ -56,6 +56,7 @@ body = body.replace("<table>", '<div class="tablewrap"><table>').replace("</tabl
 body = body.replace("<hr />", "")
 body = swap(body, '<div id="chart-cuts"></div>', charts.cuts())
 body = swap(body, '<div id="chart-next"></div>', charts.nxt())
+body = swap(body, '<div id="chart-size"></div>', charts.size())
 # wrap each h2 section in the reading column
 parts = re.split(r'(?=<h2>)', body)
 body = "\n".join(f'<div class="col essay">{p}</div>' for p in parts if p.strip())
@@ -105,7 +106,7 @@ html = f"""<!DOCTYPE html>
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 14 minutes to read · 18 with the drawers open</span>
+    <span>About 15 minutes to read · 19 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
@@ -114,7 +115,7 @@ html = f"""<!DOCTYPE html>
 </header>
 {body}
 {model}
-<footer class="end col">Andrew Knox · Draft 3 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 4 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 {data}
 <script>{js}</script>
