@@ -2,7 +2,7 @@ I'm 23. Over the past six months I built an AI system for a hedge fund that does
 
 That's when I stopped reading about this as news and started reading it as my generation's problem.
 
-Last month I wrote **[an open letter to Santa Clara University](https://andrewknox18-bears.github.io/signs-of-the-times/)**, where I just graduated, about what this means for the value of a degree. It circulated among students and faculty, and a few of them pushed me to write a version for everyone else. This is that version.
+Last month I wrote **[an open letter to Santa Clara University](https://andrewknox18-bears.github.io/signs-of-the-times/)**, where I just graduated, about what this means for the value of a degree. It circulated among students and faculty, and one professor encouraged me to take a shorter version to a wider audience. This is that version.
 
 You shouldn't take my word for any of this, and you don't have to. Every number below links to its source. There's a model at the bottom you can run with your own assumptions. And there's a section on how I might be wrong, with dates, so you can check me later.
 
@@ -69,6 +69,10 @@ The length of task an AI can finish on its own has been **[doubling about every 
 
 To be fair about the limits: on long, messy, real-world tasks, the kind that take a person an hour and a half, the best model tested in June finished only **[about one in five](https://arxiv.org/abs/2606.29537)** outright. Passing the test is not doing the job. But a year ago this conversation was about chatbots. The gap between passing the test and doing the job is where the next two years get decided, and it's closing in one direction.
 
+For a look at where this could be heading, take the companies building it. In October, Anthropic had **[about 43,000 AI agents running at once](https://www.anthropic.com/institute/scaling-agents)** on its main internal platform, next to about 5,300 employees. The agents aren't magic. One team of them buried itself in paperwork, asking another agent for permission 61,435 times in a single day. AI reinvented the office, including the worst parts.
+
+Three cautions. This is a company describing its own product. (I also used that product, Claude, to help draft this essay and build the model below.) Anthropic says the volume of messages and code "almost certainly overstates" the real productivity gain. And its headcount kept growing on trend, so this is not a story about agents replacing the staff. What it does show is how fast the amount of work handed to AI can grow once a company is set up for it.
+
 ### 5. History: this has happened before, just slower
 
 When ATMs spread, **[bank-teller jobs didn't fall](https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm)**. Cheaper branches meant more branches, and tellers moved into sales and service. That's the best argument against me, and it's real. But the same story shows where it breaks: teller jobs did fall in the 2010s, once technology took over the whole transaction instead of part of it. Tools that do part of a job tend to grow it. Tools that do the whole task shrink it. AI is crossing that line on entry-level desk work.
@@ -79,7 +83,11 @@ The other lesson from history is about who pays. Around 1790, roughly nine in te
 
 Here's the mechanism that ties it together. AI learns from what's been written down: textbooks, documentation, everything a new graduate brings to their first job. It's much worse at what experienced people carry around in their heads: judgment, context, knowing when something is off. So AI substitutes for the new grad and complements the 45-year-old.
 
-That's why the first rung goes first. And it's why this isn't just a problem for 22-year-olds. **Seniors are made out of juniors.** Law, accounting, consulting, finance and engineering all run on apprenticeship. A firm that stops hiring juniors saves money now. An industry that does it runs out of experienced people in ten years.
+That's why the first rung goes first. And it's why this isn't just a problem for 22-year-olds. 
+
+Jensen Huang, who runs Nvidia and sells the chips all of this runs on, **[told a summit in Dubai in 2024](https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-advises-against-learning-to-code-leave-it-up-to-ai)** that kids no longer need to learn to code. "Everybody in the world is now a programmer," he said. What matters now is knowing a field: biology, teaching, manufacturing, farming. I'm living proof of the first half. But the second half raises a question he didn't answer. Where does anyone get that expertise, if the job where you used to pick it up is gone?
+
+**Seniors are made out of juniors.** Law, accounting, consulting, finance and engineering all run on apprenticeship. A firm that stops hiring juniors saves money now. An industry that does it runs out of experienced people in ten years.
 
 ---
 
@@ -104,6 +112,18 @@ But I could be wrong on timing, and maybe on size. So here's how you'll know:
 | Workers' share of output climbs back above 55% for four quarters | End of 2028 |
 
 If those happen, I'll say so.
+
+---
+
+## What if everything goes right?
+
+Say I'm wrong about the bad version. AI cures diseases, prices fall, and everyone gets a check. I'd still have a question: what do people do on a Tuesday?
+
+A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check can cover the rent. It can't do that.
+
+There's research behind this. The psychologist Marie Jahoda argued that a job quietly gives people five things besides money: structure to the day, contact with other people, status, activity, and the sense of being useful. A **[2023 review of the studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC10017486)** found that people with jobs had more of all five than people without them. Retirees were missing them almost as much as the unemployed were. It isn't destiny. All of it together, money included, explained about 19% of the differences in mental health, and plenty of people build a good life outside of work.
+
+But it means "we'll just send everyone a check" answers only half the question. The other half is who needs you, and for what.
 
 ---
 
