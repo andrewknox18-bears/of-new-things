@@ -109,22 +109,28 @@ If you manage that team, you probably feel safe. You're the one with the judgmen
 
 There's a test called the Remote Labor Index. It takes 240 real freelance projects that real clients paid real professionals to do, hands them to AI, and asks whether the result is at least as good. The average project took a person about 29 hours. In October 2025, the best AI passed 2.5% of them. *Thirteen months later, the best one passed [41%](https://labs.scale.com/leaderboard/rli).*
 
-METR, an independent research group, measures how long a task AI can finish on its own. In May 2024 the answer was about seven minutes. As of November it's [about 40 hours](https://metr.org/blog/2026-11-20-q4-2026-capability-update/), a full work week, at a coin-flip success rate. It has been doubling roughly every three and a half months.
+A test isn't the same as doing a job. Passing 41% means failing 59%, and you couldn't leave a coworker like that alone. But think about that strip mall, the one that takes a junior analyst a day or a week. **It's now inside the range of what these systems attempt.** And look at where they're strongest: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. *The gap is closing from the bottom up,* and the father is standing on the rung above the daughter's.
 
-Neither test is the same as doing a job. Passing 41% means failing 59%, and you couldn't leave a coworker like that alone. But think about that strip mall, the one that takes a junior analyst a day or a week. **It's now inside the range of what these systems attempt.** And look at where they're strongest: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. *The gap is closing from the bottom up,* and the father is standing on the rung above the daughter's.
+**Now look at the company furthest down this road.** Anthropic makes Claude, the AI I used to build my system. By this September, Claude was writing [more than 90%](https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm) of the contributions to the company's own code. And the company didn't shrink. In under two years, it grew more than *five times over.*
+
+But juniors went from [27% of its technical hires to 9%](https://www.anthropic.com/research/employment-at-anthropic).
+
+That isn't a company in trouble. It's a company that's winning. Nobody had to be fired. *The door just got narrower.*
 
 <details class="deeper" markdown="1"><summary>Go deeper: how much to trust the capability numbers</summary>
 <div class="deeper-body" markdown="1">
 
-**The 40-hour figure is rough.** METR's plausible range for one of the two top models runs from 13 hours to more than 2,600. Its tasks lean toward software, not real estate. And it finds AI still trails top experts on work that takes judgment. Even the low end is longer than a junior's workday.
+**A second test.** METR, an independent research group, measures how long a task AI can finish on its own. In May 2024 the answer was about seven minutes. As of November it's [about 40 hours](https://metr.org/blog/2026-11-20-q4-2026-capability-update/), a full work week, at a coin-flip success rate. It has been doubling roughly every three and a half months. But the 40 is rough. METR's plausible range for one of the two top models runs from 13 hours to more than 2,600. Its tasks lean toward software, not real estate. And it finds AI still trails top experts on work that takes judgment. Even the low end is longer than a junior's workday.
 
 **The 41% is one model.** The next best scored about 21%. The projects are mostly things like design, 3D modeling, video, data and web work, so it isn't a map of every office job. Half of them took a person under 12 hours.
 
-**The view from inside an AI company.** In October, Anthropic had [about 43,000 AI agents running at once](https://www.anthropic.com/institute/scaling-agents), next to about 5,300 employees. One team of agents buried itself in so much paperwork that it asked another agent for permission 61,435 times in a day. Anthropic says the volume "almost certainly overstates" the real productivity gain, and its headcount kept growing. So it isn't a story about replacing staff. It matters because it shows the quiet version: a company can take on far more work *without the next batch of juniors.*
+**The 9% is a share, not a count.** Anthropic was hiring a lot more people overall, so the number of juniors it hired may not have fallen. The report doesn't claim AI is the only cause. And this is a company that sells the tools it's describing.
+
+**What the work looks like in there now.** This week METR published [an outside look at Anthropic](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/). People hand projects to large teams of AI agents and often don't check in for a day or more. By late October, less than 3% of the recorded instructions those agents got came from people over chat. More than 45% came from a message board the agents use to talk to each other. METR didn't see them trying to undermine human control, but said it may be greatly understating the worst behavior, because the agents were so hard to follow. More activity isn't the same as more useful work, either. Still, notice how little room that leaves for *someone who's still learning the job.*
 
 **What a year looks like.** This month, an Anthropic employee gave the company's best model from January and its newest one [the same one-line prompt](https://simonwillison.net/2026/Dec/21/claude-5-6/) about a pelican riding a bicycle. The old one made a simple 14-second sketch. The new one made a nearly two-minute 3D short film with its own story and music, all in code. It's a company showing off its product, and it isn't office work. But it's one year.
 
-**My own bias.** I used Claude, which Anthropic makes, to help draft this essay and build the model below. Two of the examples here come from that company. Weigh them accordingly.
+**My own bias.** I used Claude, which Anthropic makes, to help draft this essay and build the model below. Several of the examples here are about that company. Weigh them accordingly.
 
 </div></details>
 
