@@ -74,7 +74,7 @@ LANES = [
  ("up", "Hiring more beginners", [
   ("Cognizant","Kathy Diaz, head of people","“We're actually hiring more entry-level graduates.”","Said in December 2026. She says AI makes new graduates useful faster, because they skip the repetitive work.",F27),
   ("Nokia","Its HR leadership","More early-career hiring in 2027.","Said in December 2026, looking ahead to next year.",F27),
-  ("IBM","Company announcement","Tripling entry-level hiring.","Announced in February 2026, including in jobs AI is changing, such as software development.","https://fortune.com/2026/04/27/salesforce-ceo-marc-benioff-hiring-1000-new-grads-ai-jobs/"),
+  ("IBM","Company announcement","Tripling entry-level hiring.","Announced in February 2026. The jobs were rewritten first: less routine coding, more time with clients and building new products. IBM didn't give exact numbers.","https://fortune.com/2026/04/27/salesforce-ceo-marc-benioff-hiring-1000-new-grads-ai-jobs/"),
  ]),
 ]
 # name, start, end (years), jobs, text
@@ -117,7 +117,7 @@ def nxt():
 </div>
 <p class="fig-part">Already on the calendar: about 19,500 announced job cuts that run past 2026</p>
 <div class="sched">{sch}<div class="yrs"><span></span><i>{g}</i></div></div>
-<figcaption>Plans and statements, not a forecast. The 19,500 adds up the five companies shown, all from the chart above, and some of those jobs may already be gone. Companies change plans. Surveys: <a href="https://www.conference-board.org/topics/ceo-confidence/index.cfm">Conference Board</a>, <a href="https://www.prnewswire.com/news-releases/the-great-ai-expectation-gap-95-of-ceos-expect-transformation-7-have-achieved-it-302972461.html">Teneo 2026</a>, <a href="https://www.teneo.com/vision2026/ai-a-workforce-multiplier/">Teneo 2025</a>, <a href="https://www.theedgesingapore.com/digitaledge/artificial-intelligence/companies-seeing-cost-savings-ai-more-likely-raise-spending">the 42% figure</a>.</figcaption>
+<figcaption>Plans and statements, not a forecast. Company sources: {", ".join(link(c,u) for _,_,ps in LANES for c,w,q,d,u in ps)}. The 19,500 adds up the five companies shown, all from the chart above, and some of those jobs may already be gone. Companies change plans. Surveys: <a href="https://www.conference-board.org/topics/ceo-confidence/index.cfm">Conference Board</a>, <a href="https://www.prnewswire.com/news-releases/the-great-ai-expectation-gap-95-of-ceos-expect-transformation-7-have-achieved-it-302972461.html">Teneo 2026</a>, <a href="https://www.teneo.com/vision2026/ai-a-workforce-multiplier/">Teneo 2025</a>, <a href="https://www.theedgesingapore.com/digitaledge/artificial-intelligence/companies-seeing-cost-savings-ai-more-likely-raise-spending">the 42% figure</a>.</figcaption>
 {table(["Company","Who","The short version","The detail"], rows)}
 </figure>'''
 
@@ -132,7 +132,7 @@ def size():
 <p class="fig-title">What we lived through, and what's exposed</p>
 <p class="fig-sub">Each dot is 100,000 American jobs. <span class="hint">Hover or tap either one.</span></p>
 <button type="button" class="szb tipon" {a}><b>Jobs lost in the China shock</b><span>2.4 million</span>{grid(24,24,30)}</button>
-<button type="button" class="szb tipon" {b}><b>Jobs in just two kinds of desk work</b><span>30.2 million. The red dots are one in ten.</span>{grid(302,30,30)}</button>
+<button type="button" class="szb tipon" {b}><b>Jobs in just two kinds of desk work</b><span>30.2 million. The red dots are one in ten, about 3 million.</span>{grid(302,30,30)}</button>
 <figcaption>Exposed doesn't mean lost. This compares sizes, and it isn't a forecast. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a> for the China shock, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a> for jobs in 2025 and the 2035 forecast.</figcaption>
 </figure>'''
 
