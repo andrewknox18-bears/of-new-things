@@ -20,7 +20,7 @@ Most Americans alive today have never felt the ground move like that. Even the b
 
 I first tried ChatGPT the week it came out, in November 2022, as a college freshman. It was clumsy and it made things up. That feels like a decade ago. It was *just four years.*
 
-I'm 23 now. Over the past six months I built an AI system for a hedge fund that does a real share of what junior analysts used to spend their days on: the research, the monitoring, the first drafts. And in case you've never met me, I have *zero* CS background. I was an economics and history major. I built this by teaching myself how AI can build something like it, and directing it toward what I had in mind.
+I'm 23 now. Over the past six months I built a hedge fund its own in-house terminal, end to end. It takes the fund's live positions, pairs them with research on the companies and the wider economy, and runs it all through an analysis layer held to hard rules. It watches for risk, plays out scenarios, and looks for outside events that could open up a trade. *That's a real share of what junior analysts used to spend their days on.* And in case you've never met me, I have *zero* CS background. I was an economics and history major. I built this by teaching myself how AI can build something like it, and directing it toward what I had in mind.
 
 **If I can do that, so can every firm with a budget and a reason to try.**
 
