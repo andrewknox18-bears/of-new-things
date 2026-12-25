@@ -12,7 +12,7 @@ I've been obsessed with history for as long as I can remember, mostly the stretc
 
 In January 1848, Alexis de Tocqueville stood up in the French parliament and warned his colleagues. They kept saying there was no danger, because nobody was rioting. *"I believe,"* he told them, *"that we are at this moment [sleeping on a volcano](https://gutenberg.org/cache/epub/37892/pg37892-images.html)."* About a month later, the king was gone.
 
-I'm not predicting a revolution. I'm saying that **quiet isn't the same as safe.**
+We're not in 1848. But I keep hearing a version of the same argument. *If this is such a big deal, where are all the layoffs?* **Back then, they were asking where the riots were.**
 
 Most Americans alive today have never felt the ground move like that. Even the big disruptions gave people room. They took years, sometimes decades, and they were scattered. One region's mills closed while another's opened. There was usually somewhere else to go, and time to get there.
 
@@ -20,11 +20,15 @@ Most Americans alive today have never felt the ground move like that. Even the b
 
 I first tried ChatGPT the week it came out, in November 2022, as a college freshman. It was clumsy and it made things up. That feels like a decade ago. It was *just four years.*
 
-I'm 23 now. Over the past six months I built a hedge fund its own in-house terminal, end to end. It takes the fund's live positions, pairs them with research on the companies and the wider economy, and runs it all through an analysis layer held to hard rules. It watches for risk, plays out scenarios, and looks for outside events that could open up a trade. *This was once a massive portion of what junior analysts spent their days doing, and many were paid well into the six figures to do it.* And in case you've never met me, I have *zero* CS background. I was an economics and history major. I built this by teaching myself how AI can build something like it, and directing it toward what I had in mind.
+I'm 23 now. Over the past six months I built a hedge fund its own in-house terminal, end to end. It takes the fund's live positions, pairs them with research on the companies and the wider economy, and runs it all through an analysis layer held to hard rules. It watches for risk, plays out scenarios, and looks for outside events that could open up a trade. *This was once a massive portion of what junior analysts spent their days doing, and many were paid well into the six figures to do it.*
+
+And in case you've never met me, I have *zero* CS background. I was an economics and history major. I built this by teaching myself how AI can build something like it, and directing it toward what I had in mind.
 
 **If I can do that, so can every firm with a budget and a reason to try.**
 
-Then it got personal. The work I'd automated was the kind of job I once planned to apply for. It's the kind my friends *are* applying for. It's the kind of job that daughter was counting on.
+Which is where it got personal. The work I'd automated was the kind of job I once planned to apply for. It's the kind of job that daughter was counting on.
+
+I'm not applying for it anymore. I'm working toward becoming a Surface Warfare Officer in the Navy, so if that goes how I hope, I won't be competing in a job market that keeps shrinking from the bottom up. *My friends already are.*
 
 So here's what I've come to believe. **The first job is disappearing, and that isn't the whole story. It's the first sign.** What scares me isn't only what's coming. It's how small our picture of it is, and how unwilling we are to take in the full scale.
 
@@ -276,7 +280,7 @@ None of us can stop this by ourselves. But that street goes wrong quietly, becau
 
 ## Of new things
 
-I've applied to be a Navy officer. If that goes how I hope, I won't be competing for these jobs. Part of the reason is that I think judgment, leadership and trust earned under real pressure will only get more valuable, and I'd rather spend the next few years building those.
+Part of why I want to serve in the Navy is that I think judgment, leadership and trust earned under real pressure will only get more valuable, and I'd rather spend the next few years building those.
 
 The title comes from a letter. In 1891, with factories remaking the world and workers paying for it, Pope Leo XIII wrote about what people owe each other when the machinery changes. It opened with two Latin words, *Rerum Novarum.* It's usually translated "of new things." It didn't stop the machines, and it didn't try to. It asked who they were for.
 
