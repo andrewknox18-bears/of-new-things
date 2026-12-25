@@ -8,27 +8,31 @@ Nobody connects it. Why would they? It's a kid, a dad, a deli and some houses.
 
 **I think it's one thing.** That street is made up, but I don't think it's far-fetched, and this essay is about how you get there.
 
-I've been obsessed with history for as long as I can remember, mostly the stretches where the rules people lived by got rewritten. The printing press. The factory. The two world wars. The people living through those moments rarely saw them clearly. They saw a bad year, or a strange season, or a job that didn't call back. History doesn't repeat itself, *but it often rhymes.*
+I've been obsessed with history for as long as I can remember, mostly the stretches where the rules people lived by got rewritten. The printing press. The factory. Two world wars. People living through those moments rarely saw them clearly. They saw a bad year, or a strange season, or a job that didn't call back. History doesn't repeat itself, *but it often rhymes.*
 
-There's a line people like to credit to Lenin, though [nobody has found him saying it](https://quoteinvestigator.com/2020/07/13/decades-weeks/): there are decades where nothing happens, and weeks where decades happen.
+In January 1848, Alexis de Tocqueville stood up in the French parliament and warned his colleagues. They kept saying there was no danger, because nobody was rioting. *"I believe,"* he told them, *"that we are at this moment [sleeping on a volcano](https://gutenberg.org/cache/epub/37892/pg37892-images.html)."* About a month later, the king was gone.
 
-Most Americans alive today have only known the first kind. Even the big disruptions gave people room. They took years, sometimes decades, and they were scattered. One region's mills closed while another's opened. There was usually somewhere else to go, and time to get there.
+I'm not predicting a revolution. I'm saying that **quiet isn't the same as safe.**
+
+Most Americans alive today have never felt the ground move like that. Even the big disruptions gave people room. They took years, sometimes decades, and they were scattered. One region's mills closed while another's opened. There was usually somewhere else to go, and time to get there.
 
 **This time is different.** It's arriving everywhere at once, in every office with an internet connection. And it's moving faster than schools, laws or careers know how to move.
 
 I first tried ChatGPT the week it came out, in November 2022, as a college freshman. It was clumsy and it made things up. That feels like a decade ago. It was *just four years.*
 
-I'm 23 now. Over the past six months I built an AI system for a hedge fund that does a real share of what junior analysts used to spend their days on: the research, the monitoring, the first drafts. I studied economics and history. I don't have a computer science degree. I built it by telling AI what to build.
+I'm 23 now. Over the past six months I built an AI system for a hedge fund that does a real share of what junior analysts used to spend their days on: the research, the monitoring, the first drafts. And in case you've never met me, I have *zero* CS background. I was an economics and history major. I built this by teaching myself how AI can build something like it, and directing it toward what I had in mind.
 
 **If I can do that, so can every firm with a budget and a reason to try.**
 
 Then it got personal. The work I'd automated was the kind of job I once planned to apply for. It's the kind my friends *are* applying for. It's the kind of job that daughter was counting on.
 
-So here's what I've come to believe. **The first job is disappearing, and that isn't the whole story. It's the first sign.** What scares me isn't only what's coming. It's how small our picture of it is.
+So here's what I've come to believe. **The first job is disappearing, and that isn't the whole story. It's the first sign.** What scares me isn't only what's coming. It's how small our picture of it is, and how unwilling we are to take in the full scale.
 
-Last month I wrote [an open letter to Santa Clara University](https://andrewknox18-bears.github.io/signs-of-the-times/), where I just graduated, about what this does to the value of a degree. One professor encouraged me to take a shorter version to a wider audience. This is the version for everyone else.
+Last month I wrote [an open letter to Santa Clara University](https://andrewknox18-bears.github.io/signs-of-the-times/), where I just graduated, about what this does to the value of a degree. It got real traction within the Santa Clara community, so I decided to take those ideas and rewrite them for a much broader audience. Much of what's here carries the same sentiment. *This one is for everyone else.*
 
-You shouldn't take my word for any of it. The key numbers link to their sources. There's a section on how I might be wrong, with dates, so you can check me later, and a model at the end you can run yourself. Read straight through and skip the drawers, or open them if you want the evidence.
+You don't have to take my word for it. I've pulled the numbers you need to see and linked to their sources. There are also plenty of opinions from the people closest to this, and the people with power over it, that are worth taking seriously. And I've built an interactive model so you can visualize different outcomes. Read straight through and skip the drawers, or open them if you want the evidence and more detail.
+
+There's also a section on how I might be wrong, *hopefully,* with dates so you can check me later. And when I say "hopefully," I mean it. I hope I'm proven wrong. If I'm right, I hope this helps you understand the situation better, and how it applies to your own life.
 
 I'm not selling anything. I just think this should be a dinner-table conversation *before* it's an emergency.
 
@@ -147,7 +151,13 @@ That isn't a company in trouble. It's a company that's winning. Nobody had to be
 
 ## 3. The street
 
-This is the part I think we're not picturing. So let me give it a size, and then walk you down it.
+This is the part I think we're not picturing.
+
+It isn't that nobody's worried. 72% of Americans say AI is [moving too fast](https://www.pewresearch.org/chart/72-of-americans-say-ai-is-moving-too-fast-up-from-early-2026/). But the mood is all over the place. About half are [more concerned than excited](https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/), 9% are more excited, and more than a third are both at once. And here's the gap that gets me: 71% expect AI to [mean fewer jobs](https://radioink.com/2026/10/06/seven-in-10-americans-expect-ai-to-cost-jobs-pew-finds/) in this country. Only 27% of workers worry that technology could [make their own job obsolete](https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology).
+
+*We think it's coming for somebody. We just don't think it's coming for our street.*
+
+I think most of us have grasped a fraction of what's coming, and I include myself. So let me give it a size, and then walk you down it.
 
 ### The size
 
@@ -177,7 +187,7 @@ Nobody in that story did anything wrong. They got the degree, the job and the ho
 
 Maybe only half of it happens. Maybe it's slower, or it happens somewhere else. But notice that it never looked like robots taking over. It looked like a tough market, then a bad break, then a slow spring at the deli. *From the inside, every piece of it looks like bad luck.*
 
-And it isn't like Covid. Covid proved how fast ordinary life can change, but most of it came back, because a virus passes. **You can't un-invent a technology.** If this goes the way I think it could, there's no reopening.
+And it isn't like Covid. There's a line people like to credit to Lenin, though [nobody has found him saying it](https://quoteinvestigator.com/2020/07/13/decades-weeks/): there are decades where nothing happens, and weeks where decades happen. March 2020 had a few of those weeks. But most of ordinary life came back, because a virus passes. **You can't un-invent a technology.** If this goes the way I think it could, there's no reopening.
 
 Underneath that street, four things are giving way.
 
