@@ -28,7 +28,7 @@ And in case you've never met me, I have *zero* CS background. I was an economics
 
 Which is where it got personal. The work I'd automated was the kind of job I once planned to apply for. It's the kind of job that daughter was counting on.
 
-I'm not applying for it anymore. I'm working toward becoming a Surface Warfare Officer in the Navy, so if that goes how I hope, I won't be competing in a job market that keeps shrinking from the bottom up. *My friends already are.*
+I'm not applying for it anymore. I've been preparing for Navy Officer Candidate School to become a Surface Warfare Officer, so I'm not competing in a job market that keeps shrinking from the bottom up. *My friends are.*
 
 So here's what I've come to believe. **The first job is disappearing, and that isn't the whole story. It's the first sign.** What scares me isn't only what's coming. It's how small our picture of it is, and how unwilling we are to take in the full scale.
 
