@@ -115,7 +115,7 @@ html = f"""<!DOCTYPE html>
 </header>
 {body}
 {model}
-<footer class="end col">Andrew Knox · Draft 9 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 10 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 {data}
 <script>{js}</script>

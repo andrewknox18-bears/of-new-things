@@ -201,9 +201,9 @@ So picture a commuter town. Good schools, a train to the city. I come from one. 
 
 Four doors down it's the same story with Simon, a year older, same major, same kind of school. At the grocery store, both sets of parents dodge the same question: *"So what's Sophie up to now?"* Nobody compares notes.
 
-**The third year, it's her father.** He's 52 and runs a team of nine at an insurance company, two accountants and seven analysts. Someone leaves, and the job leaves with them. Then someone else. Now it's a team of three, and nobody needs a manager for three. He gets a package and a kind email. He figures it'll take six months. Every job he applies for has four hundred people just like him.
+**The third year, it's her father, Mark.** He's 52 and runs a nine-person finance team at an insurance company. The first year, two people leave and nobody replaces them. The next year, two more. Then a reorganization takes another two. Now it's a team of three, and nobody needs a manager for three. He gets a package and a kind email. He figures it'll take six months. Every job he applies for has four hundred people just like him.
 
-A few months pass. He's watching Monday Night Football and not really watching it. He's thinking about what he was good at, which was making sure nine people got it right. One in-house model does their work now, and one director checks it. Everything he reads is AI this, AI that. Last week he found out what an API key is. Churchill called it his black dog. *He used to joke about that, back in 2008. He isn't joking now.*
+A few months pass. Mark has Monday Night Football on, but he isn't really watching. He's thinking about what he was good at, which was making sure nine people got it right. One in-house model does their work now, and one director checks it. Everything Mark reads is AI this, AI that. Last week he found out what an API key is. Winston Churchill called his depression the black dog. Mark used to joke about his own, back in 2008. *He isn't joking now.*
 
 **The fifth year, it reaches people who've never touched AI.** The deli by the station lived on commuters' breakfasts. The contractor used to have four kitchens lined up, and now he has one. Three houses on the same street go up for sale in the same spring. They were all bought on two office salaries, and there aren't as many people with two office salaries. The town runs on property taxes, so the next fight is over which teachers to keep.
 
@@ -233,7 +233,7 @@ Say I'm wrong about the bad version. AI cures diseases, prices fall, and everyon
 
 A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check can cover the rent. **It can't need you.**
 
-That's what the father lost. Not only the salary. The nine people who needed him to show up. This might be the most underrated part of the whole thing. If you only open one drawer, *open this one.*
+That's what Mark lost. Not only the salary. The nine people who needed him to show up. This might be the most underrated part of the whole thing. If you only open one drawer, *open this one.*
 
 <details class="deeper" markdown="1"><summary>Go deeper: what the research says about losing work</summary>
 <div class="deeper-body" markdown="1">
