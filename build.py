@@ -60,7 +60,7 @@ model = swap(model, "Months for the task length AI can finish to double. METR's 
 model = swap(model, "45% ≈ 2023 task-exposure scores. 70%+ = agents take most desk work.", "45% ≈ 2023 scores, which only measured chatbots. 70%+ = agents take most desk work. The best AI went from 1 in 40 freelance projects to 2 in 5 in thirteen months.")
 model = swap(model, "finds that length has doubled about every 7 months since 2019.", 'found that length doubled about every 7 months from 2019 on. Its <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">latest estimate</a> is every 3.6 months, with a plausible range of about 2 to 5. Anthropic\'s CEO, Dario Amodei, says that since this summer AI has been <a href="https://uk.finance.yahoo.com/news/anthropic-ai-improving-itself-could-103607733.html">"advancing drastically faster,"</a> because AI is now helping build the next AI. If he\'s right, the number keeps shrinking. He also runs a company that sells it.')
 model = swap(model, "About a quarter did in Oct. 2026 (Census). 2028½ = today's pace.", '"Use" is a low bar here: the business used AI for anything in the past two weeks (Census). It doesn\'t mean agents, and it doesn\'t mean layoffs. 24.6% said yes in late November 2026. 2028½ = today\'s pace.')
-model = swap(model, "and the Layoff Trap is the argument that competition closes it fast.</p>", "and the Layoff Trap is the argument that competition closes it fast.</p><p>Most firms that say yes are barely started: <a href="https://www.nber.org/system/files/working_papers/w35141/w35141.pdf">57% use it</a> in three or fewer parts of the business. The tipping point comes when enough rivals have cut their costs that holding out means losing customers. Turn on the switch above to see it. In this model, once AI can reliably do the work, everyone else follows within about a year and a half.</p>")
+model = swap(model, "and the Layoff Trap is the argument that competition closes it fast.</p>", "and the Layoff Trap is the argument that competition closes it fast.</p><p>Most firms that say yes are barely started: <a href=\"https://www.nber.org/system/files/working_papers/w35141/w35141.pdf\">57% use it</a> in three or fewer parts of the business. The tipping point comes when enough rivals have cut their costs that holding out means losing customers. Turn on the switch above to see it. In this model, once AI can reliably do the work, everyone else follows within about a year and a half.</p>")
 model = swap(model, "The degree step uses Santa Clara's price as its worked example.", 'The degree step uses Santa Clara\'s price as its worked example, and that\'s close to a best case: Forbes ranked it <a href="https://news.scu.edu/santa-clara-university-rises-in-national-rankings/">12th in the country</a> for highest-earning graduates.')
 js = swap(js, "measures about 7 since 2019.", "estimated 3.6 in November 2026, and about 7 since 2019.")
 js = swap(js, '{dbl:9,adopt:2029,', '{dbl:5,adopt:2029,')
@@ -119,7 +119,7 @@ html = f"""<!DOCTYPE html>
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 20 minutes to read · 25 with the drawers open</span>
+    <span>About 20 minutes to read · 26 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
