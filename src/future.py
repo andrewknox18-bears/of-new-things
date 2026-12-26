@@ -29,6 +29,7 @@ def html():
 <button type="button" data-p="70,70,20,8"><b>The hopeful one</b><span>AI gets much better, but most companies use it to help juniors instead of cutting them. New jobs show up.</span></button>
 <button type="button" data-p="70,70,60,3"><b>The middle one</b><span>The exact same AI. But most companies use it to cut junior jobs, and only some new ones show up.</span></button>
 <button type="button" data-p="90,90,70,1"><b>The one in this essay</b><span>Better AI, in almost every business. Seven in ten of them use it to cut junior jobs, and very few new ones show up.</span></button>
+<button type="button" data-p="95,95,85,0"><b>If nothing slows down</b><span>AI can do almost everything, almost every business uses it, most use it to cut, and no new jobs show up.</span></button>
 </div>
 <p class="pickn" id="f-pickn"></p></div>
 <div class="fgrid">
@@ -36,7 +37,7 @@ def html():
 <div class="fch"><div id="t-ch"><h3 class="fstp"><b>3</b>See where it goes</h3><h4>The AI: what it can do, and who's using it</h4><div id="f-ai"></div><p class="fit" id="f-ain"></p><h4>First jobs, compared with a world without AI</h4><div id="f-line"></div>
 <p class="fit" id="f-fit"></p></div></div>
 </div>
-<div class="film" id="t-film"><h3 class="fstp"><b>4</b>Watch what it does</h3><button type="button" id="f-watch">Watch it happen</button><span>A 50-second film of the future you just set</span></div>
+<div class="film" id="t-film"><h3 class="fstp"><b>4</b>Watch what it does</h3><button type="button" id="f-watch">Watch it happen</button><span>A 70-second film of the future you just set</span></div>
 <div id="t-yr"><h3 class="fstp"><b>5</b>Go through it year by year</h3>
 <div class="sty"><button type="button" id="f-play">Play</button><input type="range" id="f-t" min="2022" max="2035" step="1" value="2030" aria-label="Year"><span id="f-yr">2026</span></div>
 <div class="f3">
@@ -54,7 +55,7 @@ def html():
 <li><b>First jobs</b> shrink by three things multiplied together: what AI can do, how many businesses use it, and how many of those use it to cut. That's my simplification.</li>
 <li><b>Some cuts come early.</b> Hiring of young workers fell before AI could do much of the work. So companies that plan to cut start holding back before the AI is ready. I set how much using the studies below, so a match with the past means your answers are possible, not that they're right.</li>
 <li><b>New jobs</b> show up a year after the old ones go, at the same level.</li>
-<li><b>Experienced jobs</b> follow about a year later, and a bit less than half as much. <b>Managers</b> follow their teams. Those are my assumptions.</li>
+<li><b>Experienced jobs</b> follow about a year later. At first AI can do much less of their work than a beginner's. The better AI gets, the more that gap closes, because the projects in that test are ones professionals were paid to do. <b>Managers</b> follow their teams. Those are my assumptions.</li>
 <li><b>The company</b> has 100 office desks: 25 first jobs, 60 experienced people, 15 managers.</li>
 <li><b>The street</b> has 24 office paychecks in 12 of its houses, and eight recent graduates. One is back home even in a normal year. I assume 3 in 10 people who lose an office job find one that pays the same. If a house was bought recently on two salaries and one stops, it goes up for sale the next year.</li>
 </ul>
@@ -65,7 +66,7 @@ def html():
 </div>
 <div id="tour" role="dialog" aria-label="How this works" hidden><em id="tn"></em><b id="th"></b><p id="tb"></p><div><button type="button" id="tback">Back</button><button type="button" id="tnext">Next</button><button type="button" id="tend">Close</button></div></div>
 <dialog id="film" aria-label="The future you set"><canvas id="fc"></canvas><div id="fcap" aria-live="polite"></div><div id="fend" hidden><button type="button" id="fagain">Watch again</button><button type="button" id="fchange">Change my answers</button></div>
-<div class="fctl"><button type="button" id="fpp">Pause</button><input type="range" id="fscr" min="0" max="50" step="0.1" value="0" aria-label="Position in the film"><button type="button" id="fx">Close</button></div></dialog>'''
+<div class="fctl"><button type="button" id="fpp">Pause</button><button type="button" id="fx">Close</button><input type="range" id="fscr" min="0" max="70" step="0.1" value="0" aria-label="Position in the film"></div></dialog>'''
 
 def desks_slice(d,a,b):
     p = d.split("</button>")
@@ -88,7 +89,8 @@ CSS = r'''
 .how{margin:0 0 20px} .how button{font-family:var(--mono);font-size:14px;padding:9px 16px;border:1px solid var(--ink);border-radius:4px;background:none;color:var(--ink);cursor:pointer}
 #street .fstp{display:flex;align-items:center;gap:10px;font-size:20px;margin:0 0 14px} .fstp b{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:14px;font-weight:500}
 #street h4{font-family:var(--body);font-size:17px;font-weight:600;line-height:1.3;margin:0 0 6px}
-.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:1040px){.picks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .picks button{text-align:left;font-family:var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--strong);border-radius:5px;padding:14px 16px;cursor:pointer;display:flex;flex-direction:column;gap:5px}
 .picks button b{font-size:18px;line-height:1.25} .picks button span{font-size:15.5px;line-height:1.4;color:var(--soft)}
 .picks button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)} .picks button[aria-pressed=true] b{color:var(--red)}
@@ -114,10 +116,10 @@ CSS = r'''
 .w{fill:#ffcf70;transition:fill .45s} .w.up{fill:#10141f} .hs.kid .up{fill:#8fd6ff} .hs.x1 .b,.hs.x2 .b,.hs.x2 .a{fill:#10141f} .sale{opacity:0;transition:opacity .45s} .hs.fs1 .sale{opacity:1}
 .stkey{display:flex;flex-wrap:wrap;gap:4px 18px;font-family:var(--mono);font-size:12px;color:#b9b3a6} .stkey i{display:inline-block;width:10px;height:10px;margin-right:7px;vertical-align:-1px} .k1{background:#8fd6ff}.k2{background:#ffcf70}
 #film{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0b0e16;color:#f1ece0;overflow:hidden} #film::backdrop{background:#0b0e16}
-#fc{position:absolute;inset:0;width:100%;height:100%} #fcap{position:absolute;left:6%;right:6%;top:6%;font-family:var(--display);font-weight:600;font-size:clamp(25px,3.7vw,50px);line-height:1.16;text-align:center;text-wrap:balance}
+#fc{position:absolute;inset:0;width:100%;height:100%} #fcap{position:absolute;left:6%;right:6%;top:4.5%;font-family:var(--display);font-weight:600;font-size:clamp(25px,3.7vw,50px);line-height:1.16;text-align:center;text-wrap:balance}
 #fend{position:absolute;left:0;right:0;bottom:94px;text-align:center} #fend[hidden]{display:none}
 #film button{font-family:var(--mono);font-size:14px;background:none;border:1px solid #6d6a63;color:#f1ece0;border-radius:4px;padding:10px 16px;margin:4px;cursor:pointer} #fend #fagain{background:#f1ece0;color:#10141f}
-.fctl{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:12px 18px 16px} .fctl input{flex:1;min-width:0;accent-color:#ffcf70}
+.fctl{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:8px;padding:12px 84px 16px 18px} .fctl input{flex:1;min-width:0;accent-color:#ffcf70}
 @media (max-width:860px){.fgrid,.f3{grid-template-columns:minmax(0,1fr);gap:28px}.fsub{min-height:0}.scene .hss{grid-template-columns:repeat(5,minmax(0,1fr))}.film button{width:100%}.picks{grid-template-columns:minmax(0,1fr);gap:10px}.dks{gap:5px}}
 @media (prefers-reduced-motion:reduce){.w,.sale,.dk,.mb i{transition:none}}
 '''
@@ -139,7 +141,7 @@ function can(t,o){return t<=2026.86?past(RLI,t)/100:(41.3+(Math.max(o.can,41.3)-
 function use(t,o){if(t<=2026.9)return past(BIZ,t)/100;var a=lo(.246);return lg(a+(lo(Math.max(o.use,24.7)/100)-a)*Math.min(1.6,(t-2026.9)/4.1))}
 function run(o){var R=[],c=o.cut/100,b=o.new/10;
  for(var i=0;i<=52;i++){var t=2022.5+i/4,p=R[Math.max(0,i-4)],early=.3*c*Math.min(1,Math.max(0,(t-2022.9)/3.6)),
-  g1=Math.max(early,can(t,o)*use(t,o)*c),g2=.45*can(t-1,o)*use(t-1,o)*c,
+  g1=Math.max(early,can(t,o)*use(t,o)*c),g2=can(t-1,o)*can(t-1,o)*use(t-1,o)*c,
   g=[g1,g2,.9*(p?(25*p.g[0]+60*p.g[1])/85:0)],bk=p?p.g:[0,0,0],n=g.map(function(x,j){return Math.max(0,x-b*bk[j])});
   R.push({t:t,g:g,n:n,early:early>=g1,stop:(60*n[1]+15*n[2])/75*.7})}
  return R}
@@ -219,7 +221,7 @@ document.querySelectorAll('.hs').forEach(function(h,i){['pointerenter','focus','
 function show(k,v){return k==='new'?v+' in 10':v+'%'}
 function calc(){R=run(o);emptied();NAMES.forEach(function(k){$('f-'+k).value=o[k];$('fo-'+k).textContent=show(k,o[k])});
  var key=NAMES.map(function(k){return o[k]}).join();document.querySelectorAll('.picks button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===key)});picked(key);fit();ai();view()}
-function picked(key){var names={'70,70,20,8':'Compared with the middle one, the AI is the same. What people do with it is different, marked in red below. It doesn\'t match what\'s happened so far, so companies would have to change course.','70,70,60,3':'This is the one the others are compared with. Change an answer below and it turns red.','90,90,70,1':'Compared with the middle one, all four answers are different.'};
+function picked(key){var names={'70,70,20,8':'Compared with the middle one, the AI is the same. What people do with it is different, marked in red below. It doesn\'t match what\'s happened so far, so companies would have to change course.','70,70,60,3':'This is the one the others are compared with. Change an answer below and it turns red.','90,90,70,1':'Compared with the middle one, all four answers are different.','95,95,85,0':'This is the extreme. It\'s already harsher than what\'s happened so far.'};
  $('f-pickn').textContent=names[key]||'These are your own answers now. Anything in red is different from the middle one.';
  NAMES.forEach(function(k,i){$('f-'+k).closest('.fs').classList.toggle('chg',o[k]!==MID[i])})}
 NAMES.forEach(function(k){$('f-'+k).addEventListener('input',function(){o[k]=+this.value;calc()})});
@@ -231,7 +233,7 @@ $('f-t').addEventListener('input',function(){stop();Y=+this.value;view()});
 var ST=[['t-pick','t-pick','Start with a story','Each box is a different guess about what happens next. Tapping one just fills in the four answers below for you.'],
 ['t-sl','t-sl','These are the four answers','The first two are about the AI. The last two are about what people do with it. The small line on a slider is where that number is today, and red means it\'s different from the middle one.'],
 ['t-ch','t-ch','See where it goes','Every dot is real data. The lines after 2026 are your answers. On the second chart, if the red line misses the dots, your answers don\'t match what\'s already happened.'],
-['t-film','t-film','Watch your version','This plays your four answers as a 50-second film. Try the hopeful one, then the one in this essay.'],
+['t-film','t-film','Watch your version','This plays your four answers as a 70-second film. Try the hopeful one, then the one in this essay.'],
 ['t-yr','t-yr','See who it hits','Move the year. An empty desk is a job that\'s gone, and a dark window is that paycheck at home. Tap a dark house and it outlines the desk it lost.']],si=0,tour=$('tour');
 function step(n){document.querySelectorAll('.ton').forEach(function(e){e.classList.remove('ton')});si=n;var q=ST[n],e=$(q[1]);$('tn').textContent=(n+1)+' of '+ST.length;$('th').textContent=q[2];$('tb').textContent=q[3];$('tback').disabled=n===0;$('tnext').textContent=n===ST.length-1?'Done':'Next';tour.hidden=false;e.classList.add('ton');
  var h=e.getBoundingClientRect(),room=innerHeight-tour.offsetHeight-60,y=scrollY+h.top-Math.max(28,(room-h.height)/2);scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
@@ -239,7 +241,7 @@ function endTour(){tour.hidden=true;document.querySelectorAll('.ton').forEach(fu
 $('f-tour').onclick=function(){step(0);$('tnext').focus({preventScroll:true})};$('tback').onclick=function(){if(si)step(si-1)};$('tnext').onclick=function(){si<ST.length-1?step(si+1):endTour()};$('tend').onclick=endTour;
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!tour.hidden)endTour()});
 /* ---------- film ---------- */
-var D=$('film'),C=$('fc'),G=C.getContext('2d'),T=0,END=50,on=false,last=0,capNow='',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var D=$('film'),C=$('fc'),G=C.getContext('2d'),T=0,END=70,on=false,last=0,capNow='',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 var WARM='#ffcf70',COOL='#8fd6ff',INK='#f1ece0',DIM='#8d897f';
 function cl(x){return Math.max(0,Math.min(1,x))} function ez(x){x=cl(x);return x*x*(3-2*x)} function mix(a,b,t){return a+(b-a)*t}
 function rnd(i){var x=Math.sin(i*127.1+11.7)*43758.5453;return x-Math.floor(x)}
@@ -249,35 +251,60 @@ var goneAt=[];
 function prep(){ /* when each desk empties for good on this run, in film years */
  goneAt=[];for(var j=0;j<3;j++)for(var i=0;i<LV[j];i++){var at=null;for(var q=0;q<=52;q++){if(Math.round(LV[j]*R[q].n[j])>i){if(at==null)at=R[q].t}else at=null}goneAt[DO[j][i]]=at}}
 var P={};
-function story(){var e=R[52],s=street(R,2035),em=empty(e),n=em[0]+em[1]+em[2],team=Math.max(1,Math.round(9*(1-(25*e.n[0]+60*e.n[1])/85))),ok=s.lost<3&&e.n[0]<.12;P={e:e,s:s,n:n,team:team,ok:ok};
- var now=yr(R,2026).n[0];
- return [[0,2.6,'This is the future you picked.'],[2.6,5.4,'In 2022, AI could do about 36 seconds of work on its own.'],[5.4,7.6,'By 2024, seven minutes.'],[7.6,9.8,'By 2025, five hours.'],[9.8,13,'This year, a full work week.'],
- [13,16.4,'You said it keeps going. So put it to work.'],
- [16.4,20.4,now>.05?'The first jobs go quiet first. Nobody\'s fired. They just stop hiring.':'At first, almost nothing looks different.'],
- [20.4,24.6,e.n[1]>=.08?'Then the people who would have trained them.':'The experienced people mostly stay.'],
- [24.6,28,team<=7?'A team of nine is now a team of '+['','one','two','three','four','five','six','seven'][team]+'.':'The teams stay together.'],
- [28,31,n?'By 2035, '+n+' of 100 desks are empty.':'By 2035, every desk is filled.'],
- [31,34.4,'Everybody at those desks lives somewhere.'],
- [34.4,38,s.kids.length>=3?'\u201cIt\'s just a tough market.\u201d':'\u201cSophie got an offer!\u201d'],
- [38,41.4,s.cnt[4]?'\u201cBad luck about Mark.\u201d':s.lost>=1?'\u201cBad luck about the Nguyens.\u201d':'\u201cRemember when everyone was panicking?\u201d'],
- [41.4,44.6,s.sale.length>=3?'\u201cIt\'s been a slow spring.\u201d':s.kids.length>=3?'\u201cKids these days take longer.\u201d':'\u201cBusy spring.\u201d'],
- [44.6,50,ok?'The AI got better, and so did the jobs.':'From the inside, it all looked like bad luck.']]}
+function story(){var e=R[52],s=street(R,2035),em=empty(e),n=em[0]+em[1]+em[2],team=Math.max(1,Math.round(9*(1-(25*e.n[0]+60*e.n[1])/85))),ok=s.lost<2&&e.n[0]<.12;P={e:e,s:s,n:n,team:team,ok:ok};
+ var now=yr(R,2026).n[0],W=['','one','two','three','four','five','six','seven'];
+ return [[0,2.4,'Start with what\'s already real.'],[2.4,4.9,'In 2022, AI could do about 36 seconds of work on its own.'],[4.9,6.7,'By 2024, seven minutes.'],[6.7,8.7,'By 2025, five hours.'],[8.7,11.4,'This year, a full work week.'],
+ [11.4,14.6,'And it doesn\'t go home at five.'],[14.6,19,'At this pace, by the end of 2027: three months of work without stopping.'],
+ [19,22,'Paid projects it can do as well as a professional'],[22,25,'Code it writes at one of the top AI labs'],[25,28,'CEOs planning to cut junior jobs'],
+ [28,31,'Now here\'s the future you picked.'],
+ [31,35,now>.05?'The first jobs go quiet first. Nobody\'s fired. They just stop hiring.':'At first, almost nothing looks different.'],
+ [35,39.4,e.n[1]>=.08?'Then the people who would have trained them.':'The experienced people mostly stay.'],
+ [39.4,43,team<=7?'A team of nine is now a team of '+W[team]+'.':'The teams stay together.'],
+ [43,46.4,n?'By 2035, '+n+' of 100 desks are empty.':'By 2035, every desk is filled.'],
+ [46.4,49.4,'Everybody at those desks lives somewhere.'],
+ [49.4,52.8,s.kids.length>=3?'\u201cIt\'s just a tough market.\u201d':'\u201cSophie got an offer!\u201d'],
+ [52.8,56.4,s.cnt[4]?'\u201cBad luck about Mark.\u201d':s.lost>=1?'\u201cBad luck about the Nguyens.\u201d':'\u201cRemember when everyone was panicking?\u201d'],
+ [56.4,60,s.sale.length>=3?'\u201cIt\'s been a slow spring.\u201d':s.kids.length>=3?'\u201cKids these days take longer.\u201d':'\u201cBusy spring.\u201d'],
+ [60,65,ok?'The AI got better, and so did the jobs.':'From the inside, it all looked like bad luck.'],
+ [65,70,ok?'Same machines. People just used them differently.':s.kids.indexOf(4)>=0?'Sophie still thinks it\'s her own fault. It isn\'t.':'It wasn\'t.']]}
 var CAP=[];
 function draw(){var w=C.clientWidth,h=C.clientHeight,d=Math.min(2,devicePixelRatio||1);if(C.width!==Math.round(w*d)||C.height!==Math.round(h*d)){C.width=Math.round(w*d);C.height=Math.round(h*d)}
  G.setTransform(d,0,0,d,0,0);G.globalAlpha=1;G.fillStyle='#0b0e16';G.fillRect(0,0,w,h);
  var tall=h>w,top=h*.24,bot=h-88,c='';CAP.forEach(function(q){if(T>=q[0]&&T<q[1]||q[1]===END&&T>=END)c=q[2]});if(c!==capNow){capNow=c;$('fcap').textContent=c}
- var a2=ez((T-2.4)/.8)*(1-ez((T-13)/.8)),a1=ez((T-13.6)/1)*(1-ez((T-30.4)/.9)),a3=ez((T-31)/1)*(1-ez((T-44.2)/.8)),a4=ez((T-44.9)/1);
- if(a1>.01)company(w,h,top,bot,tall,a1);if(a2>.01)week(w,h,top,bot,tall,a2);if(a3>.01)homes(w,h,top,bot,tall,a3);if(a4>.01)card(w,h,top,bot,tall,a4);G.globalAlpha=1;
+ var a2=ez((T-2)/.7)*(1-ez((T-11.2)/.5)),a5=ez((T-11.4)/.5)*(1-ez((T-14.3)/.4)),a6=ez((T-14.6)/.5)*(1-ez((T-18.5)/.5)),a1=ez((T-28.2)/.8)*(1-ez((T-45.8)/.8)),a3=ez((T-46.5)/.9)*(1-ez((T-59.5)/.6)),a4=ez((T-60.1)/.8);
+ if(a1>.01)company(w,h,top,bot,tall,a1);if(a2>.01)week(w,h,top,bot,tall,a2);if(a5>.01)nights(w,h,top,bot,tall,a5);if(a6>.01)months(w,h,top,bot,tall,a6);if(T>19&&T<28)stat(w,h,top,bot,tall);if(a3>.01)homes(w,h,top,bot,tall,a3);if(a4>.01)card(w,h,top,bot,tall,a4);G.globalAlpha=1;
  $('fend').hidden=T<END;$('fscr').value=T;$('fpp').textContent=on?'Pause':T>=END?'Replay':'Play'}
-function company(w,h,top,bot,tall,al){var y=2022.5+13*cl((T-16)/12),cols=tall?10:15,rows=tall?11:7,yh=Math.min(64,h*.08),H=bot-top-yh-10,s=Math.min((w*.9)/cols,H/(rows+1)),x0=w/2-cols*s/2,y0=top+yh+8;
- G.globalAlpha=al;tx(String(Math.min(2035,Math.floor(y))),w/2,top+yh*.8,yh,DIM);
- var gap=s*.35,row=0;[[0,15],[15,75],[75,100]].forEach(function(b,k){for(var i=b[0];i<b[1];i++){var n=i-b[0],cx=x0+(n%cols+.5)*s,cy=y0+(row+Math.floor(n/cols)+.5)*s+k*gap,g=goneAt[i],in_=ez((T-13.8-rnd(i)*1.4)/.5),out=g==null?0:cl((y-g-rnd(i)*.24)/.35),r=s*.33;
-   G.globalAlpha=al*in_;G.strokeStyle='#3a4157';G.lineWidth=1.5;G.beginPath();G.roundRect(cx-r,cy-r,2*r,2*r,s*.08);G.stroke();
-   G.globalAlpha=al*in_*(1-out);G.fillStyle=WARM;G.fill();
-   if(g!=null&&!calm){var f=(y-g-rnd(i)*.24)/1.5;if(f>0&&f<1){G.globalAlpha=al*(1-f);G.beginPath();G.arc(cx+Math.sin(f*5+i)*s*.2,cy-f*s*3.2,s*.13,0,7);G.fill()}}}
+/* a light that is about to go out flickers first */
+function flick(i,x){if(x<=0)return 1;if(x>=1)return 0;if(calm)return 1-x;return (Math.sin(x*41+i*3)>-.1+x*.9?1:.18)*(1-x*.35)}
+function company(w,h,top,bot,tall,al){var y=2022.5+13*cl((T-31)/12.6),t=Math.min(2035.5,y),cols=tall?10:15,rows=tall?11:7,yh=Math.min(60,h*.075),fs=tall?12:15,H=bot-top-yh-fs-22,s=Math.min((w*.9)/cols,H/(rows+2)),x0=w/2-cols*s/2,y0=top+yh+fs+26,lit=0,row=0,gap=s*.62;
+ for(var j=0;j<100;j++)if(goneAt[j]==null||goneAt[j]>y)lit++;
+ var gl=G.createRadialGradient(w/2,y0+H/2,0,w/2,y0+H/2,Math.max(w*.5,H*.8));gl.addColorStop(0,'rgba(255,190,90,'+(.2*Math.pow(lit/100,1.6)).toFixed(3)+')');gl.addColorStop(1,'rgba(255,190,90,0)');G.globalAlpha=al;G.fillStyle=gl;G.fillRect(0,0,w,h);
+ tx(String(Math.min(2035,Math.floor(y))),w/2,top+yh*.72,yh,INK);
+ var A=Math.round(100*can(t,o)),B=Math.round(100*use(t,o));
+ tx('AI can do '+(A<1?'under 1':A)+'% of paid projects'+(tall?'':'   \u00b7   '+(B<1?'under 1':B)+'% of businesses use it   \u00b7   '+(100-lit)+' desks empty'),w/2,top+yh+fs*.9,fs,WARM,'center','m');
+ [[0,15,'Managers'],[15,75,'Experienced'],[75,100,'First jobs']].forEach(function(b,k){G.globalAlpha=al;tx(b[2],x0+s*.17,y0+row*s+k*gap+gap*.68,Math.max(10,Math.min(14,s*.3)),DIM,'left','m');
+  for(var i=b[0];i<b[1];i++){var n=i-b[0],cx=x0+(n%cols+.5)*s,cy=y0+(row+Math.floor(n/cols)+.5)*s+(k+1)*gap,g=goneAt[i],in_=ez((T-28.4-rnd(i)*1.2)/.4),v=g==null?1:flick(i,(y-g-rnd(i)*.24)/.5),q=s*.35;
+   G.globalAlpha=al*in_;G.strokeStyle='#2b3145';G.lineWidth=1.5;G.beginPath();G.roundRect(cx-q,cy-q,2*q,2*q,s*.08);G.stroke();
+   if(v>0){G.globalAlpha=al*in_*v;G.fillStyle=WARM;G.fill()}}
   row+=Math.ceil((b[1]-b[0])/cols)})}
+/* seven days, round the clock: the 40 office hours are already lit, then nights and weekends fill */
+function nights(w,h,top,bot,tall,al){var H=bot-top-60,cs=Math.min(w*.9/7,150),rh=H/24,x0=w/2-cs*3.5,y0=top+34,p=calm?1:cl((T-11.9)/1.9);
+ for(var d=0;d<7;d++){G.globalAlpha=al;tx(['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][d],x0+(d+.5)*cs,y0-10,tall?12:16,DIM,'center','m');
+  for(var k=0;k<24;k++){var off=d<5&&k>=9&&k<17,f=off?1:cl(p*1.35*8-(d+(k<9?k+7:k-17)/24)*1);G.globalAlpha=al*(.12+.88*f);G.fillStyle=f>0?WARM:'#3a4157';G.fillRect(x0+d*cs+3,y0+k*rh+1,cs-6,Math.max(2,rh-2))}}
+ G.globalAlpha=al;tx('Midnight to midnight, all seven days',w/2,bot-4,tall?11:14,DIM,'center','m')}
+/* METR trend: 40 hours doubling every 3.6 months is about 500 hours, or 12 to 13 work weeks, by the end of 2027 */
+function months(w,h,top,bot,tall,al){var cols=tall?3:4,rows=12/cols,H=bot-top-56,bw=Math.min(w*.9/cols,H/rows*2.1),bh=H/rows,x0=w/2-cols*bw/2,p=calm?12:12*ez((T-15)/2.7);
+ for(var m=0;m<12;m++){var X=x0+(m%cols)*bw+bw*.05,Y0=top+Math.floor(m/cols)*bh+20,cw=bw*.9/5,ch=(bh-34)/8;G.globalAlpha=al;tx('Week '+(m+1),X,Y0-5,tall?10:13,DIM,'left','m');
+  for(var d=0;d<5;d++)for(var k=0;k<8;k++){var f=cl((p-m)*40-(d*8+k));G.globalAlpha=al*(.2+.8*f);G.fillStyle=f>0?WARM:'#3a4157';G.fillRect(X+d*cw,Y0+k*ch,cw-2,Math.max(1.5,ch-1.5))}}
+ G.globalAlpha=al;tx(tall?'If METR\'s trend holds. Not a measurement.':'If METR\'s trend holds. A projection, not a measurement.',w/2,bot-2,tall?11:14,DIM,'center','m')}
+/* three real before-and-afters */
+var FACT=[[19,'2.5%','41%',2.5,41,'%','In thirteen months','Remote Labor Index'],[22,'A few %','Over 90%',4,90,'%','In under two years','Anthropic, SEC filing'],[25,'17%','43%',17,43,'%','In one year','Survey of CEOs']];
+function stat(w,h,top,bot,tall){FACT.forEach(function(q,i){var t=T-q[0];if(t<0||t>=3)return;var al=ez(t/.35)*(1-ez((t-2.65)/.35)),p=calm?1:ez((t-.55)/1.1),v=q[3]+(q[4]-q[3])*p,cy=(top+bot)/2,big=Math.min(h*.3,w*(tall?.3:.2)),bw=Math.min(w*.8,900);
+  G.globalAlpha=al;tx(p<.02?q[1]:p>=1?q[2]:(v<10?v.toFixed(1):Math.round(v))+q[5],w/2,cy+big*.18,p<.02&&i===1||p>=1&&i===1?big*.72:big,WARM);
+  G.fillStyle='#232a3d';G.fillRect(w/2-bw/2,cy+big*.42,bw,12);G.fillStyle=WARM;G.fillRect(w/2-bw/2,cy+big*.42,bw*v/100,12);G.fillStyle=INK;G.fillRect(w/2-bw/2+bw*q[3]/100-1.5,cy+big*.42-7,3,26);
+  G.globalAlpha=al*ez((t-1.3)/.4);tx(q[6],w/2,cy+big*.42+54,tall?20:28,INK);tx(q[7],w/2,cy+big*.42+84,tall?12:15,DIM,'center','m')})}
 function week(w,h,top,bot,tall,al){ /* one work week, 5 days x 8 hours, filled by the longest task AI can finish */
- var K=[[2.6,.01],[5.4,.117],[7.6,5.33],[9.8,40]],v=0,yl='2022';K.forEach(function(k,i){if(T>=k[0]){var a=i?K[i-1][1]:0;v=a+(k[1]-a)*ez((T-k[0])/(i===3?1.9:.9));yl=['2022','2024','2025','2026'][i]}});
+ var K=[[2.4,.01],[4.9,.117],[6.7,5.33],[8.7,40]],v=0,yl='2022';K.forEach(function(k,i){if(T>=k[0]){var a=i?K[i-1][1]:0;v=a+(k[1]-a)*ez((T-k[0])/(i===3?1.9:.9));yl=['2022','2024','2025','2026'][i]}});
  var yh=Math.min(60,h*.08),H=bot-top-yh-60,cs=Math.min(w*.88/5,H/8*2.3),rh=Math.min(H/8,cs*.62),x0=w/2-cs*2.5,y0=top+yh+34;
  G.globalAlpha=al;tx(yl,w/2,top+yh*.75,yh,DIM);
 
@@ -285,16 +312,18 @@ function week(w,h,top,bot,tall,al){ /* one work week, 5 days x 8 hours, filled b
  for(var d=0;d<5;d++){G.globalAlpha=al;tx(['Mon','Tue','Wed','Thu','Fri'][d],x0+(d+.5)*cs,y0-10,tall?13:16,DIM,'center','m');
   for(var k=0;k<8;k++){var x=x0+d*cs+4,y=y0+k*rh+3,f=cl(v-(d*8+k));G.globalAlpha=al;G.strokeStyle='#3a4157';G.lineWidth=1.5;G.beginPath();G.roundRect(x,y,cs-8,rh-6,4);G.stroke();
    if(f>0){G.fillStyle=WARM;G.beginPath();G.roundRect(x,y,cs-8,Math.max(2,(rh-6)*f),f<.1?1:4);G.fill()}}}}
-function homes(w,h,top,bot,tall,al){var f=cl((T-33.4)/10.6),yf=2026+9*f,y=Math.min(2035,Math.floor(yf)),s=street(R,y),cols=tall?4:10,rows=20/cols,yh=Math.min(60,h*.075),cw=Math.min(w*.93/cols,(bot-top-yh)/rows/1.32),x0=w/2-cols*cw/2,hh=cw*1.27,y0=top+yh+Math.max(0,(bot-top-yh-rows*hh)/2);
- G.globalAlpha=al;tx(String(y),w/2,top+yh*.75,yh,DIM);
+function homes(w,h,top,bot,tall,al){var f=cl((T-48.6)/10.6),yf=2026+9*f,y=Math.min(2035,Math.floor(yf)),s=street(R,y),pv=street(R,Math.max(2026,y-1)),fr=(yf-Math.floor(yf))/.45,cols=tall?4:10,rows=20/cols,yh=Math.min(60,h*.075),cw=Math.min(w*.93/cols,(bot-top-yh)/rows/1.32),x0=w/2-cols*cw/2,hh=cw*1.27,y0=top+yh+Math.max(0,(bot-top-yh-rows*hh)/2);
+ G.globalAlpha=al;tx(String(y),w/2,top+yh*.75,yh,INK);
  for(var i=0;i<20;i++){var z=cw/60*.86,x=x0+(i%cols)*cw+cw*.07,yy=y0+Math.floor(i/cols)*hh,c=Math.min(2,(s.cnt[i]||0)+(s.slow&&LOCAL.indexOf(i)>=0?1:0)),kid=s.kids.indexOf(i)>=0;
   G.save();G.translate(x,yy);G.scale(z,z);G.globalAlpha=al;
   G.fillStyle='#232a42';G.beginPath();G.moveTo(4,34);G.lineTo(30,10);G.lineTo(56,34);G.fill();G.fillStyle=['#39436a','#443f63','#34495f'][i%3];G.fillRect(8,33,44,35);G.fillStyle='#1c2236';G.fillRect(26,50,8,18);
-  function win(X,Y0,W0,H0,c,l){G.fillStyle=l?c:'#0b0e16';if(l){G.shadowColor=c;G.shadowBlur=14}G.fillRect(X,Y0,W0,H0);G.shadowBlur=0}
-  win(25,21,10,10,COOL,kid);win(12,45,11,12,WARM,c<2);win(37,45,11,12,WARM,c<1);
+  function win(X,Y0,W0,H0,c,l){G.fillStyle='#0b0e16';G.fillRect(X,Y0,W0,H0);if(l){G.globalAlpha=al*l;G.fillStyle=c;G.shadowColor=c;G.shadowBlur=16;G.fillRect(X,Y0,W0,H0);G.shadowBlur=0;G.globalAlpha=al}}
+  var pc=Math.min(2,(pv.cnt[i]||0)+(pv.slow&&LOCAL.indexOf(i)>=0?1:0)),fl=function(k){return c<k?1:pc<k&&fr<1&&y>2026?flick(i,fr):0};
+  win(25,21,10,10,COOL,kid?1:0);win(12,45,11,12,WARM,fl(2));win(37,45,11,12,WARM,fl(1));
+  if(i===4){G.globalAlpha=al*ez((T-48.6)/.8);tx('Sophie and Mark',30,5,8.4,INK,'center','m');G.globalAlpha=al}
   if(s.sale.indexOf(i)>=0){G.fillStyle=INK;G.fillRect(49,56,1.6,15);G.fillStyle='#d4566a';G.fillRect(39,50,22,11);tx('SALE',50,58.3,7,'#fff')}G.restore()}}
 function card(w,h,top,bot,tall,al){var s=P.s,rows=[[Math.round(100*(1-P.e.n[0]))+'%','of first jobs left'],[s.lost+' of 24','office paychecks stopped'],[s.kids.length+' of 8','graduates back home']],H=(bot-top-70)/3,big=Math.min(H*.62,w*.13,110);
- rows.forEach(function(r,i){G.globalAlpha=al*ez((T-45.2-i*.7)/.7);var y=top+H*(i+.62);if(tall){tx(r[0],w/2,y,big*1.1,i===0?'#e07a86':i===1?WARM:COOL);tx(r[1],w/2,y+26,16,INK,'center','m')}else{tx(r[0],w/2-18,y,big,i===0?'#e07a86':i===1?WARM:COOL,'right');tx(r[1],w/2+18,y-big*.12,Math.min(24,w*.02),INK,'left','m')}})}
+ rows.forEach(function(r,i){G.globalAlpha=al*ez((T-60.4-i*.7)/.6);var y=top+H*(i+.62);if(tall){tx(r[0],w/2,y,big*1.1,i===0?'#e07a86':i===1?WARM:COOL);tx(r[1],w/2,y+26,16,INK,'center','m')}else{tx(r[0],w/2-18,y,big,i===0?'#e07a86':i===1?WARM:COOL,'right');tx(r[1],w/2+18,y-big*.12,Math.min(24,w*.02),INK,'left','m')}})}
 function tick(n){if(!on)return;T=Math.min(END,T+Math.min(.1,(n-last)/1000));last=n;if(T>=END)on=false;draw();if(on)requestAnimationFrame(tick)}
 function go(){if(T>=END)T=0;on=true;last=performance.now();draw();requestAnimationFrame(tick)}
 function openFilm(){if(!tour.hidden)endTour();stop();view();prep();CAP=story();T=0;capNow='';D.showModal();document.documentElement.style.overflow='hidden';(document.fonts?document.fonts.ready:Promise.resolve()).then(go)}
