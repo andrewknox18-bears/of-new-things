@@ -109,7 +109,7 @@ But look at what "beginner" means now. IBM's head of HR says AI can do [most of 
 
 <div id="chart-next"></div>
 
-Take it with a grain of salt. These are public statements. Nobody outside the room knows what's said in it. A CEO has every reason to sound bold about AI to investors and gentle about it to employees. *No one is going to stand up and tell the company he's planning to cut a third of it next year.*
+Take it with a grain of salt. These are public statements. A CEO has every reason to sound bold about AI to investors and gentle about it to employees. *No one is going to stand up and tell the company he's planning to cut a third of it next year.*
 
 So watch the big companies. A little over half of all CEOs say AI is adding entry-level jobs. Above $10 billion in revenue, it's 13%.
 
@@ -119,7 +119,7 @@ If you manage that team, you probably feel safe. But a manager needs people to m
 
 **And the technology isn't standing still.** This is where most people's picture is furthest out of date.
 
-There's a test called the Remote Labor Index. It takes 240 real projects that clients paid professionals to do, about 29 hours of work on average, and asks whether AI's version is at least as good. In October 2025, the best AI pulled that off on 1 project in 40. *Thirteen months later, it was [2 in 5](https://labs.scale.com/leaderboard/rli).*
+There's a test called the Remote Labor Index. It takes 240 real projects that clients paid professionals to do and asks whether AI's version is at least as good. In October 2025, the best AI pulled that off on 1 project in 40. *Thirteen months later, it was [2 in 5](https://labs.scale.com/leaderboard/rli).*
 
 It still fails the other three. But think about that strip mall. **It's now inside the range of what these systems attempt.**
 
@@ -203,21 +203,23 @@ Four doors down it's the same story with Simon, a year older, same major, same k
 
 **The third year, it's her father, Mark.** He's 52 and runs a nine-person finance team at an insurance company. The first year, two people leave and nobody replaces them. The next year, two more. Then a reorganization takes another two. Now it's a team of three, and nobody needs a manager for three. He gets a package and a kind email. He figures it'll take six months. Every job he applies for has four hundred people just like him.
 
-A few months pass. Mark has Monday Night Football on, but he isn't really watching. He's thinking about what he was good at, which was making sure nine people got it right. One in-house model does their work now, and one director checks it. Everything Mark reads is AI this, AI that. Last week he found out what an API key is. Winston Churchill called his depression the black dog. Mark used to joke about his own, back in 2008. *He isn't joking now.*
+A few months pass. Mark has Monday Night Football on, but he isn't really watching. He's thinking about what he was good at, which was making sure nine people got it right. A team of AI agents does their work now. When a number doesn't match, nobody calls the vendor. The agents message the vendor's agents. One director checks the results. Everything Mark reads is AI this, AI that. Last week he found out what an API key is. Winston Churchill called his depression the black dog. Mark used to joke about his own, back in 2008. *He isn't joking now.*
 
-**The fifth year, it reaches people who've never touched AI.** The deli by the station lived on commuters' breakfasts. The contractor used to have four kitchens lined up, and now he has one. Three houses on the same street go up for sale in the same spring. They were all bought on two office salaries, and there aren't as many people with two office salaries. The town runs on property taxes, so the next fight is over which teachers to keep.
+It was never a glamorous job. But for years, nine people needed him to show up. We'll come back to that.
+
+**The fifth year, it reaches people who've never touched AI.** The deli by the station lived on commuters' breakfasts. The contractor used to have four kitchens lined up, and now he has one. Three houses on the same street go up for sale in the same spring. They were all bought on two office salaries, and there aren't as many people with two office salaries. The town runs on property taxes, so the incoming fight is over which teachers to keep.
 
 Nobody in that story did anything wrong. They all worked hard, day in, day out. They got the degree, the job and the house. When the factories closed, people in those towns were told to go get an education. **What do you tell the people who already did?**
 
-Like I said earlier, *hopefully* I'm wrong. Maybe only half of it happens. Maybe it's slower, or it happens somewhere else. But notice that it never looked like robots taking over. It looked like a tough market, then a bad break, then a slow spring at the deli. *From the inside, every piece of it looks like bad luck.*
+Like I said earlier, *hopefully* I'm wrong. Maybe only half of it happens. But notice that it never looked like robots taking over. It looked like a tough market, then a bad break, then a slow spring at the deli. *From the inside, every piece of it looks like bad luck.*
 
-And it isn't like Covid. Most of ordinary life came back after Covid, because a virus passes. **You can't un-invent a technology.** If this goes the way I think it could, there's no reopening.
+And it isn't like Covid. Most of ordinary life came back after Covid, because a virus passes. **You can't un-invent a technology, especially one that keeps getting more capable, faster.** If this goes the way I think it could, there's no reopening.
 
 Underneath that street, four things are giving way.
 
 ### The money
 
-For most of modern life there's been a deal. You work, the economy grows, and you get a share. That share is shrinking. Workers now get [52.7%](https://www.bls.gov/news.release/archives/prod2_12082026.htm) of what American businesses produce, the lowest since records began in 1947. Last quarter, output grew at a 4.9% annual rate *while hours worked didn't grow at all.*
+For most of modern life there's been a deal. You work, the economy grows, and you get a share. That share is shrinking. Workers now get [52.7%](https://www.bls.gov/news.release/archives/prod2_12082026.htm) of what American businesses produce, the lowest since records began in 1947.
 
 If that keeps going, the question stops being "how do I climb the ladder?" and becomes "do I own any of it?" Most people don't own much. Their wealth *is* their job. **An economy that needs fewer workers still needs customers, and right now those are the same people.** That's the deli.
 
@@ -225,7 +227,7 @@ If that keeps going, the question stops being "how do I climb the ladder?" and b
 
 Jensen Huang, who runs Nvidia, [told a summit in 2024](https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huang-advises-against-learning-to-code-leave-it-up-to-ai) that kids no longer need to learn to code. What matters now, he said, is really knowing a field. I'm living proof of the first half. But he left a question open: *where does anyone get that expertise, if the job where you used to pick it up is gone?*
 
-AI learns from what's written down, which is most of what a new graduate brings. It's weaker at what experienced people carry in their heads: judgment, context, knowing when something is off. So it replaces the daughter and helps the father. That works great for him, for a while. But **seniors are made out of juniors.** A firm that stops hiring juniors saves money this year. An industry that does it could run out of experienced people in five to ten.
+AI learns from what's written down, which is most of what a new graduate brings. It's weaker at what experienced people carry in their heads: judgment, context, knowing when something is off. So it replaces the daughter and helps the father. That works great for him, for a while. (Until there's no team left to run. That's what happened to Mark.) But **seniors are made out of juniors.** A firm that stops hiring juniors saves money this year. An industry that does it could run out of experienced people in five to ten.
 
 ### The purpose
 
@@ -233,7 +235,7 @@ Say I'm wrong about the bad version. AI cures diseases, prices fall, and everyon
 
 A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check can cover the rent. **It can't need you.**
 
-That's what Mark lost. Not only the salary. The nine people who needed him to show up. This might be the most underrated part of the whole thing. If you only open one drawer, *open this one.*
+That's what Mark lost. Not only the salary. *The nine people.* This might be the most underrated part of the whole thing. If you only open one drawer, *open this one.*
 
 <details class="deeper" markdown="1"><summary>Go deeper: what the research says about losing work</summary>
 <div class="deeper-body" markdown="1">
@@ -250,7 +252,7 @@ In the summer of 1932, about [17,000 World War I veterans](https://en.wikipedia.
 
 They had a promise in writing. Today's graduates don't. What they have is the unwritten version: *do well in school, borrow the money, get the degree, and there will be a place for you.* Nobody signed it. But a whole generation has organized their lives around it, and so have their parents.
 
-Without one check to demand, that's harder to organize around. But the group is far bigger. This could be the daughter, her father, the man who owns the deli, and the parents four doors down who are still paying the loan. *They just haven't compared notes yet.* Already, [62% of Americans](https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society) want more regulation of AI, with majorities in both parties.
+Without one check to demand, that's harder to organize around. But the group is far bigger. This could be the daughter, her father, the man who owns the deli, and the parents four doors down who are still paying the loan. *They just haven't compared notes yet.* Already, [62% of Americans](https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society) want more regulation of AI, including majorities in both parties.
 
 **My bet, and it is a bet: this becomes one of the defining fights in American politics before the decade is out, and it won't split neatly into left and right.**
 
@@ -266,7 +268,7 @@ Maybe that street never happens. Maybe the daughter gets a job by October, the f
 - **Big technologies are usually slow.** Electricity took about 40 years to show up in productivity numbers, because factories had to be rebuilt around it.
 - **We've heard this before.** People have predicted the end of work since the loom, and so far they've been wrong.
 
-Here's why I still land where I do. Plans aren't hires: that survey's projection comes from about 150 employers. Recruiters also don't always know what's being decided a few floors up. The economy-wide numbers are mostly mid-career people, protected by experience AI doesn't replace yet. And slow adoption is about rebuilding a company. *Not posting the daughter's job needs no rebuilding at all.*
+Here's why I still land where I do. Plans aren't hires: that survey's projection comes from about 150 employers. Recruiters also don't always know what's being decided, or even talked about, by the executives a few floors up. The economy-wide numbers are mostly mid-career people, protected by experience AI doesn't replace yet. And slow adoption is about rebuilding a company. *Not posting the daughter's job needs no rebuilding at all.*
 
 But if employers really do hire 14% more graduates next year, I'll have to rethink this. So here's how you'll know which street we're on.
 
@@ -292,21 +294,21 @@ If those happen, I'll say so, and I'll be glad to.
 
 ## 5. What you can do from your own front door
 
-None of us can stop this by ourselves. But that street goes wrong quietly, because everybody on it thinks they're alone.
+That street goes wrong quietly, because everybody on it thinks they're alone.
 
 **If you're the daughter:** knowing how to use AI is the floor. Everyone will have it. Someone well connected at Santa Clara told me employers have said it to him directly: they'll hand applicants a problem, watch them solve it with AI, then make them break down the answer. McKinsey [already does a version of this](https://www.irishtimes.com/business/work/2026/07/03/job-interviews-are-becoming-ai-tests/). What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And meet people in person. When a machine is reading the applications, a human who knows you is worth more than ever.
 
-**If you're her parents:** the question about college used to be "will it get them a job?" Now it's "where will they learn judgment if the job that used to teach it is gone?" Push for responsibility early. And if your kid is six months out of school and still looking, *it might not be them.* Say so. Then ask the parents four doors down.
+**If you're her parents:** if your kid is six months out of school and still looking, don't assume they're doing something wrong. The market they graduated into isn't the one you did. *Tell them that.* Then ask the parents four doors down how their kid is doing. And if you have one still picking a college, "will it get them a job?" isn't enough anymore. Ask where they'll get real responsibility *before* they graduate.
 
-**If you're the father, a few years early:** you're probably fine for now, and that's the trap. AI makes your experience more valuable today. Ask who's going to be doing your job in ten years, and who's teaching them.
+**If you're the father, a few years early:** you're probably fine for now, and that's the trap. AI makes your experience more valuable today. Ask who's going to be doing your job in three years, and who's teaching them.
 
 **If you're the one who decides whether to post the job:** the junior you don't hire this year is the senior you can't find in 2035. The companies I'd bet on are redesigning junior jobs around AI, not deleting them. [IBM is trying](https://www.ibm.com/think/news/entry-level-roles-get-reset-ai).
 
-**If you just live on the street:** compare notes. Ask the 22-year-old at the table how the search is going, and really listen to the answer.
+**If you just live on the street:** compare notes. Ask that 22-year-old at the dinner table how the search is going, and really listen to the answer.
 
 ## Of new things
 
-Part of why I want to serve in the Navy is that judgment, leadership and trust earned under pressure will only get more valuable. I'd rather spend the next few years building those.
+A huge reason I want to serve in the Navy is that judgment, leadership and trust earned under pressure may be some of the few things about us a machine can't copy. In the long run, I think they'll only be worth more. I'd rather spend the next few years building those.
 
 The title comes from a letter. In 1891, with factories remaking the world and workers paying for it, Pope Leo XIII wrote about what people owe each other when the machinery changes. It opened with *Rerum Novarum,* "of new things." It didn't stop the machines, and it didn't try to. It asked who they were for.
 
@@ -314,6 +316,6 @@ That's still the question.
 
 The career ladder most of us grew up expecting is only about a hundred years old. Before it, people learned by apprenticing and proved themselves by what they made. Something will replace it. My guess is it looks a little like what came before: more people working for themselves, one person with AI doing what used to take a team. Maybe that's freedom. Maybe it's hustling with no floor under you. I don't know. The last time the world changed this much, most people only understood it afterward.
 
-Somewhere tonight there's a light on in an old bedroom, and a kid in there who thinks it's just her.
+Somewhere tonight there's a light on in an old bedroom, and a kid in there who thinks it's her own fault.
 
-**It isn't just her. It's the first sign. And we still have time to read it, if we stop picturing something smaller.**
+**It isn't. It's the first sign. And we still have time to read it, if we stop picturing something smaller.**
