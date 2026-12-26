@@ -84,6 +84,7 @@ html = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{TITLE}</title>
 <meta name="description" content="{DESC}">
+<meta name="robots" content="noindex">
 <meta name="author" content="Andrew Knox">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{TITLE}">
