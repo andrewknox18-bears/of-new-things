@@ -34,7 +34,7 @@ So here's what I've come to believe. **The first job is disappearing, and that i
 
 Last month I wrote [an open letter to Santa Clara University](https://andrewknox18-bears.github.io/signs-of-the-times/), where I just graduated, about what this does to the value of a degree. It got real traction within the Santa Clara community, so I decided to take those ideas and rewrite them for a much broader audience. Much of what's here carries the same sentiment. *This one is for everyone else.*
 
-You don't have to take my word for it. I've pulled the numbers you need to see and linked to their sources. There are also plenty of opinions from the people closest to this, and the people with power over it, that are worth taking seriously. And I've built an interactive version of the street you're about to walk down, so you can see how different outcomes play out. Read straight through and skip the drawers, or open them if you want the evidence and more detail.
+You don't have to take my word for it. I've pulled the numbers you need to see and linked to their sources. There are also plenty of opinions from the people closest to this, and the people with power over it, that are worth taking seriously. And I've built an interactive model so you can visualize different outcomes. Read straight through and skip the drawers, or open them if you want the evidence and more detail.
 
 There's also a section on how I might be wrong, *hopefully,* with dates so you can check me later. And when I say "hopefully," I mean it. I hope I'm proven wrong. If I'm right, I hope this helps you understand the situation better, and how it applies to your own life.
 
@@ -101,7 +101,9 @@ They can see it. They can't stop. Two economists [worked out why](https://arxiv.
 
 It's game theory. Every firm is acting rationally, and together they end up somewhere none of them would choose.
 
-Now add the stock market. A public company has to explain to its investors, every three months, why their money should stay there. The easiest answer is better margins, and AI is the newest way to get them. When Block cut 40% of its staff and credited AI, its stock [closed up 17%](https://www.aol.com/articles/block-shares-spike-20-jack-202938942.html) the next day. *Every other CEO saw that.*
+Now add the stock market. **Companies don't just compete for customers. They compete for investors' money.** A fund manager can own your company or your rival, and she compares your margins every three months. If your rival does the same work with half the people, holding back makes you look like the one falling behind. And a higher stock price makes it cheaper to raise money and buy competitors. So the company that waits doesn't just earn less. *It gets weaker.*
+
+The strange part is that it doesn't even reliably work. Block cut 40% of its staff, credited AI, and its stock [closed up 17%](https://www.aol.com/articles/block-shares-spike-20-jack-202938942.html) the next day. But of 23 big companies that tied layoffs to AI, [13 were trading lower](https://www.cnbc.com/2026/05/17/ai-related-layoffs-a-boost-for-stocks-not-necessarily.html) by mid-May. *I think they do it anyway, because nobody wants to be the one explaining why they didn't.*
 
 **So what do they say comes next?** They don't agree. JPMorgan expects fewer people. Cognizant and IBM say they're hiring *more* beginners.
 
@@ -125,7 +127,7 @@ It still fails the other three. But think about that strip mall. **It's now insi
 
 A research group called METR asks how long a task AI can finish on its own, at least half the time. In May 2024, about seven minutes. Last month, [about 40 hours](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). *A full work week.*
 
-That number has been doubling every three and a half months or so. If it kept that up, it would reach about three months of work by the end of 2027. That's a ruler laid on a chart, not a forecast.
+That number has been doubling every three and a half months or so.
 
 Here's the part most people haven't heard. **AI is now helping build the next AI.** This month Anthropic, one of the top AI labs, said its progress is running [about twice as fast](https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126) as it was before late 2025, and that it has [a stronger model in-house](https://www.anthropic.com/news/risk-report-updates) that the public can't use. When it finished an even newer one, it [made itself wait two weeks](https://www.anthropic.com/news/piloting-a-speed-limit) before using it to build better AI. *They put a speed limit on themselves.* They also say AI can't do the whole job alone yet.
 
@@ -141,7 +143,7 @@ But on its technical teams, the people who build the product, juniors went from 
 
 That isn't a company in trouble. It's a company that's winning. Nobody had to be fired. *The door just got narrower.*
 
-And winning is the pattern. After-tax corporate profits just hit [a record share of the economy](https://cepr.net/publications/surprise-profit-share-hits-another-record-high/). Workers' share just hit a record low.
+And winning is the pattern. After-tax corporate profits just hit [a record share of the economy](https://cepr.net/publications/surprise-profit-share-hits-another-record-high/).
 
 <details class="deeper" markdown="1"><summary>Go deeper: is AGI already here?</summary>
 <div class="deeper-body" markdown="1">
