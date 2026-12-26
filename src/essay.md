@@ -34,7 +34,7 @@ So here's what I've come to believe. **The first job is disappearing, and that i
 
 Last month I wrote [an open letter to Santa Clara University](https://andrewknox18-bears.github.io/signs-of-the-times/), where I just graduated, about what this does to the value of a degree. It got real traction within the Santa Clara community, so I decided to take those ideas and rewrite them for a much broader audience. Much of what's here carries the same sentiment. *This one is for everyone else.*
 
-You don't have to take my word for it. I've pulled the numbers you need to see and linked to their sources. There are also plenty of opinions from the people closest to this, and the people with power over it, that are worth taking seriously. And I've built an interactive model so you can visualize different outcomes. Read straight through and skip the drawers, or open them if you want the evidence and more detail.
+You don't have to take my word for it. I've pulled the numbers you need to see and linked to their sources. There are also plenty of opinions from the people closest to this, and the people with power over it, that are worth taking seriously. And I've built an interactive version of the street you're about to walk down, so you can see how different outcomes play out. Read straight through and skip the drawers, or open them if you want the evidence and more detail.
 
 There's also a section on how I might be wrong, *hopefully,* with dates so you can check me later. And when I say "hopefully," I mean it. I hope I'm proven wrong. If I'm right, I hope this helps you understand the situation better, and how it applies to your own life.
 
@@ -109,7 +109,7 @@ But look at what "beginner" means now. IBM's head of HR says AI can do [most of 
 
 <div id="chart-next"></div>
 
-Take it with a grain of salt. These are public statements. A CEO has every reason to sound bold about AI to investors and gentle about it to employees. *No one is going to stand up and tell the company he's planning to cut a third of it next year.*
+Take it with a grain of salt. A CEO has every reason to sound bold about AI to investors and gentle about it to employees. *No one is going to stand up and tell the company he's planning to cut a third of it next year.*
 
 So watch the big companies. A little over half of all CEOs say AI is adding entry-level jobs. Above $10 billion in revenue, it's 13%.
 
@@ -125,9 +125,13 @@ It still fails the other three. But think about that strip mall. **It's now insi
 
 A research group called METR asks how long a task AI can finish on its own, at least half the time. In May 2024, about seven minutes. Last month, [about 40 hours](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). *A full work week.*
 
-That number has been doubling every three and a half months or so. If it kept that up, it would reach about three months of work by the end of 2027, and more than two years of work by the end of 2028. That's a ruler laid on a chart, not a forecast. But even the people building it are asking for more time. Anthropic was supposed to start training its next big model in November. It [pushed that to January at the earliest](https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers), to work on security and make sure the thing behaves.
+That number has been doubling every three and a half months or so. If it kept that up, it would reach about three months of work by the end of 2027. That's a ruler laid on a chart, not a forecast.
 
-And companies won't just use AI off the shelf. They'll feed it their own files, their own methods, and a record of how their own people do the job. In April, Meta started [recording employees' clicks and keystrokes](https://www.rte.ie/news/business/2026/0422/1569486-meta-to-start-capturing-worker-keystrokes-for-ai-training/) to train its AI. An outside tool guesses at how your office works. One trained on your office doesn't have to, and it makes fewer mistakes every month.
+Here's the part most people haven't heard. **AI is now helping build the next AI.** This month Anthropic, one of the top AI labs, said its progress is running [about twice as fast](https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126) as it was before late 2025, and that it has [a stronger model in-house](https://www.anthropic.com/news/risk-report-updates) that the public can't use. When it finished an even newer one, it [made itself wait two weeks](https://www.anthropic.com/news/piloting-a-speed-limit) before using it to build better AI. *They put a speed limit on themselves.* They also say AI can't do the whole job alone yet.
+
+You'll hear a word for where this could end up: AGI, a machine that can do most jobs as well as a person. Some people say 2027. I don't know, and this essay doesn't need it. **It doesn't take a genius machine to replace a first job. It takes a decent one.**
+
+And companies won't just use AI off the shelf. They'll train it on their own files and how their own people work. In April, Meta started [recording employees' clicks and keystrokes](https://www.rte.ie/news/business/2026/0422/1569486-meta-to-start-capturing-worker-keystrokes-for-ai-training/) to train its AI.
 
 Look at where that hits first: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. *The gap is closing from the bottom up,* and the father is standing on the rung above the daughter's.
 
@@ -138,6 +142,19 @@ But on its technical teams, the people who build the product, juniors went from 
 That isn't a company in trouble. It's a company that's winning. Nobody had to be fired. *The door just got narrower.*
 
 And winning is the pattern. After-tax corporate profits just hit [a record share of the economy](https://cepr.net/publications/surprise-profit-share-hits-another-record-high/). Workers' share just hit a record low.
+
+<details class="deeper" markdown="1"><summary>Go deeper: is AGI already here?</summary>
+<div class="deeper-body" markdown="1">
+
+**Not by the labs' own account.** Anthropic says it has [not fully automated](https://www.anthropic.com/news/risk-report-updates) its AI research. OpenAI says it [isn't pursuing](https://letsdatascience.com/news/openai-commits-against-full-recursive-self-improvement-pledg-95be7ff5) the version where AI builds its own successors with no humans deciding. OpenAI's CEO, Sam Altman, did say in August that he expected an internal system [he'd call AGI](https://aistify.com/altman-openai-internal-agi-2026-astra/) by the end of 2026. There's no agreed test, so whether anyone "has it" depends on who's defining it.
+
+**What is true: the best models aren't public.** The one Anthropic uses inside the company is, in its words, "substantially more capable" than the ones in its August risk report. So the AI you've tried isn't the best AI there is.
+
+**The speedup is real, but how big is unsettled.** Anthropic's central estimate is 2.17 times its earlier pace, on a scorecard it runs itself. Change one modeling choice and the answer runs [from 1.1 to 4](https://theartificialintelligence.substack.com/p/ai-digest-anthropic-says-its-progress). METR's own test of public models [doesn't show](https://blog.pebblous.ai/report/metr-time-horizon-eval-cost-2026-11/en/) a strong speedup or slowdown.
+
+**It's also getting closer to home.** AI you can run on a good laptop matches what the best models could do [about 11 months earlier](https://epoch.ai/data-insights/laptop-open-models-eci-gap), on average. That gap has been slowly widening. But last year's best is already enough for a lot of junior work.
+
+</div></details>
 
 <details class="deeper" markdown="1"><summary>Go deeper: how much to trust the capability numbers</summary>
 <div class="deeper-body" markdown="1">
@@ -173,7 +190,7 @@ And winning is the pattern. After-tax corporate profits just hit [a record share
 
 If you've made it this far, take a breath. **This is the part that matters most:** what this does to you, the people you love, the economy and the country. It's also the part we're not picturing.
 
-It isn't that nobody's worried. 72% of Americans say AI is [moving too fast](https://www.pewresearch.org/chart/72-of-americans-say-ai-is-moving-too-fast-up-from-early-2026/). But the mood is all over the place. Half are [more concerned than excited](https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/), 9% are more excited, and the rest are mostly both. Here's the gap that gets me: 71% expect AI to [mean fewer jobs](https://radioink.com/2026/10/06/seven-in-10-americans-expect-ai-to-cost-jobs-pew-finds/) in this country over the next 20 years. Only 27% of workers worry that technology could [make their own job obsolete](https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology).
+It isn't that nobody's worried. 72% of Americans say AI is [moving too fast](https://www.pewresearch.org/chart/72-of-americans-say-ai-is-moving-too-fast-up-from-early-2026/). Here's the gap that gets me: 71% expect AI to [mean fewer jobs](https://radioink.com/2026/10/06/seven-in-10-americans-expect-ai-to-cost-jobs-pew-finds/) in this country over the next 20 years. Only 27% of workers worry that technology could [make their own job obsolete](https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology).
 
 *We think it's coming for somebody. We just don't think it's coming for our street.*
 
@@ -256,7 +273,7 @@ Without one check to demand, that's harder to organize around. But the group is 
 
 **My bet, and it is a bet: this becomes one of the defining fights in American politics before the decade is out, and it won't split neatly into left and right.**
 
-It could even be one of the rare things both parties move on together. That's how the bonus got paid: Congress overrode the president [324 to 61 in the House and 76 to 19 in the Senate](https://paperspast.natlib.govt.nz/newspapers/NEM19360130.2.48). That's the optimistic version. The realistic one is *too little, too late.* Two senators, one from each party, have a bill that would only make companies *report* the jobs they cut because of AI. By July, it had [sat in committee for eight months](https://thecentersquare.com/national/article_24491529-30d2-474d-a02b-e98f2c3ddea7.html?a=).
+It could even be one of the rare things both parties move on together. That's how the bonus got paid: Congress [overrode the president](https://paperspast.natlib.govt.nz/newspapers/NEM19360130.2.48). That's the optimistic version. The realistic one is *too little, too late.* Two senators, one from each party, have a bill that would only make companies *report* the jobs they cut because of AI. By July, it had [sat in committee for eight months](https://thecentersquare.com/national/article_24491529-30d2-474d-a02b-e98f2c3ddea7.html?a=).
 
 ## 4. Where I might be wrong
 

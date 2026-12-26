@@ -2,7 +2,7 @@
 # from Reading the Signs of the Times. Usage: python3 build.py ../signs-of-the-times/index.html
 import re, sys, markdown
 sys.path.insert(0, "src")
-import charts
+import charts, street
 
 SITE = "https://andrewknox18-bears.github.io/of-new-things/"
 TITLE = "Of New Things"
@@ -40,7 +40,7 @@ for t in re.finditer(r'<div\b|</div>', scu[i:]):
         k = i + t.end(); break
 model = scu[i:k]
 model = model.replace('<h3 id="model">The whole argument in one model</h3>',
-                      '<h2 id="model">Run it yourself</h2>')
+                      '<h3>The full model</h3>')
 model = model.replace("The answers decide what a Santa Clara degree is worth.",
                       "The answers decide what a degree is worth. The degree step uses Santa Clara's price as its worked example.")
 
@@ -67,6 +67,7 @@ js = swap(js, '{dbl:9,adopt:2029,', '{dbl:5,adopt:2029,')
 js = swap(js, '{dbl:7,adopt:2028.5,', '{dbl:3.6,adopt:2028.5,')
 js = swap(js, '{dbl:5,adopt:2027.5,', '{dbl:2.4,adopt:2027.5,')
 js = swap(js, '"How fast AI improves (1)",4,16', '"How fast AI improves (1)",2,14')
+model = street.html(model)
 body = swap(body, '<div id="chart-cuts"></div>', charts.cuts())
 body = swap(body, '<div id="chart-next"></div>', charts.nxt())
 body = swap(body, '<div id="chart-size"></div>', charts.size())
@@ -109,6 +110,7 @@ html = f"""<!DOCTYPE html>
 .essay{{padding-top:4px}}
 .deeper-body p{{font-size:.94em}}
 {charts.CSS}
+{street.CSS}
 </style>
 </head>
 <body>
@@ -119,7 +121,7 @@ html = f"""<!DOCTYPE html>
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 20 minutes to read · 26 with the drawers open</span>
+    <span>About 20 minutes to read · 27 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
@@ -128,10 +130,11 @@ html = f"""<!DOCTYPE html>
 </header>
 {body}
 {model}
-<footer class="end col">Andrew Knox · Draft 11 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 12 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 {data}
 <script>{js}</script>
+<script>{street.JS}</script>
 <script>{charts.JS}</script>
 {goat}
 </body>
