@@ -109,6 +109,7 @@ html = f"""<!DOCTYPE html>
 .essay table{{width:100%}}
 .mast .sub{{font-style:italic}}
 .essay{{padding-top:4px}}
+.wrap>.col,.wrap>.mast,#street>h2,#street>.um-intro,#street>.bridge,#fullmodel:not([open]){{max-width:750px;margin-left:auto;margin-right:auto}}
 .deeper-body p{{font-size:.94em}}
 {charts.CSS}
 {street.CSS}
