@@ -448,7 +448,10 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
 #f-soon button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px}
 #f-soon button:focus-visible{outline:2px solid var(--red)}
 #f-soon b{font-family:var(--mono);font-size:12px;color:var(--red)}
-#f-soon i{display:block;width:100%;background:var(--red);opacity:.4} #f-soon button.on i{opacity:1}
+#f-soon i{display:flex;flex-direction:column;justify-content:flex-end;width:100%;background:var(--red);opacity:.6} #f-soon button.on i{opacity:1}
+#f-soon u{display:block;box-sizing:border-box;background:var(--paper,#fff);border:1px solid var(--ink);text-decoration:none} #f-soon em{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--ink)}
+#f-soon .kr{color:var(--red)} #f-soon .ke{color:var(--ink)}
+.dk.reach{background:var(--red);border-color:var(--red)}
 #f-soon small{font-family:var(--mono);font-size:10px;line-height:1.3;text-align:center;color:var(--mute)}
 #street .lab-panel h3{font-family:var(--display);font-size:19px;line-height:1.25;margin:0 0 6px}
 .fgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px}
@@ -806,6 +809,7 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </div>
 <p class="note">Hover or tap any desk or house to see why it changed. The company, the street and the people are made up.</p>
 <details class="um-why"><summary>The rules, and which ones are guesses</summary>
+<p><b>Work within reach (red):</b> the share of paid projects AI can do, times the share of businesses using it. It is a rough ceiling, not a forecast of job losses: a business that uses AI may use it for very little, and the test projects are not every kind of job. The same share is shown in every group.</p>
 <p>Nothing here is random, and AI doesn't decide any of it. Every number comes from fixed rules.</p>
 <ul>
 <li><b>Real data, through 2026:</b> the paid projects AI can do (Remote Labor Index), the businesses using it (Census, which reworded its question in late 2025), and how long a task AI can finish (METR). After 2026, the lines follow your answers.</li>
@@ -824,7 +828,7 @@ media (prefers-reduced-motion:reduce){*{transition:none!important}}
 <div id="tour" role="dialog" aria-label="How this works" hidden><em id="tn"></em><b id="th"></b><p id="tb"></p><div><button type="button" id="tback">Back</button><button type="button" id="tnext">Next</button><button type="button" id="tend">Close</button></div></div>
 <dialog id="film" aria-label="The future you set"><canvas id="fc"></canvas><div id="fcap" aria-live="polite"></div><div id="fend" hidden><button type="button" id="fagain">Watch again</button><button type="button" id="fchange">Change my answers</button></div>
 <div class="fctl"><button type="button" id="fpp">Pause</button><button type="button" id="fx">Close</button><input type="range" id="fscr" min="0" max="70" step="0.1" value="0" aria-label="Position in the film"></div></dialog>
-<footer class="end col">Andrew Knox · Draft 19 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 20 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 <script>
 (function(){
@@ -899,18 +903,21 @@ var baseH=[].map.call(document.querySelectorAll('.hs'),function(h){return h.data
 var firstGone={};
 function lab(v){return v%1?'end of '+Math.floor(v):'mid '+v}
 function cap(t){return t.charAt(0).toUpperCase()+t.slice(1)}
+function reach(v){return can(v+.5,o)*use(v+.5,o)}
+var RANK=[];DO.forEach(function(a){a.forEach(function(d,i){RANK[d]=i})});
 function emptied(){firstGone={};for(var y=2022;y<=2030.5;y+=.5){var e=empty(yr(R,y));e.forEach(function(k,j){for(var i=0;i<k;i++){var d=DO[j][i];if(!(d in firstGone))firstGone[d]=y}})}}
 function deskFor(h,s){if(KIDS.indexOf(h)>=0&&s.kids.indexOf(h)>=0&&!s.cnt[h])return DO[0][KIDS.indexOf(h)];if(h===4)return DO[2][0];return DO[1][LOSS.indexOf(h)]}
 var W9=['No','One','Two','Three','Four','Five','Six','Seven','Eight'];
 function word(n){return W9[n]||String(n)}
 function view(){var r=yr(R,Y),e=empty(r),off={},s=street(R,Y);
  e.forEach(function(k,j){for(var i=0;i<k;i++)off[DO[j][i]]=1});
- for(var d=0;d<100;d++){var el=$('dk'+d),j=d<15?2:d<75?1:0,x=!!off[d];el.classList.toggle('off',x);el.dataset.s=cap(lab(Y))+' · '+(x?'empty since '+lab(firstGone[d]):'filled');
-  el.dataset.b=!x?(firstGone[d]&&firstGone[d]<Y?'It emptied for a while, then the work came back.':'Someone still sits here.'):j===0?(r.early?'Nobody was fired. The company stopped hiring before the AI could really do the job.':'AI does the work this person would have learned on.'):j===1?'They left, or were let go, and the job went with them.':'There aren\'t enough people left to manage.'}
+ for(var d=0;d<100;d++){var el=$('dk'+d),j=d<15?2:d<75?1:0,x=!!off[d];var red=!x&&RANK[d]<Math.round(LV[j]*reach(Y));el.classList.toggle('off',x);el.classList.toggle('reach',red);el.dataset.s=cap(lab(Y))+' · '+(x?'empty since '+lab(firstGone[d]):red?'within reach':'filled');
+  el.dataset.b=red?'AI could take on much of this work. The person is still here.':!x?(firstGone[d]&&firstGone[d]<Y?'It emptied for a while, then the work came back.':'Someone still sits here.'):j===0?(r.early?'Nobody was fired. The company stopped hiring before the AI could really do the job.':'AI does the work this person would have learned on.'):j===1?'They left, or were let go, and the job went with them.':'There aren\'t enough people left to manage.'}
  var n=e[0]+e[1]+e[2];
- $('f-co').textContent=n?n+' of 100 desks are empty: '+e[0]+' first jobs, '+e[1]+' experienced, '+e[2]+(e[2]===1?' manager.':' managers.'):'All 100 desks are filled.';
- var Q=[],top=1,i;for(i=2026.5;i<=2030.5;i+=.5){var q=empty(yr(R,i)),m=q[0]+q[1]+q[2];Q.push([i,m]);top=Math.max(top,m)}
- $('f-soon').innerHTML='<p>Empty desks out of 100, every six months. Tap a bar.</p><div>'+Q.map(function(q){return '<button type="button" data-y="'+q[0]+'" class="'+(q[0]===Y?'on':'')+'" aria-label="'+lab(q[0])+': '+q[1]+' empty desks"><b>'+q[1]+'</b><i style="height:'+Math.round(2+54*q[1]/top)+'px"></i><small>'+(q[0]===2026.5?'now':(q[0]%1?'Dec':'Jun')+'<br>\u2019'+String(Math.floor(q[0])).slice(2))+'</small></button>'}).join('')+'</div>';
+ var pct=Math.round(100*reach(Y));
+ $('f-co').textContent=pct+'% of the work is within AI\u2019s reach (red). '+(n?n+' of 100 desks are empty: '+e[0]+' first jobs, '+e[1]+' experienced, '+e[2]+(e[2]===1?' manager.':' managers.'):'All 100 desks are filled.');
+ var Q=[],i;for(i=2026.5;i<=2030.5;i+=.5){var q=empty(yr(R,i));Q.push([i,q[0]+q[1]+q[2],Math.round(100*reach(i))])}
+ $('f-soon').innerHTML='<p><span class="kr">Red: within reach.</span> Blank: gone. Black desk: untouched. Every six months, tap a bar.</p><div>'+Q.map(function(q){return '<button type="button" data-y="'+q[0]+'" class="'+(q[0]===Y?'on':'')+'" aria-label="'+lab(q[0])+': '+q[2]+' percent of work within reach, '+q[1]+' empty desks"><b>'+q[2]+'%</b><i style="height:'+Math.round(2+.8*q[2])+'px"><u style="height:'+Math.round(.8*q[1])+'px"></u></i><em>'+q[1]+'</em><small>'+(q[0]===2026.5?'now':(q[0]%1?'Dec':'Jun')+'<br>\u2019'+String(Math.floor(q[0])).slice(2))+'</small></button>'}).join('')+'</div>';
  [].forEach.call($('f-soon').querySelectorAll('button'),function(el){el.onclick=function(){stop();Y=+el.dataset.y;view()}});
  var tk=TASK[Math.min(2026,Y)],A=100*can(Y+.5,o),B=100*use(Y+.5,o),fut=Y>2026.5;
  $('f-mo').textContent=fut?cap(lab(Y))+', on your answers.':'Today. The AI numbers are real. The desks are a guess.';
@@ -956,7 +963,7 @@ function font(s,f){G.font=(f==='m'?'500 ':'700 ')+s+'px '+(f==='m'?'"IBM Plex Mo
 function tx(s,x,y,sz,c,al,f){font(sz,f);G.fillStyle=c;G.textAlign=al||'center';G.fillText(s,x,y)}
 var goneAt=[];
 function prep(){ /* when each desk empties for good on this run, in film years */
- goneAt=[];for(var j=0;j<3;j++)for(var i=0;i<LV[j];i++){var at=null;for(var q=0;q<=34;q++){if(Math.round(LV[j]*R[q].n[j])>i){if(at==null)at=R[q].t}else at=null}goneAt[DO[j][i]]=at}}
+ goneAt=[];for(var j=0;j<3;j++)for(var i=0;i<LV[j];i++){var at=null;for(var q=0;q<=34;q++){if(Math.round(LV[j]*R[q].n[j])>i){if(at==null)at=R[q].t-.5}else at=null}goneAt[DO[j][i]]=at}}
 var P={};
 function story(){var e=R[34],s=street(R,2030.5),em=empty(e),n=em[0]+em[1]+em[2],team=Math.max(1,Math.round(9*(1-(25*e.n[0]+60*e.n[1])/85))),ok=s.lost<2&&e.n[0]<.12;var e9=empty(yr(R,2029.5)),n29=e9[0]+e9[1]+e9[2];P={e:e,s:s,n:n,team:team,ok:ok};
  var now=yr(R,2026).n[0],W=['','one','two','three','four','five','six','seven'];
@@ -966,8 +973,8 @@ function story(){var e=R[34],s=street(R,2030.5),em=empty(e),n=em[0]+em[1]+em[2],
  [28,31,'Now here\'s the future you picked.'],
  [31,35,now>.05?'The first jobs go quiet first. Nobody\'s fired. They just stop hiring.':'At first, almost nothing looks different.'],
  [35,39.4,e.n[1]>=.08?'Then the people who would have trained them.':'The experienced people mostly stay.'],
- [39.4,43,team<=7?'A team of nine is now a team of '+W[team]+'.':'The teams stay together.'],
- [43,46.4,n29?'By the end of 2029: '+n29+' of 100 desks empty. A year later: '+n+'.':n?'By the end of 2030, '+n+' of 100 desks are empty.':'By the end of 2030, every desk is filled.'],
+ [39.4,43,team<=7?'A team of nine is now a team of '+W[team]+'.':'The teams are still together. Much of their work isn\'t safe.'],
+ [43,46.4,'By the end of 2029, '+Math.round(100*reach(2029.5))+'% of the work is within reach. '+(n29?n29+' of 100 desks are empty.':'Every desk is still filled.')],
  [46.4,49.4,'Everybody at those desks lives somewhere.'],
  [49.4,52.8,s.kids.length>=3?'\u201cIt\'s just a tough market.\u201d':'\u201cSophie got an offer!\u201d'],
  [52.8,56.4,s.cnt[4]?'\u201cBad luck about Mark.\u201d':s.lost>=1?'\u201cBad luck about the Nguyens.\u201d':'\u201cRemember when everyone was panicking?\u201d'],
@@ -987,12 +994,12 @@ function company(w,h,top,bot,tall,al){var y=2022.5+8*cl((T-31)/12.6),t=Math.min(
  for(var j=0;j<100;j++)if(goneAt[j]==null||goneAt[j]>y)lit++;
  var gl=G.createRadialGradient(w/2,y0+H/2,0,w/2,y0+H/2,Math.max(w*.5,H*.8));gl.addColorStop(0,'rgba(255,190,90,'+(.2*Math.pow(lit/100,1.6)).toFixed(3)+')');gl.addColorStop(1,'rgba(255,190,90,0)');G.globalAlpha=al;G.fillStyle=gl;G.fillRect(0,0,w,h);
  tx(cap(lab(Math.min(2030.5,Math.floor(y*2)/2))),w/2,top+yh*.72,yh,INK);
- var A=Math.round(100*can(t,o)),B=Math.round(100*use(t,o));
- tx('AI can do '+(A<1?'under 1':A)+'% of paid projects'+(tall?'':'   \u00b7   '+(B<1?'under 1':B)+'% of businesses use it   \u00b7   '+(100-lit)+' desks empty'),w/2,top+yh+fs*.9,fs,WARM,'center','m');
+ var A=Math.round(100*can(t+.5,o)),P2=Math.round(100*reach(t));
+ tx((tall?'':'AI can do '+(A<1?'under 1':A)+'% of paid projects   \u00b7   ')+(P2<1?'under 1':P2)+'% of work within reach   \u00b7   '+(100-lit)+' desks empty',w/2,top+yh+fs*.9,tall?11:fs,WARM,'center','m');
  [[0,15,'Managers'],[15,75,'Experienced'],[75,100,'First jobs']].forEach(function(b,k){G.globalAlpha=al;tx(b[2],x0+s*.17,y0+row*s+k*gap+gap*.68,Math.max(10,Math.min(14,s*.3)),DIM,'left','m');
   for(var i=b[0];i<b[1];i++){var n=i-b[0],cx=x0+(n%cols+.5)*s,cy=y0+(row+Math.floor(n/cols)+.5)*s+(k+1)*gap,g=goneAt[i],in_=ez((T-28.4-rnd(i)*1.2)/.4),v=g==null?1:flick(i,(y-g-rnd(i)*.24)/.5),q=s*.35;
    G.globalAlpha=al*in_;G.strokeStyle='#2b3145';G.lineWidth=1.5;G.beginPath();G.roundRect(cx-q,cy-q,2*q,2*q,s*.08);G.stroke();
-   if(v>0){G.globalAlpha=al*in_*v;G.fillStyle=WARM;G.fill()}}
+   if(v>0){G.globalAlpha=al*in_*v;G.fillStyle=RANK[i]<Math.round(LV[i<15?2:i<75?1:0]*reach(t))?'#d2404e':WARM;G.fill()}}
   row+=Math.ceil((b[1]-b[0])/cols)})}
 /* seven days, round the clock: the 40 office hours are already lit, then nights and weekends fill */
 function nights(w,h,top,bot,tall,al){var H=bot-top-60,cs=Math.min(w*.9/7,150),rh=H/24,x0=w/2-cs*3.5,y0=top+34,p=calm?1:cl((T-11.9)/1.9);
