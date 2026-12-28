@@ -143,15 +143,17 @@ That isn't a company in trouble. It's a company that's winning. Nobody had to be
 
 And winning is the pattern. After-tax corporate profits just hit [a record share of the economy](https://cepr.net/publications/surprise-profit-share-hits-another-record-high/).
 
-### Everything at once
+### The so-called "Singularity," and whether it's 2027
 
-I recently watched a video that was just charts, dozens of them, all going straight up. So I checked the ones that matter here. **The big ones hold up.**
+There's a word for the point where this stops being a trend and becomes a break. **The Singularity.** The idea is that AI starts improving AI, and things move faster than people can follow. Some people put it in 2027.
+
+None of what's below proves that. But look how much is moving.
 
 <div id="chart-once"></div>
 
-Look at the third one. Banking, consulting, law. **Those are the jobs kids like me were told to go get.**
+Look at the banking, consulting and law line. **Those are the jobs kids like me were told to go get.**
 
-You can explain away any one of these. Maybe the test is too easy. Maybe the spending is a bubble. *But they're all moving at once.* And the one going down is **the first job.**
+You can explain away any one of these. Maybe the test is too easy. Maybe the spending is a bubble. *But they're all moving at once.* And the number going the wrong way is **the first job.**
 
 <details class="deeper" markdown="1"><summary>Go deeper: is AGI already here?</summary>
 <div class="deeper-body" markdown="1">
