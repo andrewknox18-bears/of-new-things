@@ -136,48 +136,112 @@ def size():
 <figcaption>Exposed doesn't mean lost. This compares sizes, and it isn't a forecast. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a> for the China shock, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a> for jobs in 2025 and the 2035 forecast.</figcaption>
 </figure>'''
 
-# (title, then label, then when, now label, now when, then value, now value, tip, source name, url)
-ONCE = [
- ("Longest task it finishes alone","7 minutes","May 2024","40 hours","Nov 2026",7,2400,"At least half the time. It's been doubling about every three and a half months.","METR","https://metr.org/blog/2026-11-20-q4-2026-capability-update/"),
- ("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41.3,"240 real projects that clients paid people to do.","Remote Labor Index","https://labs.scale.com/leaderboard/rli"),
- ("Banking, consulting and law tasks it gets right the first time","24%*","Jan 2026","84%","Oct 2026",24,84.2,"Tasks written by people who do these jobs, about two hours of work each. *January used an earlier version of the test, so don't read this as an exact before-and-after.","Mercor APEX-Agents","https://benchlm.ai/benchmarks/apex-agents"),
- ("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Dec 2026",100,1200,"OpenAI's own count. About one in seven people on Earth.","OpenAI, via Vidern","https://vidern.com/blog/chatgpt-usage-statistics"),
- ("Anthropic's sales, yearly pace","$9 billion","End of 2025","$81 billion","Oct 2026",9,81,"One AI company, in ten months. OpenAI's stalled near $50 billion this fall.","Company filing, via Yahoo Finance","https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html"),
- ("What four tech giants spend building, per quarter","$97 billion","Fall 2025","$202 billion","Fall 2026",97.3,201.9,"Amazon, Alphabet, Microsoft and Meta. Mostly data centers and chips.","Company filings, via Movertape","https://movertape.com/news/big-tech-capex-free-cash-flow-q3-2026"),
- ("Nvidia's data center sales, per quarter","$3.8 billion","Fall 2022","$108 billion","Fall 2026",3.8,107.6,"The chips AI runs on. The first number is from right before ChatGPT came out.","Nvidia results","https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/"),
- ("Entry-level share of postings, in the jobs most exposed to AI","29%","2021","10%","2026",29,10,"This one goes down. AI isn't the only possible reason: companies overhired in 2021, and interest rates went up.","Indeed data, via KEYT","https://keyt.com/stacker-jobs/2026/11/18/employers-are-posting-more-professional-jobs-but-hiring-fewer-people/"),
+# (label, then, then_when, now, now_when, x, y, note, [(source, url)])
+def R(l,a,aw,b,bw,x,y,note,*src): return (l,a,aw,b,bw,x,y,note,src)
+_M=("METR","https://metr.org/blog/2026-11-20-q4-2026-capability-update/")
+_LL=("LLM.co, from Epoch and ARC Prize data","https://llm.co/statistics/llm-benchmark-rankings")
+_GH=("GitHub Octoverse","https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/")
+GROUPS=[
+("The first job",[
+ R("Entry-level share of postings, in the jobs most exposed to AI","29%","2021","10%","2026",29,10,"AI isn't the only possible reason. Companies overhired in 2021, and interest rates went up.",("Indeed data, via KEYT","https://keyt.com/stacker-jobs/2026/11/18/employers-are-posting-more-professional-jobs-but-hiring-fewer-people/")),
+]),
+("What it can do",[
+ R("Longest task it finishes at least half the time","7 minutes","May 2024","40 hours","Nov 2026",7,2400,"It's been doubling about every three and a half months. The error bars at the top end are very wide.",_M),
+ R("Longest task it finishes 4 times out of 5","18 seconds","2022","3 hours","Apr 2026",18,11160,"The stricter version of the same test.",("METR data, via Just a Parrot","https://www.justaparrot.com/e/metr-frontier-2026-saturation/"),("AGI Tracker","https://agitracker.io/blog/metr-time-horizons-2026/")),
+ R("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41.3,"240 real projects that clients paid people to do.",("Remote Labor Index","https://labs.scale.com/leaderboard/rli")),
+ R("Banking, consulting and law tasks it gets right the first time","24%","Jan 2026","84%","Oct 2026",24,84.2,"The test got a new version in between, so the jump isn't exact. The company that runs it also sells training data to AI labs.",("January paper","https://arxiv.org/html/2601.14242v1"),("Latest scores","https://benchlm.ai/benchmarks/apex-agents")),
+ R("Tasks on a real computer it completes","12%","Early 2025","66%","Early 2026",12,66.3,"People score about 72% on the same test.",("Stanford AI Index 2026","https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf")),
+ R("Research-level math problems it solves","22%","2025","100%","Sep 2026",22,100,"The test changed version in June 2026. OpenAI paid for many of the problems and can see much of the set.",_LL,("BrowseWiz on the OpenAI tie","https://browsewiz.com/blog/the-frontier-of-intelligence-comparing-top-generative-ai-models-in-2025")),
+ R("Puzzles built to stump AI that it solves","38%","2025","96%","Dec 2026",37.6,95.8,"People average about 60%.",_LL,("311 Institute","https://www.311institute.com/state-of-ai/")),
+ R("Cost to get a PhD-level science question, at the same score","30 cents","Jan 2025","0.04 cents","2026",.30,.0004,"About 725 times cheaper in under 18 months.",("Epoch AI","https://epoch.ai/publications/the-plunging-price-of-thought")),
+]),
+("Who's using it",[
+ R("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Dec 2026",100,1200,"OpenAI's own count.",("OpenAI, via Vidern","https://vidern.com/blog/chatgpt-usage-statistics")),
+ R("Words run through Google's AI each month (tokens)","9.7 trillion","May 2024","3.2 quadrillion","May 2026",9.7,3200,"A token is a piece of a word. About 330 times more in two years.",("Google","https://blog.google/innovation-and-ai/sundar-pichai-io-2026/")),
+ R("European companies using AI","8%","2023","33%","2026",8.1,33,"Germany is at 37% and Spain at 33%.",("Eurostat","https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2"),("Euronews","https://euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i")),
+ R("Times programmers pushed code to GitHub in a year","5.2 billion","2024","17.9 billion","2026",5.2,17.9,"GitHub says AI agents now start over 40% of proposed changes.",_GH),
+ R("Robot taxi rides per week, Waymo","50,000","May 2024","500,000","2026",50,500,"Paid rides with no driver.",("QuantLogix","https://quantlogix.ai/briefing/quantlogix-ipo-brief-waymo-2026-06-21")),
+]),
+("The money",[
+ R("Anthropic's sales, yearly pace","$9 billion","End of 2025","$81 billion","Oct 2026",9,81,"A run rate is a recent month stretched over a year, not money already collected.",("Bloomberg","https://www.bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic"),("247 Wall St, from the filing","https://247wallst.com/investing/2026/11/11/anthropic-says-its-revenue-run-rate-jumped-to-an-81-billion-run-rate/")),
+ R("OpenAI's sales, yearly pace","$13 billion","Aug 2025","$50 billion","Nov 2026",13,50,"It has been stuck around $50 billion for two months.",("Reuters, via Yahoo","https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html"),("Yahoo Finance","https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html")),
+ R("What four tech giants spend building, per quarter","$97 billion","Fall 2025","$202 billion","Fall 2026",97.3,201.9,"Amazon, Alphabet, Microsoft and Meta.",("Company filings, via Movertape","https://movertape.com/news/big-tech-capex-free-cash-flow-q3-2026")),
+ R("Share of startup investment going to AI","30%","2022","61%","2025",30,61,"Worldwide venture money.",("OECD","https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html")),
+ R("Largest single funding round","","","$122 billion","Early 2026",0,0,"Raised by OpenAI.",("Crunchbase","https://news.crunchbase.com/venture/capital-concentrated-ai-global-q1-2026/")),
+]),
+("Chips, power and machines",[
+ R("Nvidia's data center sales, per quarter","$3.8 billion","Fall 2022","$108 billion","Fall 2026",3.8,107.6,"The chips AI runs on. The first number is from right before ChatGPT came out.",("Nvidia, 2022","https://nvidianews.nvidia.com/_gallery/download_pdf/6375547aed6ae56472b6805c/"),("Jon Peddie, 2026","https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/")),
+ R("Nvidia's sales per employee","","","$5.1 million","Fiscal 2026",0,0,"42,000 people.",("MakerStations","https://www.makerstations.io/nvidia-employee-statistics/")),
+ R("Computer chips sold worldwide, per month","$73 billion","Oct 2025","$183 billion","Oct 2026",73.1,182.7,"Part of this is higher prices, mostly for memory.",("Chip industry group, via DQ India","https://www.dqindia.com/semiconductors/global-semiconductor-sales-increase-59-month-to-month-in-october-12892852")),
+ R("Sales at TSMC, which makes most AI chips, per quarter","$34 billion","End of 2025","$47 billion","Fall 2026",33.7,46.7,"Based in Taiwan.",("TSMC, 2025","https://www.sec.gov/Archives/edgar/data/1046179/000104617926000008/a4q25e_withguidancexfinal.htm"),("TSMC, 2026","https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm")),
+ R("US data center construction, yearly pace","$24 billion","Dec 2023","$105 billion","Oct 2026",24.2,105.2,"Census Bureau figures.",("Motley Fool","https://www.fool.com/research/ai-companies-spending-on-data-centers/"),("CensusEasy","https://censuseasy.com/blog/construction-spending-october-2026")),
+ R("Electricity used by all data centers, per year","415 TWh","2024","485 TWh","2025",415,485,"All data centers, not only AI.",("IEA, 2024","https://www.iea.org/reports/energy-and-ai/energy-demand-from-aI"),("IEA, 2025","https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary")),
+ R("Power capacity at the big AI data centers tracked","","","16.5 GW","Dec 2026",0,0,"101 sites.",("Epoch AI","https://epoch.ai/data/ai-data-centers")),
+ R("AI computing power sold each quarter, growth","","","2.5x a year","Since 2024",0,0,"",("Epoch AI","https://epoch.ai/topics/chips")),
+ R("Computing power used to train the biggest language models, growth","","","5x a year","Since 2020",0,0,"",("Epoch AI","https://epoch.ai/trends")),
+ R("Robots working in factories","Under 2.5 million","2018","5.1 million","2025",2.5,5.08,"Not all of this is AI.",("International Federation of Robotics","https://ifr.org/ifr-press-releases/news/robotics-market-value")),
+]),
+("Everything else that's moving",[
+ R("Research papers posted to arXiv in a month","9,900","Sep 2016","42,000","Oct 2026",9869,42152,"The site started limiting how many one person can submit.",("Observatorio Blockchain, from arXiv counts","https://observatorioblockchain.com/en/ai/arxiv-limite-envios-papers-ia/")),
+ R("Papers sent to NeurIPS, a top AI conference","9,100","2021","30,700","2026",9122,30709,"",("arXiv paper","https://arxiv.org/pdf/2611.01076")),
+ R("Notable AI models from China in a year","15","2023","35","2025",15,35,"The US had 59 in 2025.",("AI Index 2024","https://hai.stanford.edu/assets/files/hai_ai-index-report-2024_chapter1.pdf"),("AI Index 2026","https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf")),
+ R("Websites ending in .ai","48,000","2018","1 million","Jan 2026",48,1000,"",("Dynadot","https://www.dynadot.com/zh/blog/domain-name-trends")),
+ R("Federal lobbying reports that mention AI","","","3,500+","2025",0,0,"Up about six times since 2020.",("OpenSecrets, via TIJ","https://tij.news/influence-watch-july-2026-federal-lobbying-hits-record-1-4-billion-quarter/")),
+ R("Money lost to internet crime, reported in the US","","","$20.9 billion","2025",0,0,"All internet crime. About $893 million of it was tied to AI. More than double three years earlier.",("FBI, via Techlicious","https://www.techlicious.com/blog/fbi-online-scam-losses-2025/")),
+ R("AI medical devices the FDA cleared in a year","","","258","2025",0,0,"",("AI Index, via Prasanna","https://pwalimbe.substack.com/p/what-the-stanford-2026-ai-index-actually")),
+ R("New games released on Steam in a year","","","19,000+","2025",0,0,"Not all of this is AI.",("KitGuru","https://www.kitguru.net/page/3/!https:/www.kitguru.net/gaming/joao-silva/steam-data-shows-over-19000-games-released-in-2025")),
+]),
 ]
-ALSO = {
- "Mercor APEX-Agents":("the January paper","https://arxiv.org/html/2601.14242v1"),
- "Company filing, via Yahoo Finance":("Bloomberg","https://www.bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic"),
- "Nvidia results":("Nvidia, 2022","https://nvidianews.nvidia.com/_gallery/download_pdf/6375547aed6ae56472b6805c/"),
-}
 def once():
-    t=""
-    for n,a,aw,b,bw,x,y,tip,src,u in ONCE:
-        m=100 if b.endswith('%') else max(x,y); dn=y<x
-        t+=(f'<button type="button" class="oc tipon{" dn" if dn else ""}" {tipattrs(n, f"{a.rstrip("*")} ({aw}) to {b} ({bw})", tip)}><b>{e(n)}</b>'
-            f'<span class="ow">{e(aw)}: {e(a)}</span><i class="ob"><u style="width:{max(.6,100*x/m):.2f}%"></u></i>'
-            f'<strong>{e(b)}</strong><i class="ob on"><u style="width:{100*y/m:.2f}%"></u></i></button>')
-    rows=[(e(n),f"{e(a)}, {e(aw)}",f"{e(b)}, {e(bw)}",link(src,u)+(' and '+link(*ALSO[src]) if src in ALSO else '')) for n,a,aw,b,bw,x,y,tip,src,u in ONCE]
-    return ('<div class="fig um-once"><h3>Everything at once</h3><p class="hint">Gray is then, black is now. Percentages are drawn out of 100. Hover or tap for the details.</p>'
-        f'<div class="ocs">{t}</div>'
-        '<p class="note">*January\'s score is from an earlier version of that test, so the jump isn\'t exact.</p>'
-        '<details class="deeper"><summary>Go deeper: where these come from, and what the video got wrong</summary><div class="deeper-body">'
-        + table(["What","Then","Now","Source"],rows) +
-        '<p><b>What to watch out for.</b> The video stretched every line to fill its own chart, so everything looked equally steep. It started the banking and law score at 4.4%, which I couldn\'t confirm, so I used the best score published in January. And charts like these get picked because they go up. Robots, website names and video game releases were in there too.</p>'
-        '<p>Some of these can\'t keep climbing. A test score stops at 100%. Spending stops when the money does. A steep line tells you how fast something moved, not how far it will go.</p></div></details></div>')
+    out=""
+    for i,(g,rows) in enumerate(GROUPS):
+        body=""
+        for l,a,aw,b,bw,x,y,note,src in rows:
+            bar=""
+            if x and y:
+                m=100 if b.endswith('%') else max(x,y)
+                bar=f'<i class="ob"><u style="width:{max(.8,100*x/m):.2f}%"></u></i><i class="ob on"><u style="width:{max(.8,100*y/m):.2f}%"></u></i>'
+            then=f'<b>{e(a)}</b><small>{e(aw)}</small>' if a else '<small>no solid earlier number</small>'
+            links=" · ".join(link(n,u) for n,u in src)
+            hov=f'<span class="sgh" aria-hidden="true">{e(note)}</span>' if note else ''
+            body+=(f'<details class="sg{" dn" if i==0 else ""}"><summary><span class="sgl">{e(l)}</span><span class="sga">{then}</span>'
+                   f'<span class="sgb"><b>{e(b)}</b><small>{e(bw)}</small></span><span class="sgv">{bar}</span>{hov}</summary>'
+                   f'<p class="sgx">{e(note)+" " if note else ""}<em>Source: {links}</em></p></details>')
+        out+=f'<details class="sgg" open><summary>{e(g)} <small>{len(rows)}</small></summary>{body}</details>'
+    n=sum(len(r) for _,r in GROUPS)
+    return (f'<div class="fig um-once"><h3>{n} things, then and now</h3><p class="hint">Gray is then, black is now. Hover over a line for the catch. Click it for the source. Click a heading to fold it away.</p>'
+            '<div class="sghead"><span></span><span>Then</span><span>Now</span><span></span></div>'+out+
+            '<p class="note">Charts like these get picked because they\'re moving. A steep line tells you how fast something moved, not how far it will go. A test score stops at 100%.</p></div>')
 
 CSS = '''
 .um-once .note{margin-top:18px}
-.ocs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin-top:18px}
-.fig .oc{display:flex;flex-direction:column;border-top:1px solid var(--strong);padding-top:10px}
-.oc b{font-size:16px;line-height:1.25;font-weight:600;min-height:5em}
-.oc .ow{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:auto}
-.oc strong{font-family:var(--display);font-weight:800;font-size:32px;line-height:1.05;margin-top:10px;white-space:nowrap}
-.ob{display:block;width:100%;margin-top:5px} .ob u{display:block;height:9px;background:var(--mute);border-radius:0 2px 2px 0} .ob.on u{height:14px;background:var(--ink)}
-.oc.dn{border-top:3px solid var(--s3);padding-top:8px} .oc.dn strong{color:var(--s3)} .oc.dn .ob.on u{background:var(--s3)}
-@media (max-width:760px){.ocs{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px} .oc strong{font-size:26px} .oc b{font-size:15px;overflow-wrap:break-word}}
+.sghead,.sg>summary{display:grid;grid-template-columns:minmax(0,1fr) 132px 148px 110px;gap:14px;align-items:center}
+.sghead{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:14px}
+.sgg{margin-top:14px}
+.sgg>summary{cursor:pointer;font-family:var(--display);font-weight:800;font-size:19px;padding:8px 0;border-bottom:2px solid var(--ink)}
+.sgg>summary small{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--mute)}
+.sg{border-bottom:1px solid var(--line)}
+.sg>summary{position:relative;cursor:pointer;list-style:none;padding:9px 4px}
+.sg>summary::-webkit-details-marker{display:none}
+.sg>summary:hover{background:rgba(128,110,90,.12)}
+.sg>summary:focus-visible{outline:2px solid var(--s1)}
+.sg>summary{color:var(--ink);font-family:inherit;font-size:inherit}
+.sgl{font-family:var(--display);font-size:15.5px;line-height:1.25;color:var(--ink)}
+.sga b,.sgb b,.sga small,.sgb small{display:block;line-height:1.2}
+.sga b{font-family:var(--mono);font-weight:400;font-size:13px;color:var(--soft)}
+.sgb b{font-family:var(--display);font-weight:800;font-size:19px}
+.sga small,.sgb small{font-family:var(--mono);font-size:11px;color:var(--mute)}
+.sg .ob{margin-top:3px} .ob{display:block;width:100%} .ob u{display:block;height:6px;background:var(--mute);border-radius:0 2px 2px 0} .ob.on u{height:9px;background:var(--ink)}
+.sg.dn .sgb b{color:var(--s3)} .sg.dn .ob.on u{background:var(--s3)}
+.sgh{display:none;position:absolute;left:0;top:100%;z-index:30;max-width:320px;background:var(--box);color:var(--box-ink);font-size:14px;line-height:1.4;padding:10px 12px;border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.28);pointer-events:none}
+@media (hover:hover){.sg:not([open])>summary:hover .sgh{display:block}}
+.sgx{margin:0;padding:0 4px 12px;font-size:14.5px;line-height:1.45}
+.sgx em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--mute);overflow-wrap:anywhere}
+@media (max-width:640px){
+.sghead{display:none}
+.sg>summary{grid-template-columns:1fr 1fr;gap:4px 12px}
+.sgl,.sgv{grid-column:1/-1}
+}
 .szb{display:block;width:100%;margin-top:20px!important}
 .szb b{display:block;font-size:17px;line-height:1.25;font-weight:600}
 .szb span{display:block;font-family:var(--mono);font-size:12.5px;color:var(--mute);margin:2px 0 8px}
