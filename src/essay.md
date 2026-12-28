@@ -131,6 +131,12 @@ Here's the part most people haven't heard. **AI is now helping build the next AI
 
 You'll hear a word for where this could end up: AGI, a machine that can do most jobs as well as a person. Some people say 2027. I don't know, and this essay doesn't need it. **It doesn't take a genius machine to replace a first job. It takes a decent one.**
 
+**The usual comfort from economics has a catch.** Two hundred years ago David Ricardo showed that even if someone beats you at everything, there's still work worth paying you to do, because they can't do all of it. A brilliant lawyer only has so many hours.
+
+AI doesn't have that limit. Once a model can do a task, a company can rent as many copies as it likes. Alex Imas, who leads AGI economics at Google DeepMind, argues that wherever AI matches a person, [what it costs to run the AI](https://arxiv.org/abs/2611.05417) sets the price of that work. *Being rare stops paying.*
+
+That isn't the whole forecast. The paper he wrote with two colleagues also finds that when companies reorganize around AI, the effect on pay can flip.
+
 And companies won't just use AI off the shelf. They'll train it on their own files and how their own people work. In April, Meta started [recording employees' clicks and keystrokes](https://www.rte.ie/news/business/2026/0422/1569486-meta-to-start-capturing-worker-keystrokes-for-ai-training/) to train its AI.
 
 Look at where that hits first: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. *The gap is closing from the bottom up,* and the father is standing on the rung above the daughter's.
