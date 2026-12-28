@@ -29,6 +29,7 @@ model = future.html()
 body = swap(body, '<div id="chart-cuts"></div>', charts.cuts())
 body = swap(body, '<div id="chart-next"></div>', charts.nxt())
 body = swap(body, '<div id="chart-size"></div>', charts.size())
+body = swap(body, '<div id="chart-once"></div>', charts.once())
 # wrap each h2 section in the reading column
 parts = re.split(r'(?=<h2>)', body)
 body = "\n".join(f'<div class="col essay">{p}</div>' for p in parts if p.strip())
@@ -90,7 +91,7 @@ html = f"""<!DOCTYPE html>
 </header>
 {body}
 {model}
-<footer class="end col">Andrew Knox · Draft 15 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 16 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 <script>{future.JS}</script>
 <script>{charts.JS}</script>

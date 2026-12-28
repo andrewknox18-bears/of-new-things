@@ -107,15 +107,13 @@ The strange part is that it doesn't even reliably work. Block cut 40% of its sta
 
 **So what do they say comes next?** They don't agree. JPMorgan expects fewer people. Cognizant and IBM say they're hiring *more* beginners.
 
-But look at what "beginner" means now. IBM's head of HR says AI can do [most of the entry-level job](https://www.axios.com/2026/02/13/ai-ibm-tech-jobs) of two or three years ago. Its new junior jobs have less coding and more time with clients. IBM isn't saving the old first job. *It's inventing a new one and keeping the name.*
+But look at what "beginner" means now. IBM's head of HR says AI can do [most of the entry-level job](https://www.axios.com/2026/02/13/ai-ibm-tech-jobs) of two or three years ago. IBM isn't saving the old first job. *It's inventing a new one and keeping the name.*
 
 <div id="chart-next"></div>
 
 Take it with a grain of salt. A CEO has every reason to sound bold about AI to investors and gentle about it to employees. *No one is going to stand up and tell the company he's planning to cut a third of it next year.*
 
-So watch the big companies. A little over half of all CEOs say AI is adding entry-level jobs. Above $10 billion in revenue, it's 13%.
-
-And watch how quietly it happens. Bank of America didn't need a big layoff to shrink this year. People retired and some of the jobs weren't refilled. **Someone leaves, and the job leaves with them.** No announcement. No villain. Just a team of nine that becomes a team of seven.
+Watch how quietly it happens. Bank of America didn't need a big layoff to shrink this year. People retired and some of the jobs weren't refilled. **Someone leaves, and the job leaves with them.** No announcement. No villain. Just a team of nine that becomes a team of seven.
 
 If you manage that team, you probably feel safe. But a manager needs people to manage.
 
@@ -129,7 +127,7 @@ A research group called METR asks how long a task AI can finish on its own, at l
 
 That number has been doubling every three and a half months or so.
 
-Here's the part most people haven't heard. **AI is now helping build the next AI.** This month Anthropic, one of the top AI labs, said its progress is running [about twice as fast](https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126) as it was before late 2025, and that it has [a stronger model in-house](https://www.anthropic.com/news/risk-report-updates) that the public can't use. When it finished an even newer one, it [made itself wait two weeks](https://www.anthropic.com/news/piloting-a-speed-limit) before using it to build better AI. *They put a speed limit on themselves.* They also say AI can't do the whole job alone yet.
+Here's the part most people haven't heard. **AI is now helping build the next AI.** This month Anthropic, one of the top AI labs, said its progress is running [about twice as fast](https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126) as it was before late 2025, and that it has [a stronger model in-house](https://www.anthropic.com/news/risk-report-updates) that the public can't use. When it finished an even newer one, it [made itself wait two weeks](https://www.anthropic.com/news/piloting-a-speed-limit) before using it to build better AI. *They put a speed limit on themselves.*
 
 You'll hear a word for where this could end up: AGI, a machine that can do most jobs as well as a person. Some people say 2027. I don't know, and this essay doesn't need it. **It doesn't take a genius machine to replace a first job. It takes a decent one.**
 
@@ -144,6 +142,16 @@ But on its technical teams, the people who build the product, juniors went from 
 That isn't a company in trouble. It's a company that's winning. Nobody had to be fired. *The door just got narrower.*
 
 And winning is the pattern. After-tax corporate profits just hit [a record share of the economy](https://cepr.net/publications/surprise-profit-share-hits-another-record-high/).
+
+### Everything at once
+
+I recently watched a video that was just charts, dozens of them, all going straight up. So I checked the ones that matter here. **The big ones hold up.**
+
+<div id="chart-once"></div>
+
+Look at the third one. Banking, consulting, law. **Those are the jobs kids like me were told to go get.**
+
+You can explain away any one of these. Maybe the test is too easy. Maybe the spending is a bubble. *But they're all moving at once.* And the one going down is **the first job.**
 
 <details class="deeper" markdown="1"><summary>Go deeper: is AGI already here?</summary>
 <div class="deeper-body" markdown="1">
