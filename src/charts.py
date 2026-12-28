@@ -136,7 +136,48 @@ def size():
 <figcaption>Exposed doesn't mean lost. This compares sizes, and it isn't a forecast. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a> for the China shock, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a> for jobs in 2025 and the 2035 forecast.</figcaption>
 </figure>'''
 
+# (title, then label, then when, now label, now when, then value, now value, tip, source name, url)
+ONCE = [
+ ("Longest task it finishes alone","7 minutes","May 2024","40 hours","Nov 2026",7,2400,"At least half the time. It's been doubling about every three and a half months.","METR","https://metr.org/blog/2026-11-20-q4-2026-capability-update/"),
+ ("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41.3,"240 real projects that clients paid people to do.","Remote Labor Index","https://labs.scale.com/leaderboard/rli"),
+ ("Banking, consulting and law tasks it gets right the first time","24%*","Jan 2026","84%","Oct 2026",24,84.2,"Tasks written by people who do these jobs, about two hours of work each. *January used an earlier version of the test, so don't read this as an exact before-and-after.","Mercor APEX-Agents","https://benchlm.ai/benchmarks/apex-agents"),
+ ("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Dec 2026",100,1200,"OpenAI's own count. About one in seven people on Earth.","OpenAI, via Vidern","https://vidern.com/blog/chatgpt-usage-statistics"),
+ ("Anthropic's sales, yearly pace","$9 billion","End of 2025","$81 billion","Oct 2026",9,81,"One AI company, in ten months. OpenAI's stalled near $50 billion this fall.","Company filing, via Yahoo Finance","https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html"),
+ ("What four tech giants spend building, per quarter","$97 billion","Fall 2025","$202 billion","Fall 2026",97.3,201.9,"Amazon, Alphabet, Microsoft and Meta. Mostly data centers and chips.","Company filings, via Movertape","https://movertape.com/news/big-tech-capex-free-cash-flow-q3-2026"),
+ ("Nvidia's data center sales, per quarter","$3.8 billion","Fall 2022","$108 billion","Fall 2026",3.8,107.6,"The chips AI runs on. The first number is from right before ChatGPT came out.","Nvidia results","https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/"),
+ ("Entry-level share of postings, in the jobs most exposed to AI","29%","2021","10%","2026",29,10,"This one goes down. AI isn't the only possible reason: companies overhired in 2021, and interest rates went up.","Indeed data, via KEYT","https://keyt.com/stacker-jobs/2026/11/18/employers-are-posting-more-professional-jobs-but-hiring-fewer-people/"),
+]
+ALSO = {
+ "Mercor APEX-Agents":("the January paper","https://arxiv.org/html/2601.14242v1"),
+ "Company filing, via Yahoo Finance":("Bloomberg","https://www.bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic"),
+ "Nvidia results":("Nvidia, 2022","https://nvidianews.nvidia.com/_gallery/download_pdf/6375547aed6ae56472b6805c/"),
+}
+def once():
+    t=""
+    for n,a,aw,b,bw,x,y,tip,src,u in ONCE:
+        m=100 if b.endswith('%') else max(x,y); dn=y<x
+        t+=(f'<button type="button" class="oc tipon{" dn" if dn else ""}" {tipattrs(n, f"{a.rstrip("*")} ({aw}) to {b} ({bw})", tip)}><b>{e(n)}</b>'
+            f'<span class="ow">{e(aw)}: {e(a)}</span><i class="ob"><u style="width:{max(.6,100*x/m):.2f}%"></u></i>'
+            f'<strong>{e(b)}</strong><i class="ob on"><u style="width:{100*y/m:.2f}%"></u></i></button>')
+    rows=[(e(n),f"{e(a)}, {e(aw)}",f"{e(b)}, {e(bw)}",link(src,u)+(' and '+link(*ALSO[src]) if src in ALSO else '')) for n,a,aw,b,bw,x,y,tip,src,u in ONCE]
+    return ('<div class="fig um-once"><h3>Everything at once</h3><p class="hint">Gray is then, black is now. Percentages are drawn out of 100. Hover or tap for the details.</p>'
+        f'<div class="ocs">{t}</div>'
+        '<p class="note">*January\'s score is from an earlier version of that test, so the jump isn\'t exact.</p>'
+        '<details class="deeper"><summary>Go deeper: where these come from, and what the video got wrong</summary><div class="deeper-body">'
+        + table(["What","Then","Now","Source"],rows) +
+        '<p><b>What to watch out for.</b> The video stretched every line to fill its own chart, so everything looked equally steep. It started the banking and law score at 4.4%, which I couldn\'t confirm, so I used the best score published in January. And charts like these get picked because they go up. Robots, website names and video game releases were in there too.</p>'
+        '<p>Some of these can\'t keep climbing. A test score stops at 100%. Spending stops when the money does. A steep line tells you how fast something moved, not how far it will go.</p></div></details></div>')
+
 CSS = '''
+.um-once .note{margin-top:18px}
+.ocs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;margin-top:18px}
+.fig .oc{display:flex;flex-direction:column;border-top:1px solid var(--strong);padding-top:10px}
+.oc b{font-size:16px;line-height:1.25;font-weight:600;min-height:5em}
+.oc .ow{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:auto}
+.oc strong{font-family:var(--display);font-weight:800;font-size:32px;line-height:1.05;margin-top:10px;white-space:nowrap}
+.ob{display:block;width:100%;margin-top:5px} .ob u{display:block;height:9px;background:var(--mute);border-radius:0 2px 2px 0} .ob.on u{height:14px;background:var(--ink)}
+.oc.dn{border-top:3px solid var(--s3);padding-top:8px} .oc.dn strong{color:var(--s3)} .oc.dn .ob.on u{background:var(--s3)}
+@media (max-width:760px){.ocs{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px} .oc strong{font-size:26px} .oc b{font-size:15px;overflow-wrap:break-word}}
 .szb{display:block;width:100%;margin-top:20px!important}
 .szb b{display:block;font-size:17px;line-height:1.25;font-weight:600}
 .szb span{display:block;font-family:var(--mono);font-size:12.5px;color:var(--mute);margin:2px 0 8px}
