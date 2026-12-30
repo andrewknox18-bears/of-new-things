@@ -250,9 +250,9 @@ A few months pass. Mark has Monday Night Football on, but he isn't really watchi
 
 It was never a glamorous job. But for years, **nine people needed him to show up.** We'll come back to that.
 
-Eventually he takes something that pays a lot less. He tells himself he'll work his way back. He's done it before. He's not going to sell the house over one bad year, so every month he sells a little of his retirement account instead. The market is up, partly because of companies that did what his did. *The thing that took his income is the thing keeping him afloat, and he's selling it off a piece at a time.*
+The job he finally lands pays a third less. *For now,* he tells his wife. They keep the house, the car, the vacation week at the lake, and cover the gap from the 401(k). It holds up better than they feared, because the market keeps climbing. Some of what's pushing it up is companies running leaner, his old one included. *He's paying the bills with shares of the thing that replaced him, and every month he owns a little less of it.*
 
-From the outside, he's fine. He has a job. The mortgage gets paid. He won't show up in any number that scares anyone. But of long-time workers laid off between 2023 and 2025 who found full-time work again, only [about half](https://www.bls.gov/news.release/archives/disp_08272026.htm) were earning what they used to. Two years earlier, it was 62%. That isn't all AI. **But it's what a permanent step down can look like while everyone still calls it a setback.**
+From the outside, he's fine. He has a job. The mortgage gets paid. He won't show up in any number that scares anyone. But of long-time workers laid off between 2023 and 2025 who found full-time work again, only [about half](https://www.bls.gov/news.release/archives/disp_08272026.htm) were earning what they used to. Two years earlier, it was 62%. That isn't all AI. **But nobody counts a man with a job as a casualty.**
 
 **The fifth year, it reaches people who've never touched AI.** The deli by the station lived on commuters' breakfasts. The contractor used to have four kitchens lined up, and now he has one. Three houses on the same street go up for sale in the same spring. They were all bought on two office salaries, back when a bank would call that the safest bet in town. There aren't as many people with two office salaries now. The town runs on property taxes, so the incoming fight is over which teachers to keep.
 
@@ -270,7 +270,7 @@ For most of modern life there's been a deal. You work, the economy grows, and yo
 
 If that keeps going, the question stops being "how do I climb the ladder?" and becomes "do I own any of it?" Most people don't own much. The richest 1% of households hold [about half the stock](https://fred.stlouisfed.org/graph/?id=WFRBST01122) that American households own. For everyone else, their wealth mostly *is* their job.
 
-For most of history, there was one thing protecting them: **if you wanted to get richer, you needed people.** Now picture a farmer whose neighbor retires. He buys the land and, instead of hiring, finances twenty more machines that drive themselves. The harvest is bigger. The bank made a loan. The farmer is richer. *And nobody in town got a job.* That's still a picture, not a statistic. But you can swap the farm for an office today.
+For most of history, there was one thing protecting them: **if you wanted to get richer, you needed people.** A mill owner needed a town full of hands, and that gave the town some say. Now picture a farm that doubles in size and never puts up a help-wanted sign, because the tractors drive themselves. More corn, more profit, pricier land. *And the kids in town still have to leave to find work.* That's a picture, not a statistic. But you can swap the farm for an office today.
 
 An economy that needs fewer workers still needs customers, and right now those are the same people. That's the deli.
 
@@ -284,7 +284,7 @@ AI learns from what's written down, which is most of what a new graduate brings.
 
 And let's say I'm wrong about the bad version. AI cures diseases, prices fall, and everyone gets a check in the mail: universal basic income, or UBI. I'd still have a question: *what does her father do on a Tuesday?*
 
-A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check might cover the groceries. It probably won't cover the mortgage, because a loan signed in 2024 doesn't get smaller when everything else gets cheaper. And even if it covered all of it, **a check can't need you.**
+A first job was never just a paycheck. It's the first time someone who isn't your parent or your teacher needs you to get something right. You're bad at it, someone older shows you how, and eventually you're the one doing the showing. A check might cover the groceries. It probably won't cover the mortgage, because the bank wants the same payment no matter how cheap everything else gets. And even if it covered all of it, **a check can't need you.**
 
 That's what Mark lost. Not only the salary. *The nine people.* This might be the most underrated part of the whole thing. If you only open one drawer, *open this one.*
 
@@ -347,7 +347,7 @@ If those happen, I'll say so, and I'll be glad to.
 
 That street goes wrong quietly, because everybody on it thinks they're alone.
 
-**If you're the daughter:** knowing how to use AI is the floor. Everyone will have it. Someone well connected at Santa Clara told me employers have said it to him directly: they'll hand applicants a problem, watch them solve it with AI, then make them break down the answer. McKinsey [already does a version of this](https://www.irishtimes.com/business/work/2026/07/03/job-interviews-are-becoming-ai-tests/). What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And meet people in person. When a machine is reading the applications, a human who knows you is worth exponentially more. If you have a connection, use it. There's nothing noble about turning down help. *Just don't mistake the door you had for proof that the kid without one wasn't as good.*
+**If you're the daughter:** knowing how to use AI is the floor. Everyone will have it. Someone well connected at Santa Clara told me employers have said it to him directly: they'll hand applicants a problem, watch them solve it with AI, then make them break down the answer. McKinsey [already does a version of this](https://www.irishtimes.com/business/work/2026/07/03/job-interviews-are-becoming-ai-tests/). What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And meet people in person. When a machine is reading the applications, a human who knows you is worth exponentially more. If you have a connection, use it, and don't feel guilty about it. *Then hold the door for someone who doesn't.*
 
 **If you're her parents:** if your kid is six months out of school and still looking, don't assume they're doing something wrong. The market they graduated into isn't the one you did. *Tell them that.* They probably assume it's the same market you had, and it's miles from it. It's still on them to figure it out. But they shouldn't be doing it while thinking they're the problem. Then ask the parents four doors down how their kid is doing. And if you have one still picking a college, "will it get them a job?" isn't enough anymore. Ask where they'll get real responsibility *before* they graduate. And ask what the school's network is really worth: who would your kid actually meet, and would those people pick up the phone?
 
@@ -363,7 +363,7 @@ The title comes from a letter. In 1891, with factories remaking the world and wo
 
 That's still the question.
 
-The career ladder most of us grew up expecting is only about a hundred years old. Before it, people learned by apprenticing and proved themselves by what they made. Something will replace it. My educated guess is it looks a little like what came before: more people working for themselves, one person with AI doing what used to take a team. Think about spreadsheets. Millions of them get made to answer one question for one person, by people who'd never call themselves programmers. *Software is heading the same way.* If you know a problem well, you can build the thing that fixes it. Maybe that's freedom. Maybe it's hustling with no floor under you. I don't know. The last time the world changed this much, most people only understood it afterward.
+The career ladder most of us grew up expecting is only about a hundred years old. Before it, people learned by apprenticing and proved themselves by what they made. Something will replace it. My educated guess is it looks a little like what came before: more people working for themselves, one person with AI doing what used to take a team. I built that terminal without being able to write the code myself. Plenty of people are about to do the same for their own small problems, and never think of it as making software. Maybe that's freedom. Maybe it's hustling with no floor under you. I don't know. The last time the world changed this much, most people only understood it afterward.
 
 Somewhere tonight there's a light on in an old bedroom, and a kid in there who thinks it's their own fault.
 
