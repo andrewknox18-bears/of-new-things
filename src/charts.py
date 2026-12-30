@@ -147,9 +147,9 @@ GROUPS=[
  R("Entry-level share of postings, in the jobs most exposed to AI","29%","2021","10%","2026",29,10,"AI isn't the only possible reason. Companies overhired in 2021, and interest rates went up.",("Indeed data, via KEYT","https://keyt.com/stacker-jobs/2026/11/18/employers-are-posting-more-professional-jobs-but-hiring-fewer-people/")),
 ]),
 ("What it can do",[
- R("Longest task it finishes at least half the time","7 minutes","May 2024","40 hours","Nov 2026",7,2400,"It's been doubling about every three and a half months. The error bars at the top end are very wide.",_M),
+ R("Longest task it finishes at least half the time","7 minutes","May 2024","40 hours","Nov 2026",7,2400,"It's been doubling about every three and a half months. The error bars at the top end are very wide. The newest point comes from a harder set of tests, because AI outgrew the old one.",_M),
  R("Longest task it finishes 4 times out of 5","18 seconds","2022","3 hours","Apr 2026",18,11160,"The stricter version of the same test.",("METR data, via Just a Parrot","https://www.justaparrot.com/e/metr-frontier-2026-saturation/"),("AGI Tracker","https://agitracker.io/blog/metr-time-horizons-2026/")),
- R("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41,"240 real projects that clients paid people to do.",("Remote Labor Index","https://labs.scale.com/leaderboard/rli")),
+ R("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41,"240 real projects that clients paid people to do. The score jumped twice, when new models came out.",("Score history","https://fourweekmba.com/ai-anthropics-fable-5-2-does-41-of-freelance-jobs-in-rli-test/"),("Remote Labor Index","https://labs.scale.com/leaderboard/rli")),
  R("Banking, consulting and law tasks it gets right the first time","24%","Jan 2026","84%","Oct 2026",24,84.2,"The test got a new version in between, so the jump isn't exact. The company that runs it also sells training data to AI labs.",("January paper","https://arxiv.org/html/2601.14242v1"),("Latest scores","https://benchlm.ai/benchmarks/apex-agents")),
  R("Tasks on a real computer it completes","12%","Early 2025","66%","Early 2026",12,66.3,"People score about 72% on the same test.",("Stanford AI Index 2026","https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf")),
  R("Research-level math problems it solves","22%","2025","100%","Sep 2026",22,100,"The test changed version in June 2026. OpenAI paid for many of the problems and can see much of the set.",_LL,("BrowseWiz on the OpenAI tie","https://browsewiz.com/blog/the-frontier-of-intelligence-comparing-top-generative-ai-models-in-2025")),
@@ -157,25 +157,25 @@ GROUPS=[
  R("Cost to get a PhD-level science question, at the same score","30 cents","Jan 2025","0.04 cents","2026",.30,.0004,"About 725 times cheaper in under 18 months.",("Epoch AI","https://epoch.ai/publications/the-plunging-price-of-thought")),
 ]),
 ("Who's using it",[
- R("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Dec 2026",100,1200,"OpenAI's own count.",("OpenAI, via Vidern","https://vidern.com/blog/chatgpt-usage-statistics")),
- R("Words run through Google's AI each month (tokens)","9.7 trillion","May 2024","3.2 quadrillion","May 2026",9.7,3200,"A token is a piece of a word. About 330 times more in two years.",("Google","https://blog.google/innovation-and-ai/sundar-pichai-io-2026/")),
- R("European companies using AI","8%","2023","33%","2026",8.1,33,"Germany is at 37% and Spain at 33%.",("Eurostat","https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2"),("Euronews","https://euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i")),
+ R("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Sep 2026",100,1200,"OpenAI's own count.",("Timeline, via Backlinko","https://backlinko.com/chatgpt-stats?device=c"),("FourWeekMBA","https://fourweekmba.com/ai-chatgpt-turns-4-from-1m-users-in-5-days-to-1-2b-a-week/"),("OpenAI, via Vidern","https://vidern.com/blog/chatgpt-usage-statistics")),
+ R("Words Google's AI handles a month (tokens)","9.7 trillion","May 2024","3.2 quadrillion","May 2026",9.7,3200,"A token is a piece of a word. About 330 times more in two years. Longer AI answers push this up, not just more use.",("Timeline","https://cryptobriefing.com/google-3-2-quadrillion-tokens-monthly/"),("Google","https://blog.google/innovation-and-ai/sundar-pichai-io-2026/")),
+ R("European companies using AI","8%","2021","33%","2026",7.7,33,"Germany is at 37% and Spain at 33%.",("Eurostat","https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2"),("Euronews","https://euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i")),
  R("Times programmers pushed code to GitHub in a year","5.2 billion","2024","17.9 billion","2026",5.2,17.9,"GitHub says AI agents now start over 40% of proposed changes.",_GH),
- R("Robot taxi rides per week, Waymo","50,000","May 2024","500,000","2026",50,500,"Paid rides with no driver.",("QuantLogix","https://quantlogix.ai/briefing/quantlogix-ipo-brief-waymo-2026-06-21")),
+ R("Robot taxi rides per week, Waymo","50,000","May 2024","500,000","Mar 2026",50,500,"Paid rides with no driver.",("Timeline, via FutureSearch","https://futuresearch.ai/fact-sheets/waymo/"),("QuantLogix","https://quantlogix.ai/briefing/quantlogix-ipo-brief-waymo-2026-06-21")),
 ]),
 ("The money",[
- R("Anthropic's sales, yearly pace","$9 billion","End of 2025","$81 billion","Oct 2026",9,81,"A run rate is a recent month stretched over a year, not money already collected.",("Bloomberg","https://www.bloomberg.com/news/articles/2026-04-06/broadcom-confirms-deal-to-ship-google-tpu-chips-to-anthropic"),("247 Wall St, from the filing","https://247wallst.com/investing/2026/11/11/anthropic-says-its-revenue-run-rate-jumped-to-an-81-billion-run-rate/")),
- R("OpenAI's sales, yearly pace","$13 billion","Aug 2025","$50 billion","Nov 2026",13,50,"It has been stuck around $50 billion for two months.",("Reuters, via Yahoo","https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html"),("Yahoo Finance","https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html")),
- R("What four tech giants spend building, per quarter","$97 billion","Fall 2025","$202 billion","Fall 2026",97.3,201.9,"Amazon, Alphabet, Microsoft and Meta.",("Company filings, via Movertape","https://movertape.com/news/big-tech-capex-free-cash-flow-q3-2026")),
+ R("Anthropic's sales, yearly pace","$1 billion","Start of 2025","$81 billion","Oct 2026",1,81,"A run rate is a recent month stretched over a year, not money already collected.",("Run-rate timeline, via ValueAdd","https://valueaddvc.com/blog/anthropic-revenue-run-rate-how-it-passed-openai"),("247 Wall St, from the filing","https://247wallst.com/investing/2026/11/11/anthropic-says-its-revenue-run-rate-jumped-to-an-81-billion-run-rate/")),
+ R("OpenAI's sales, yearly pace","$13 billion","Aug 2025","$50 billion","Nov 2026",13,50,"It has been stuck around $50 billion for two months.",("Timeline, via ValueAdd","https://valueaddvc.com/blog/anthropic-revenue-run-rate-how-it-passed-openai"),("Reuters, via Yahoo","https://finance.yahoo.com/news/exclusive-anthropic-aims-nearly-triple-170234463.html"),("Yahoo Finance","https://finance.yahoo.com/markets/stocks/articles/openai-stalled-near-50-billion-123812026.html")),
+ R("What five tech giants spend building, per quarter","$38 billion","Spring 2022","$230 billion","Fall 2026",38.4,230.4,"Amazon, Alphabet, Microsoft, Meta and Oracle. Not all of it is for AI.",("Company filings, via FourWeekMBA","https://fourweekmba.com/ai-capex-tracker/")),
  R("Share of startup investment going to AI","30%","2022","61%","2025",30,61,"Worldwide venture money.",("OECD","https://www.oecd.org/en/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html")),
  R("Largest single funding round","","","$122 billion","Early 2026",0,0,"Raised by OpenAI.",("Crunchbase","https://news.crunchbase.com/venture/capital-concentrated-ai-global-q1-2026/")),
 ]),
 ("Chips, power and machines",[
- R("Nvidia's data center sales, per quarter","$3.8 billion","Fall 2022","$108 billion","Fall 2026",3.8,107.6,"The chips AI runs on. The first number is from right before ChatGPT came out.",("Nvidia, 2022","https://nvidianews.nvidia.com/_gallery/download_pdf/6375547aed6ae56472b6805c/"),("Jon Peddie, 2026","https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/")),
+ R("Nvidia's data center sales, per quarter","$3.8 billion","Fall 2022","$108 billion","Fall 2026",3.8,107.6,"The chips AI runs on. The first number is from right before ChatGPT came out.",("Nvidia, by quarter","https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q327/Rev-by-Mkt-Qtrly-Trend-Q327.pdf"),("Nvidia, 2022","https://nvidianews.nvidia.com/_gallery/download_pdf/6375547aed6ae56472b6805c/"),("Jon Peddie, 2026","https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/")),
  R("Nvidia's sales per employee","","","$5.1 million","Fiscal 2026",0,0,"42,000 people.",("MakerStations","https://www.makerstations.io/nvidia-employee-statistics/")),
  R("Computer chips sold worldwide, per month","$73 billion","Oct 2025","$183 billion","Oct 2026",73.1,182.7,"Part of this is higher prices, mostly for memory.",("Chip industry group, via DQ India","https://www.dqindia.com/semiconductors/global-semiconductor-sales-increase-59-month-to-month-in-october-12892852")),
  R("Sales at TSMC, which makes most AI chips, per quarter","$34 billion","End of 2025","$47 billion","Fall 2026",33.7,46.7,"Based in Taiwan.",("TSMC, 2025","https://www.sec.gov/Archives/edgar/data/1046179/000104617926000008/a4q25e_withguidancexfinal.htm"),("TSMC, 2026","https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm")),
- R("US data center construction, yearly pace","$24 billion","Dec 2023","$105 billion","Oct 2026",24.2,105.2,"Census Bureau figures.",("Motley Fool","https://www.fool.com/research/ai-companies-spending-on-data-centers/"),("CensusEasy","https://censuseasy.com/blog/construction-spending-october-2026")),
+ R("US data center construction, yearly pace","$9.7 billion","Oct 2021","$105 billion","Oct 2026",9.7,105.2,"Census Bureau figures. October 2022 is missing.",("Census data, via Anadolu","https://aa.com.tr/en/economy/explainer-why-us-data-center-spending-has-surged-nearly-11-fold-in-5-years/4166976"),("FourWeekMBA","https://fourweekmba.com/ai-us-data-center-construction-hits-a-record-105-2b-pace/")),
  R("Electricity used by all data centers, per year","415 TWh","2024","485 TWh","2025",415,485,"All data centers, not only AI.",("IEA, 2024","https://www.iea.org/reports/energy-and-ai/energy-demand-from-aI"),("IEA, 2025","https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary")),
  R("Power capacity at the big AI data centers tracked","","","16.5 GW","Dec 2026",0,0,"101 sites.",("Epoch AI","https://epoch.ai/data/ai-data-centers")),
  R("AI computing power sold each quarter, growth","","","2.5x a year","Since 2024",0,0,"",("Epoch AI","https://epoch.ai/topics/chips")),
@@ -193,59 +193,67 @@ GROUPS=[
  R("New games released on Steam in a year","","","19,000+","2025",0,0,"Not all of this is AI.",("KitGuru","https://www.kitguru.net/page/3/!https:/www.kitguru.net/gaming/joao-silva/steam-data-shows-over-19000-games-released-in-2025")),
 ]),
 ]
-HEAD={"The first job":"And one thing is shrinking.","What it can do":"AI can do more.","Who's using it":"More people are using it.",
- "The money":"The money is pouring in.","Chips, power and machines":"The machines are being built.","Everything else that's moving":"And it's spilling into everything else."}
+SERIES={'Longest task it finishes at least half the time': [(2024.37, 7), (2024.7, 20), (2024.93, 39), (2025.29, 120), (2025.6, 203), (2025.9, 293), (2026.1, 719), (2026.27, 1020), (2026.88, 2400)], 'Longest task it finishes 4 times out of 5': [(2022.3, 0.3), (2024.37, 1.3), (2024.7, 4.4), (2024.93, 7.1), (2025.29, 30), (2025.6, 38), (2025.9, 49), (2026.1, 70), (2026.27, 186)], 'Paid projects it does as well as a professional': [(2025.82, 2.5), (2025.9, 3.8), (2026.53, 16.1), (2026.79, 21.25), (2026.86, 41.25)], 'People using ChatGPT every week': [(2023.85, 100), (2024.66, 200), (2024.93, 300), (2025.13, 400), (2025.6, 700), (2025.77, 800), (2026.16, 900), (2026.66, 1000), (2026.75, 1200)], "Words Google's AI handles a month (tokens)": [(2024.3, 9.7), (2025.38, 480), (2025.55, 980), (2025.8, 1300), (2026.38, 3200)], 'European companies using AI': [(2021, 7.7), (2023, 8.1), (2024, 13.5), (2025, 20), (2026, 33)], 'Robot taxi rides per week, Waymo': [(2024.36, 50), (2024.64, 100), (2024.83, 150), (2025.16, 200), (2025.31, 250), (2026.09, 400), (2026.23, 500)], "Anthropic's sales, yearly pace": [(2025, 1), (2025.62, 5), (2026, 9), (2026.12, 14), (2026.27, 30), (2026.41, 47), (2026.58, 65), (2026.83, 81)], "OpenAI's sales, yearly pace": [(2025.6, 13), (2026, 20), (2026.12, 25), (2026.58, 40), (2026.87, 50)], 'What five tech giants spend building, per quarter': [(2022.5, 38.4), (2022.75, 41.0), (2023.0, 41.7), (2023.25, 36.6), (2023.5, 35.3), (2023.75, 38.3), (2024.0, 44.0), (2024.25, 46.0), (2024.5, 55.6), (2024.75, 61.2), (2025.0, 76.3), (2025.25, 77.8), (2025.5, 97.3), (2025.75, 105.8), (2026.0, 130.7), (2026.25, 148.4), (2026.5, 181.5), (2026.75, 230.4)], "Nvidia's data center sales, per quarter": [(2022.82, 3.8), (2024.32, 22.563), (2024.57, 26.272), (2024.82, 30.771), (2025.07, 35.58), (2025.32, 39.112), (2025.57, 41.096), (2025.82, 51.215), (2026.07, 62.314), (2026.32, 75.246), (2026.57, 89.023), (2026.82, 107.61)], 'US data center construction, yearly pace': [(2021.8, 9.7), (2023.8, 23.7), (2024.8, 40.0), (2025.8, 54.3), (2026.8, 105.2)]}
+def mult(x,y):
+    k=y/x
+    return (f"{k:.1f}".rstrip("0").rstrip(".") if k<10 else f"{round(k,-1) if k>=100 else round(k):.0f}")+"x"
 def tile(row, red=False):
     l,a,aw,b,bw,x,y,note,src=row
-    chart=chip=""
-    if x and y:
-        m=max(x,y); h=lambda v: 54-50*v/m
-        chart=(f'<svg viewBox="0 0 120 56" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M2 {h(x):.1f}L118 {h(y):.1f}V54H2Z"/>'
-               f'<path class="ln" d="M2 {h(x):.1f}L118 {h(y):.1f}"/></svg>')
-        k=y/x
-        if red: chip="down 65%"
-        elif k<1: chip="725x cheaper"
-        else: chip=(f"{k:.1f}".rstrip("0").rstrip(".") if k<10 else f"{round(k,-1) if k>=100 else round(k):.0f}")+"x"
+    s=SERIES.get(l) or ([(0,x),(1,y)] if red else None)
+    svg=""
+    if s:
+        t0,t1,m=s[0][0],s[-1][0],max(v for _,v in s)
+        P=[(5+230*(t-t0)/(t1-t0),104-96*v/m) for t,v in s]
+        L="L".join(f"{p:.1f} {q:.1f}" for p,q in P)
+        svg=(f'<svg viewBox="0 0 240 108"{' preserveAspectRatio="none"' if red else ""} aria-hidden="true"><path class="ar" d="M{L}L235 104L5 104Z"/><path class="ln" d="M{L}"/>'
+             +"".join(f'<circle cx="{p:.1f}" cy="{q:.1f}" r="{3.4 if len(P)<12 else 2.4}"/>' for p,q in ([] if red else P))+'</svg>')
+    chip="down 65%" if red else "725x cheaper" if l.startswith("Cost") else mult(x,y) if x and y else ""
     then=f'<span><b>{e(a)}</b><small>{e(aw)}</small></span>' if a else ''
     now=f'<span class="nw"><strong>{e(b)}</strong><small>{e(bw)}</small></span>'
     links=" · ".join(link(n,u) for n,u in src)
     hov=f'<span class="sgh" aria-hidden="true">{e(note)}</span>' if note else ''
-    return (f'<details class="wt{" dn" if red else ""}{"" if chart else " one"}"><summary><span class="wl">{e(l)}</span>'
-            f'<span class="wc">{f"<em>{chip}</em>" if chip else ""}{chart}</span><span class="wv">{then}{now}</span>{hov}</summary>'
+    k="dn" if red else "cv" if s else "pl"
+    return (f'<details class="wt {k}"><summary><span class="wl">{e(l)}</span>'+(f'<em class="ch">{chip}</em>' if chip else '')+
+            (f'<span class="wc">{svg}</span>' if svg else '')+f'<span class="wv">{then}{now}</span>{hov}</summary>'
             f'<p>{e(note)+" " if note else ""}<em>Source: {links}</em></p></details>')
 def once():
-    n=sum(len(r) for _,r in GROUPS); G=GROUPS[1:]+GROUPS[:1]
-    out="".join(f'<h4>{e(HEAD[g])}</h4><div class="wg{" w5" if len(rows)%5==0 else ""}">'+"".join(tile(r,g=="The first job") for r in rows)+'</div>' for g,rows in G)
-    return (f'<div class="fig um-once"><h3>{n} things that are moving, on one page</h3>'
-            '<p class="wh">In every chart, left is then, right is now, and the bottom is zero. Hover for the catch. Click for the source.</p>'
-            +out+'<p class="note">Tiles with no chart had no solid earlier number. Charts like these get picked because they\'re moving. They show how fast something moved, not how far it will go.</p></div>')
+    rows=[x for _,g in GROUPS for x in g]; first=GROUPS[0][1][0]
+    cv=[x for x in rows if x[0] in SERIES]; pl=[x for x in rows if x[0] not in SERIES and x is not first]
+    assert len(cv)==len(SERIES)==12 and len(cv)+len(pl)+1==len(rows)
+    return (f'<div class="fig um-once"><h3>{len(rows)} things that are moving, on one page</h3>'
+            '<p class="wh">Every dot is a real reported number, and nothing is smoothed. The bottom of every chart is zero. Hover for the catch. Click for the source.</p>'
+            '<h4>Look at the shape of these.</h4><div class="wg w3">'+"".join(map(tile,cv))+'</div>'
+            '<h4>And everywhere else you look.</h4><div class="wg">'+"".join(map(tile,pl))+'</div>'
+            '<h4>And one thing is shrinking.</h4><div class="wg">'+tile(first,True)+'</div>'
+            '<p class="note">The red chart has two points, 2021 and 2026. The boxes without charts are ones where I couldn\'t find enough history to draw one honestly. Charts like these get picked because they\'re moving. They show how fast something moved, not how far it will go.</p></div>')
 
 CSS = '''
 .um-once{width:min(1060px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
 .wh{font-family:var(--mono);font-size:13px;color:var(--mute);margin:6px 0 0}
 .um-once h4{font-family:var(--display);font-weight:800;font-size:24px;line-height:1.2;margin:34px 0 12px}
 .wg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
-.wg.w5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.wg.w3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .um-once .wt{margin:0;border:1px solid var(--line);border-radius:6px;min-width:0}
 .wt>summary{position:relative;list-style:none;cursor:pointer;display:flex;flex-direction:column;min-height:186px;box-sizing:border-box;padding:12px;color:var(--ink);font-family:inherit;font-size:inherit}
 .wt>summary::-webkit-details-marker{display:none} .wt>summary::before{content:none!important}
 .wt>summary:hover{background:rgba(128,110,90,.12)} .wt>summary:focus-visible{outline:2px solid var(--s1)}
 .wl{font-size:15px;line-height:1.25;min-height:57px}
-.wc{display:block;margin:6px 0}
-.wc svg{display:block;width:100%;height:50px}
-.wc .ar{fill:var(--ink);opacity:.13} .wc .ln{fill:none;stroke:var(--ink);stroke-width:3;vector-effect:non-scaling-stroke}
-.wc em{display:block;font-family:var(--display);font-style:normal;font-size:22px;font-weight:800;line-height:1.1;margin-bottom:4px;color:var(--ink)}
+.wc{display:block;margin:4px 0 8px} .wc svg{display:block;width:100%;height:auto}
+.wc .ar{fill:var(--ink);opacity:.12} .wc .ln{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linejoin:round} .wc circle{fill:var(--ink)}
+.ch{display:block;font-family:var(--display);font-style:normal;font-size:24px;font-weight:800;line-height:1.1;color:var(--ink)}
 .wv{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;margin-top:auto}
 .wv b,.wv strong,.wv small{display:block}
 .wv b{font-family:var(--mono);font-weight:400;font-size:12px;line-height:1.2;color:var(--soft)}
-.wv strong{font-family:var(--display);font-weight:800;font-size:17px;line-height:1.05}
+.wv strong{font-family:var(--display);font-weight:800;font-size:18px;line-height:1.05}
 .wv small{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-top:3px} .nw{text-align:right}
-.wt.one .wc{display:none} .wt.one .nw{text-align:left} .wt.one strong{font-size:25px} .w5 .wv{flex-direction:column;align-items:flex-start;gap:4px} .w5 .nw{text-align:left}
-.um-once .wt.dn{grid-column:1/-1;border:2px solid var(--s3)} .wt.dn .wl{font-size:20px;min-height:0;font-weight:600} .wt.dn .wc svg{height:120px}
-.wt.dn .ar{fill:var(--s3)} .wt.dn .ln{stroke:var(--s3);stroke-width:5} .wt.dn strong,.wt.dn .wc em{color:var(--s3)} .wt.dn strong{font-size:38px} .wt.dn b{font-size:20px} .wt.dn .wc em{font-size:34px}
+.wt.cv .wl{min-height:0;font-size:16px;margin-bottom:6px}
+.wt.pl>summary{min-height:142px} .wt.pl .wl{font-size:14.5px;min-height:40px;margin-bottom:6px} .wt.pl .ch{font-size:20px} .wt.pl .nw:only-child{text-align:left} .wt.pl .nw:only-child strong{font-size:23px}
+.um-once .wt.dn{grid-column:1/-1;border:2px solid var(--s3)} .wt.dn .wl{font-size:20px;min-height:0;font-weight:600} .wt.dn .wc svg{height:150px} .wt.dn svg{overflow:visible}
+.wt.dn .ar,.wt.dn circle{fill:var(--s3)} .wt.dn .ln{stroke:var(--s3);stroke-width:5;vector-effect:non-scaling-stroke} .wt.dn strong,.wt.dn .ch{color:var(--s3)} .wt.dn strong{font-size:38px} .wt.dn b{font-size:20px} .wt.dn .ch{font-size:34px}
 .wt>p{margin:0;padding:0 12px 12px;font-size:14px;line-height:1.4} .wt>p em{display:block;font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
 @media (hover:hover){.wt:not([open])>summary:hover .sgh{display:block}}
-@media (max-width:900px){.wg,.wg.w5{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wt>summary{padding:10px}.wv{flex-direction:column;align-items:flex-start;gap:4px}.nw{text-align:left}.wl{min-height:75px}.wt.dn .wl{min-height:0}}
+@media (max-width:900px){.wg{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wt>summary{padding:10px}.pl .wv{flex-direction:column;align-items:flex-start;gap:4px}.pl .nw{text-align:left}.wt.pl .wl{min-height:54px}}
+@media (max-width:640px){.wg.w3{grid-template-columns:1fr}}
 @media (max-width:640px){.um-once{width:calc(100vw - 32px)}}
 .szr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;margin-top:18px}
 .szr>b{grid-column:1/-1;font-size:17px;line-height:1.25;font-weight:600}
