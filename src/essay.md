@@ -16,7 +16,7 @@ We're not in 1848. But I keep hearing a version of the same argument. *If this i
 
 Most Americans alive today have never felt the ground move like that. Even the big disruptions took years, sometimes decades, and they were scattered. There was usually somewhere else to go, and time to get there.
 
-Even Covid, which sent everyone home in a matter of weeks, let go of most of it. The big thing that stuck was working from home: about [26% of paid days now, up from 7% in 2019](https://datahub.io/core/us-work-from-home). *The place changed. The job didn't.*
+Even Covid, which sent everyone home in a matter of weeks, let go of most of it. The big thing that stuck was working from home: about [26% of paid days now, up from 7% in 2019](https://datahub.io/core/us-work-from-home). *We changed where we worked. We didn't change who did the work.*
 
 **This time is different.** It's arriving everywhere at once, in every office with an internet connection. And it's moving faster than schools, laws or careers know how to move.
 
@@ -143,7 +143,7 @@ Look at where all of this hits first: work where you can check the answer. That'
 
 **Now look at the company furthest down this road.** Anthropic makes Claude, the AI I've used for a number of things, from building that hedge fund's terminal to researching, refining and hosting this essay online. In early 2025, Claude wrote a few percent of the company's code. In December, one of its lead engineers said it's [close to 100%](https://simonwillison.net/2026/Dec/23/).
 
-The company is still hiring. In under two years, its staff grew more than [five times over](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm). That sounds like it cuts against me, *so look at who's doing the work.* By October it had about 5,300 employees and [about 43,000 AI agents](https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees) running at once. **Eight for every person.**
+The company is still hiring. In under two years, its staff grew more than [five times over](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm). That sounds like it cuts against me, *so look at who's doing the work.* By October it had about 5,300 employees and [about 43,000 AI agents](https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees) running at once on its main system. That's eight for every person, and it's the low count. In November, outside researchers found about [50,000 *teams* of agents](https://fourweekmba.com/anthropic-shadow-company-ai-agents-per-employee/) working in a typical hour. **That's about nine teams of AI for every employee.**
 
 And on its technical teams, the people who build the product, juniors went from [27% of new hires to 9%](https://www.anthropic.com/research/employment-at-anthropic). *That's a drop of two-thirds.*
 
@@ -232,7 +232,7 @@ That was 2.4 million jobs. Now let's count the desks in the American economy.
 
 <div id="chart-size"></div>
 
-Look at the second bar. One in ten sounds small. **It's already bigger than the entire China shock,** and that's only two kinds of desk work. I'm not predicting it. The government's own forecast has office support jobs shrinking just 4% by 2035, and business and finance jobs *growing*. I'm saying it wouldn't take much to be bigger than something we still haven't recovered from.
+Look at the second bar. **One desk in twenty.** That's all it takes to pass the entire China shock. One in three would be more than seven of them. I'm not predicting either one. The government's own forecast has office support jobs shrinking just 4% by 2035, and the other five kinds *growing*. I'm saying it wouldn't take much to be bigger than something we still haven't recovered from.
 
 There's one more difference. The factories were clustered, so if you didn't live near one, you could look away. **Desks are everywhere.**
 
@@ -347,7 +347,7 @@ If those happen, I'll say so, and I'll be glad to.
 
 That street goes wrong quietly, because everybody on it thinks they're alone.
 
-**If you're the daughter:** knowing how to use AI is the floor. Everyone will have it. Someone well connected at Santa Clara told me employers have said it to him directly: they'll hand applicants a problem, watch them solve it with AI, then make them break down the answer. McKinsey [already does a version of this](https://www.irishtimes.com/business/work/2026/07/03/job-interviews-are-becoming-ai-tests/). What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And meet people in person. When a machine is reading the applications, a human who knows you is worth exponentially more. If you have a connection, use it, and don't feel guilty about it. *Then hold the door for someone who doesn't.*
+**If you're the daughter:** knowing how to use AI is the floor. Everyone will have it. Someone well connected at Santa Clara told me employers have said it to him directly: they'll hand applicants a problem, watch them solve it with AI, then make them break down the answer. McKinsey [already does a version of this](https://www.irishtimes.com/business/work/2026/07/03/job-interviews-are-becoming-ai-tests/). What's scarce is proof you can do real work with real stakes: something you built, ran or shipped. Start now, not senior year. And meet people in person. When a machine is reading the applications, a human who knows you is worth more than a perfect résumé. If you have a connection, use it, and don't feel guilty about it. *Then hold the door for someone who doesn't.*
 
 **If you're her parents:** if your kid is six months out of school and still looking, don't assume they're doing something wrong. The market they graduated into isn't the one you did. *Tell them that.* They probably assume it's the same market you had, and it's miles from it. It's still on them to figure it out. But they shouldn't be doing it while thinking they're the problem. Then ask the parents four doors down how their kid is doing. And if you have one still picking a college, "will it get them a job?" isn't enough anymore. Ask where they'll get real responsibility *before* they graduate. And ask what the school's network is really worth: who would your kid actually meet, and would those people pick up the phone?
 
@@ -357,13 +357,13 @@ That street goes wrong quietly, because everybody on it thinks they're alone.
 
 ## Of new things
 
-A huge reason I want to serve in the Navy is that judgment, leadership and trust earned under pressure may be some of the few things about us a machine will never be able to replicate. In the long run, I think they'll only be worth more. I'd personally rather spend the next few years building those, and earning a kind of credibility and experience that can't be replaced.
+A huge reason I want to serve in the Navy is that judgment, leadership and trust earned under pressure may be some of the few things about us a machine will never be able to replicate. In the long run, I think they'll only be worth more. So that's what I want to spend the next few years building, along with a kind of credibility and experience that can't be replaced.
 
 The title comes from a letter. In 1891, with factories remaking the world and workers paying for it, Pope Leo XIII wrote about what people owe each other when the machinery changes. It opened with *Rerum Novarum,* "of new things." It didn't stop the machines, and it didn't try to. It asked who they were for.
 
 That's still the question.
 
-The career ladder most of us grew up expecting is only about a hundred years old. Before it, people learned by apprenticing and proved themselves by what they made. Something will replace it. My educated guess is it looks a little like what came before: more people working for themselves, one person with AI doing what used to take a team. I built that terminal without being able to write the code myself. Plenty of people are about to do the same for their own small problems, and never think of it as making software. Maybe that's freedom. Maybe it's hustling with no floor under you. I don't know. The last time the world changed this much, most people only understood it afterward.
+The career ladder most of us grew up expecting is only about a hundred years old. Before it, people learned by apprenticing and proved themselves by what they made. Something will replace it. My educated guess is it looks a little like what came before: more people working for themselves, one person with AI doing what used to take a team. I built that terminal without being able to write the raw code myself. Plenty of people are about to do the same for their own small problems, and never think of it as making software. Maybe that's freedom. Maybe it's hustling with no floor under you. I don't know. The last time the world changed this much, most people only understood it afterward.
 
 Somewhere tonight there's a light on in an old bedroom, and a kid in there who thinks it's their own fault.
 

@@ -122,16 +122,19 @@ def nxt():
 </figure>'''
 
 def size():
+    # BLS 2025, thousands: management, business/finance, computing, engineering, legal, office support
+    desks=(13683.4+11368.5+5493.6+2690.0+1445.7+18792.7)/1000
+    top=desks/3
     rows=[("The China shock","2.4 million",2.4,"What actually happened, 2001 to 2011",0),
-          ("If 1 in 10 of these desk jobs went","3 million",3.0,"Already bigger",1),
-          ("If 1 in 5 went","6 million",6.0,"Two and a half times as big",1),
-          ("If 1 in 3 went","10 million",10.07,"Four times as big",1)]
-    out="".join(f'<div class="szr{" hot" if h else ""}"><b>{e(l)}</b><i><u style="width:{100*v/10.07:.1f}%"></u></i><strong>{e(n)}</strong><small>{e(t)}</small></div>' for l,n,v,t,h in rows)
+          ("If 1 in 20 desk jobs went","2.7 million",desks/20,"Already bigger",1),
+          ("If 1 in 10 went","5.3 million",desks/10,"More than twice as big",1),
+          ("If 1 in 3 went","17.8 million",top,"More than seven times as big",1)]
+    out="".join(f'<div class="szr{" hot" if h else ""}"><b>{e(l)}</b><i><u style="width:{100*v/top:.1f}%"></u></i><strong>{e(n)}</strong><small>{e(t)}</small></div>' for l,n,v,t,h in rows)
     return f'''<figure class="fig" id="size">
 <p class="fig-title">How little it would take to be bigger than the China shock</p>
-<p class="fig-sub">American jobs. The desk jobs are just two kinds, office support and business and finance: 30.2 million people.</p>
+<p class="fig-sub">There are about 53.5 million desk jobs in America: managers, business and finance, office support, computing, engineering and law.</p>
 {out}
-<figcaption>The gray bar happened. The red ones are what-ifs, not forecasts. About 1 million of the China shock jobs were in factories; the rest were jobs that depended on them. Lawyers, programmers, managers and salespeople aren't counted in the desk jobs. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a>, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a>, 2025.</figcaption>
+<figcaption>The gray bar happened. The red ones are what-ifs, not forecasts. Not every one of the 53.5 million sits at a desk all day. Teachers, nurses and salespeople aren't counted. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a>, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a>, 2025, added up by me.</figcaption>
 </figure>'''
 
 # (label, then, then_when, now, now_when, x, y, note, [(source, url)])
@@ -146,7 +149,7 @@ GROUPS=[
 ("What it can do",[
  R("Longest task it finishes at least half the time","7 minutes","May 2024","40 hours","Nov 2026",7,2400,"It's been doubling about every three and a half months. The error bars at the top end are very wide.",_M),
  R("Longest task it finishes 4 times out of 5","18 seconds","2022","3 hours","Apr 2026",18,11160,"The stricter version of the same test.",("METR data, via Just a Parrot","https://www.justaparrot.com/e/metr-frontier-2026-saturation/"),("AGI Tracker","https://agitracker.io/blog/metr-time-horizons-2026/")),
- R("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41.3,"240 real projects that clients paid people to do.",("Remote Labor Index","https://labs.scale.com/leaderboard/rli")),
+ R("Paid projects it does as well as a professional","2.5%","Oct 2025","41%","Nov 2026",2.5,41,"240 real projects that clients paid people to do.",("Remote Labor Index","https://labs.scale.com/leaderboard/rli")),
  R("Banking, consulting and law tasks it gets right the first time","24%","Jan 2026","84%","Oct 2026",24,84.2,"The test got a new version in between, so the jump isn't exact. The company that runs it also sells training data to AI labs.",("January paper","https://arxiv.org/html/2601.14242v1"),("Latest scores","https://benchlm.ai/benchmarks/apex-agents")),
  R("Tasks on a real computer it completes","12%","Early 2025","66%","Early 2026",12,66.3,"People score about 72% on the same test.",("Stanford AI Index 2026","https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf")),
  R("Research-level math problems it solves","22%","2025","100%","Sep 2026",22,100,"The test changed version in June 2026. OpenAI paid for many of the problems and can see much of the set.",_LL,("BrowseWiz on the OpenAI tie","https://browsewiz.com/blog/the-frontier-of-intelligence-comparing-top-generative-ai-models-in-2025")),
@@ -190,47 +193,60 @@ GROUPS=[
  R("New games released on Steam in a year","","","19,000+","2025",0,0,"Not all of this is AI.",("KitGuru","https://www.kitguru.net/page/3/!https:/www.kitguru.net/gaming/joao-silva/steam-data-shows-over-19000-games-released-in-2025")),
 ]),
 ]
+HEAD={"The first job":"And one thing is shrinking.","What it can do":"AI can do more.","Who's using it":"More people are using it.",
+ "The money":"The money is pouring in.","Chips, power and machines":"The machines are being built.","Everything else that's moving":"And it's spilling into everything else."}
+def tile(row, red=False):
+    l,a,aw,b,bw,x,y,note,src=row
+    chart=chip=""
+    if x and y:
+        m=max(x,y); h=lambda v: 54-50*v/m
+        chart=(f'<svg viewBox="0 0 120 56" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="M2 {h(x):.1f}L118 {h(y):.1f}V54H2Z"/>'
+               f'<path class="ln" d="M2 {h(x):.1f}L118 {h(y):.1f}"/></svg>')
+        k=y/x
+        if red: chip="down 65%"
+        elif k<1: chip="725x cheaper"
+        else: chip=(f"{k:.1f}".rstrip("0").rstrip(".") if k<10 else f"{round(k,-1) if k>=100 else round(k):.0f}")+"x"
+    then=f'<span><b>{e(a)}</b><small>{e(aw)}</small></span>' if a else ''
+    now=f'<span class="nw"><strong>{e(b)}</strong><small>{e(bw)}</small></span>'
+    links=" · ".join(link(n,u) for n,u in src)
+    hov=f'<span class="sgh" aria-hidden="true">{e(note)}</span>' if note else ''
+    return (f'<details class="wt{" dn" if red else ""}{"" if chart else " one"}"><summary><span class="wl">{e(l)}</span>'
+            f'<span class="wc">{f"<em>{chip}</em>" if chip else ""}{chart}</span><span class="wv">{then}{now}</span>{hov}</summary>'
+            f'<p>{e(note)+" " if note else ""}<em>Source: {links}</em></p></details>')
 def once():
-    out=""
-    for i,(g,rows) in enumerate(GROUPS):
-        body=""
-        for l,a,aw,b,bw,x,y,note,src in rows:
-            bar=""
-            if x and y:
-                m=100 if b.endswith('%') else max(x,y)
-                bar=f'<i class="ob"><u style="width:{max(.8,100*x/m):.2f}%"></u></i><i class="ob on"><u style="width:{max(.8,100*y/m):.2f}%"></u></i>'
-            then=f'<b>{e(a)}</b><small>{e(aw)}</small>' if a else '<small>no solid earlier number</small>'
-            links=" · ".join(link(n,u) for n,u in src)
-            hov=f'<span class="sgh" aria-hidden="true">{e(note)}</span>' if note else ''
-            body+=(f'<details class="sg{" dn" if i==0 else ""}"><summary><span class="sgl">{e(l)}</span><span class="sga">{then}</span>'
-                   f'<span class="sgb"><b>{e(b)}</b><small>{e(bw)}</small></span><span class="sgv">{bar}</span>{hov}</summary>'
-                   f'<p class="sgx">{e(note)+" " if note else ""}<em>Source: {links}</em></p></details>')
-        out+=f'<details class="sgg" open><summary>{e(g)} <small>{len(rows)}</small></summary>{body}</details>'
-    n=sum(len(r) for _,r in GROUPS)
-    top=[("How long it can work on its own","7 minutes","May 2024","40 hours","Nov 2026",0),
-         ("Paid projects it does as well as a professional","1 in 40","Oct 2025","2 in 5","Nov 2026",0),
-         ("Banking, consulting and law tasks it gets right the first time","24%","Jan 2026","84%","Oct 2026",0),
-         ("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Dec 2026",0),
-         ("What four tech giants spend building it, every three months","$97 billion","Fall 2025","$202 billion","Fall 2026",0),
-         ("First jobs, as a share of openings in the jobs most exposed to AI","29%","2021","10%","2026",1)]
-    cards="".join(f'<div class="tk{" dn" if d else ""}"><p>{e(l)}</p><div><b>{e(x)} <small>{e(xw)}</small></b><strong><i aria-label="to">{"&#8600;" if d else "&#8599;"}</i> {e(y)}</strong><small>{e(yw)}</small></div></div>' for l,x,xw,y,yw,d in top)
-    return (f'<div class="fig um-once"><h3>Five things going up. One going down.</h3><div class="tks">{cards}</div>'
-            f'<p class="note">The banking and law test changed versions in between, so that jump isn\'t exact. The 40 hours is for tasks it finishes at least half the time. Charts like these get picked because they\'re moving. They show how fast something moved, not how far it will go.</p>'
-            f'<details class="deeper"><summary>See all {n}, with sources</summary><p class="hint">Gray is then, black is now. Open a heading, then click any line for the catch and the source.</p>'
-            '<div class="sghead"><span></span><span>Then</span><span>Now</span><span></span></div>'+out.replace('<details class="sgg" open>','<details class="sgg">')+'</details></div>')
+    n=sum(len(r) for _,r in GROUPS); G=GROUPS[1:]+GROUPS[:1]
+    out="".join(f'<h4>{e(HEAD[g])}</h4><div class="wg{" w5" if len(rows)%5==0 else ""}">'+"".join(tile(r,g=="The first job") for r in rows)+'</div>' for g,rows in G)
+    return (f'<div class="fig um-once"><h3>{n} things that are moving, on one page</h3>'
+            '<p class="wh">In every chart, left is then, right is now, and the bottom is zero. Hover for the catch. Click for the source.</p>'
+            +out+'<p class="note">Tiles with no chart had no solid earlier number. Charts like these get picked because they\'re moving. They show how fast something moved, not how far it will go.</p></div>')
 
 CSS = '''
-.tks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
-.tk{border-top:4px solid var(--ink);padding:12px 0 6px;display:flex;flex-direction:column;justify-content:space-between}
-.tk p{margin:0 0 12px;font-size:16px;line-height:1.3;color:var(--ink)}
-.tk b,.tk strong,.tk small{display:block}
-.tk b{font-family:var(--mono);font-weight:400;font-size:14px;color:var(--soft);margin-bottom:6px}
-.tk b small{display:inline!important}
-.tk strong{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;color:var(--ink);white-space:nowrap}
-.tk small{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:4px;white-space:nowrap}
-.tk i{font-style:normal;font-weight:400;font-size:.7em;color:var(--mute)}
-.tk.dn{border-color:var(--s3)} .tk.dn strong,.tk.dn i{color:var(--s3)}
-@media (max-width:760px){.tks{grid-template-columns:1fr 1fr}.tk strong{font-size:23px}.tk b{font-size:12.5px}}
+.um-once{width:min(1060px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
+.wh{font-family:var(--mono);font-size:13px;color:var(--mute);margin:6px 0 0}
+.um-once h4{font-family:var(--display);font-weight:800;font-size:24px;line-height:1.2;margin:34px 0 12px}
+.wg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
+.wg.w5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.um-once .wt{margin:0;border:1px solid var(--line);border-radius:6px;min-width:0}
+.wt>summary{position:relative;list-style:none;cursor:pointer;display:flex;flex-direction:column;min-height:186px;box-sizing:border-box;padding:12px;color:var(--ink);font-family:inherit;font-size:inherit}
+.wt>summary::-webkit-details-marker{display:none} .wt>summary::before{content:none!important}
+.wt>summary:hover{background:rgba(128,110,90,.12)} .wt>summary:focus-visible{outline:2px solid var(--s1)}
+.wl{font-size:15px;line-height:1.25;min-height:57px}
+.wc{display:block;margin:6px 0}
+.wc svg{display:block;width:100%;height:50px}
+.wc .ar{fill:var(--ink);opacity:.13} .wc .ln{fill:none;stroke:var(--ink);stroke-width:3;vector-effect:non-scaling-stroke}
+.wc em{display:block;font-family:var(--display);font-style:normal;font-size:22px;font-weight:800;line-height:1.1;margin-bottom:4px;color:var(--ink)}
+.wv{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;margin-top:auto}
+.wv b,.wv strong,.wv small{display:block}
+.wv b{font-family:var(--mono);font-weight:400;font-size:12px;line-height:1.2;color:var(--soft)}
+.wv strong{font-family:var(--display);font-weight:800;font-size:17px;line-height:1.05}
+.wv small{font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-top:3px} .nw{text-align:right}
+.wt.one .wc{display:none} .wt.one .nw{text-align:left} .wt.one strong{font-size:25px} .w5 .wv{flex-direction:column;align-items:flex-start;gap:4px} .w5 .nw{text-align:left}
+.um-once .wt.dn{grid-column:1/-1;border:2px solid var(--s3)} .wt.dn .wl{font-size:20px;min-height:0;font-weight:600} .wt.dn .wc svg{height:120px}
+.wt.dn .ar{fill:var(--s3)} .wt.dn .ln{stroke:var(--s3);stroke-width:5} .wt.dn strong,.wt.dn .wc em{color:var(--s3)} .wt.dn strong{font-size:38px} .wt.dn b{font-size:20px} .wt.dn .wc em{font-size:34px}
+.wt>p{margin:0;padding:0 12px 12px;font-size:14px;line-height:1.4} .wt>p em{display:block;font-style:normal;font-family:var(--mono);font-size:11.5px;color:var(--mute);margin-top:4px;overflow-wrap:anywhere}
+@media (hover:hover){.wt:not([open])>summary:hover .sgh{display:block}}
+@media (max-width:900px){.wg,.wg.w5{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wt>summary{padding:10px}.wv{flex-direction:column;align-items:flex-start;gap:4px}.nw{text-align:left}.wl{min-height:75px}.wt.dn .wl{min-height:0}}
+@media (max-width:640px){.um-once{width:calc(100vw - 32px)}}
 .szr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;margin-top:18px}
 .szr>b{grid-column:1/-1;font-size:17px;line-height:1.25;font-weight:600}
 .szr i{display:block} .szr u{display:block;height:30px;background:var(--mute);border-radius:0 3px 3px 0}
