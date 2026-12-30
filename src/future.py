@@ -4,7 +4,7 @@ from street import house, KIDS
 
 SL = [  # key, question, min, max, step, default, today, tag, help
  ("can","How many paid projects will AI be able to do as well as a person?",40,95,5,70,41,"Today: 41%","It was <a href='https://labs.scale.com/leaderboard/rli'>2.5% in October 2025</a>. Your number is where it ends up around 2030."),
- ("use","How many businesses will be using AI by the end of 2030?",25,95,5,70,24.6,"Today: 24.6%","That's <a href='https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html'>the Census count</a>, and it means any use at all in the past two weeks."),
+ ("use","How many businesses will be using AI by the end of 2030?",25,95,5,70,24.6,"Today: 24.6%","That's <a href='https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html'>the Census count</a>, and it means any use at all in the past two weeks. Most of that is before companies roll out their own in-house systems, where teams of AI agents do the work."),
  ("cut","How many of them will use it to cut junior jobs, not to help juniors?",0,100,5,60,43,"Today: 43%","That's the share of CEOs who <a href='https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608'>plan to cut junior roles</a>. A year earlier it was 17%."),
  ("new","For every 10 junior jobs AI takes, how many new ones will it create?",0,10,1,3,None,"Nobody knows","This is the real argument between optimists and pessimists. There's no good number for it yet."),
 ]

@@ -122,18 +122,16 @@ def nxt():
 </figure>'''
 
 def size():
-    def grid(n, red, cols):
-        rows = -(-n // cols)
-        d = "".join(f'<circle cx="{(i%cols)*10+5}" cy="{(i//cols)*10+5}" r="3.6"{X if i < red else ""}/>' for i in range(n))
-        return f'<svg viewBox="0 0 {cols*10} {rows*10}" aria-hidden="true">{d}</svg>'
-    a = tipattrs("The China shock", "about 2.4 million jobs, roughly 2001 to 2011", "About 1 million were factory jobs. The rest were jobs that depended on them: suppliers, shops, services.")
-    b = tipattrs("Two kinds of desk work", "about 30.2 million jobs in 2025", "18.8 million in office and administrative support, 11.4 million in business and financial operations. Lawyers, programmers, managers and salespeople aren't counted here.")
+    rows=[("The China shock","2.4 million",2.4,"What actually happened, 2001 to 2011",0),
+          ("If 1 in 10 of these desk jobs went","3 million",3.0,"Already bigger",1),
+          ("If 1 in 5 went","6 million",6.0,"Two and a half times as big",1),
+          ("If 1 in 3 went","10 million",10.07,"Four times as big",1)]
+    out="".join(f'<div class="szr{" hot" if h else ""}"><b>{e(l)}</b><i><u style="width:{100*v/10.07:.1f}%"></u></i><strong>{e(n)}</strong><small>{e(t)}</small></div>' for l,n,v,t,h in rows)
     return f'''<figure class="fig" id="size">
-<p class="fig-title">What we lived through, and what's exposed</p>
-<p class="fig-sub">Each dot is 100,000 American jobs. <span class="hint">Hover or tap either one.</span></p>
-<button type="button" class="szb tipon" {a}><b>Jobs lost in the China shock</b><span>2.4 million</span>{grid(24,24,30)}</button>
-<button type="button" class="szb tipon" {b}><b>Jobs in just two kinds of desk work</b><span>30.2 million. The red dots are one in ten, about 3 million.</span>{grid(302,30,30)}</button>
-<figcaption>Exposed doesn't mean lost. This compares sizes, and it isn't a forecast. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a> for the China shock, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a> for jobs in 2025 and the 2035 forecast.</figcaption>
+<p class="fig-title">How little it would take to be bigger than the China shock</p>
+<p class="fig-sub">American jobs. The desk jobs are just two kinds, office support and business and finance: 30.2 million people.</p>
+{out}
+<figcaption>The gray bar happened. The red ones are what-ifs, not forecasts. About 1 million of the China shock jobs were in factories; the rest were jobs that depended on them. Lawyers, programmers, managers and salespeople aren't counted in the desk jobs. Sources: <a href="https://news.mit.edu/2021/david-autor-china-shock-persists-1206">MIT</a>, <a href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm">Bureau of Labor Statistics</a>, 2025.</figcaption>
 </figure>'''
 
 # (label, then, then_when, now, now_when, x, y, note, [(source, url)])
@@ -209,11 +207,36 @@ def once():
                    f'<p class="sgx">{e(note)+" " if note else ""}<em>Source: {links}</em></p></details>')
         out+=f'<details class="sgg" open><summary>{e(g)} <small>{len(rows)}</small></summary>{body}</details>'
     n=sum(len(r) for _,r in GROUPS)
-    return (f'<div class="fig um-once"><h3>{n} things, then and now</h3><p class="hint">Gray is then, black is now. Hover over a line for the catch. Click it for the source. Click a heading to fold it away.</p>'
-            '<div class="sghead"><span></span><span>Then</span><span>Now</span><span></span></div>'+out+
-            '<p class="note">Charts like these get picked because they\'re moving. A steep line tells you how fast something moved, not how far it will go. A test score stops at 100%.</p></div>')
+    top=[("How long it can work on its own","7 minutes","May 2024","40 hours","Nov 2026",0),
+         ("Paid projects it does as well as a professional","1 in 40","Oct 2025","2 in 5","Nov 2026",0),
+         ("Banking, consulting and law tasks it gets right the first time","24%","Jan 2026","84%","Oct 2026",0),
+         ("People using ChatGPT every week","100 million","Nov 2023","1.2 billion","Dec 2026",0),
+         ("What four tech giants spend building it, every three months","$97 billion","Fall 2025","$202 billion","Fall 2026",0),
+         ("First jobs, as a share of openings in the jobs most exposed to AI","29%","2021","10%","2026",1)]
+    cards="".join(f'<div class="tk{" dn" if d else ""}"><p>{e(l)}</p><div><b>{e(x)} <small>{e(xw)}</small></b><strong><i aria-label="to">{"&#8600;" if d else "&#8599;"}</i> {e(y)}</strong><small>{e(yw)}</small></div></div>' for l,x,xw,y,yw,d in top)
+    return (f'<div class="fig um-once"><h3>Five things going up. One going down.</h3><div class="tks">{cards}</div>'
+            f'<p class="note">The banking and law test changed versions in between, so that jump isn\'t exact. The 40 hours is for tasks it finishes at least half the time. Charts like these get picked because they\'re moving. They show how fast something moved, not how far it will go.</p>'
+            f'<details class="deeper"><summary>See all {n}, with sources</summary><p class="hint">Gray is then, black is now. Open a heading, then click any line for the catch and the source.</p>'
+            '<div class="sghead"><span></span><span>Then</span><span>Now</span><span></span></div>'+out.replace('<details class="sgg" open>','<details class="sgg">')+'</details></div>')
 
 CSS = '''
+.tks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.tk{border-top:4px solid var(--ink);padding:12px 0 6px;display:flex;flex-direction:column;justify-content:space-between}
+.tk p{margin:0 0 12px;font-size:16px;line-height:1.3;color:var(--ink)}
+.tk b,.tk strong,.tk small{display:block}
+.tk b{font-family:var(--mono);font-weight:400;font-size:14px;color:var(--soft);margin-bottom:6px}
+.tk b small{display:inline!important}
+.tk strong{font-family:var(--display);font-weight:800;font-size:30px;line-height:1;color:var(--ink);white-space:nowrap}
+.tk small{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:4px;white-space:nowrap}
+.tk i{font-style:normal;font-weight:400;font-size:.7em;color:var(--mute)}
+.tk.dn{border-color:var(--s3)} .tk.dn strong,.tk.dn i{color:var(--s3)}
+@media (max-width:760px){.tks{grid-template-columns:1fr 1fr}.tk strong{font-size:23px}.tk b{font-size:12.5px}}
+.szr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;margin-top:18px}
+.szr>b{grid-column:1/-1;font-size:17px;line-height:1.25;font-weight:600}
+.szr i{display:block} .szr u{display:block;height:30px;background:var(--mute);border-radius:0 3px 3px 0}
+.szr.hot u{background:var(--s3)}
+.szr strong{font-family:var(--display);font-weight:800;font-size:21px;min-width:104px;text-align:right}
+.szr small{grid-column:1/-1;font-family:var(--mono);font-size:12.5px;color:var(--mute)}
 .um-once .note{margin-top:18px}
 .sghead,.sg>summary{display:grid;grid-template-columns:minmax(0,1fr) 132px 148px 110px;gap:14px;align-items:center}
 .sghead{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:14px}

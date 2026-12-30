@@ -82,7 +82,7 @@ html = f"""<!DOCTYPE html>
   <div class="byline">
     <span><b>Andrew Knox</b></span>
     <span>Draft · not yet published</span>
-    <span>About 20 minutes to read · 27 with the drawers open</span>
+    <span>About 25 minutes to read · 31 with the drawers open</span>
   </div>
   <blockquote class="epigraph">
     <p>The elements of the conflict now raging are unmistakable, in the vast expansion of industrial pursuits and the marvellous discoveries of science; in the changed relations between masters and workmen.</p>
@@ -91,7 +91,7 @@ html = f"""<!DOCTYPE html>
 </header>
 {body}
 {model}
-<footer class="end col">Andrew Knox · Draft 20 · December 2026. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
+<footer class="end col">Andrew Knox · Draft 21 · December 2026. A few ideas in the street section were sharpened by posts from <a href="https://x.com/_The_Prophet__">SightBringer</a>. Full sources and the longer argument: <a href="https://andrewknox18-bears.github.io/signs-of-the-times/">Reading the Signs of the Times</a>.</footer>
 </div>
 <script>{future.JS}</script>
 <script>{charts.JS}</script>
