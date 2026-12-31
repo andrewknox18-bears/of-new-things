@@ -322,6 +322,8 @@ Maybe that street never happens. Maybe the daughter gets a job by October, the f
 
 Here's why I still land where I do. Plans aren't hires: that survey's projection comes from about 150 employers. And remember that grain of salt. Plans to shrink are the ones nobody announces, and recruiters don't always know what the executives a few floors up are deciding. The economy-wide numbers are mostly mid-career people, protected by experience AI can't fully replace as of January 2027. And slow adoption is about rebuilding a company. *Not posting the daughter's job needs no rebuilding at all.*
 
+To be clear about what's proven: AI is getting better, fast. That's measured. First jobs are a smaller share of openings. That's measured too. That AI is the main reason is likely, *not proven.* And that it spreads from there to experienced people, then to houses and delis, is my argument, not a finding. Any one of those steps could fail.
+
 But if employers really do hire 14% more graduates next year, I'll have to rethink this. So here's how you'll know which street we're on.
 
 | If I'm wrong, you'll see this | By |
@@ -369,3 +371,13 @@ The career ladder most of us grew up expecting is only about a hundred years old
 Somewhere tonight there's a light on in an old bedroom, and a kid in there who thinks it's their own fault.
 
 **It isn't. It's the first sign. And we still have time to read it, if we stop picturing something smaller, or something we'd only like to believe.**
+
+## The same street, if it goes right
+
+It's 2030, and the AI got just as good.
+
+Sophie was hired that first October. The AI writes the first draft, and she learns the job by catching what it gets wrong. Her company takes ten graduates a year, *because somebody there asked who would be running it in twenty years.*
+
+Mark still has nine people. They close the books in two days now, so they finally got to the work nobody ever had time for. Simon has an offer. The deli put in a second register.
+
+This one is made up too. But it isn't magic. **Same machines. Different decisions.**
