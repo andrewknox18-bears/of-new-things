@@ -26,7 +26,7 @@ Even Covid, which sent everyone home in a matter of weeks, let go of most of it.
 
 I first tried ChatGPT the week it came out, in November 2022, as a college freshman. It was clumsy and it made things up. That feels like a decade ago. It was *just four years.*
 
-I'm 23 now. Over the past six months I built a hedge fund its own in-house terminal, end to end. Among a number of other tools, it takes the fund's live positions, pairs them with research on the companies and the wider economy, and runs it all through an analysis layer held to hard rules. It watches for risk, plays out scenarios, and looks for outside events that could open up a trade. *This was once a massive portion of what junior analysts spent their days doing, and many were paid well into the six figures to do it.*
+I'm 23 now. Over the past six months I built a hedge fund its own in-house terminal, end to end. It reads the research, watches for risk and looks for trades, all held to hard rules. *This was once a massive portion of what junior analysts spent their days doing, and many were paid well into the six figures to do it.*
 
 And in case you've never met me, I have *zero* CS background. I was an economics and history major. I built this by teaching myself how AI can build something like it, and directing it toward what I had in mind.
 
@@ -238,7 +238,7 @@ That was 2.4 million jobs. Now let's count the desks in the American economy.
 
 <div id="chart-size"></div>
 
-Look at the second bar. **One desk in twenty.** That's all it takes to pass the entire China shock. One in three would be more than seven of them. I'm not predicting either one. The government's own forecast has office support jobs shrinking just 4% by 2035, and the other five kinds *growing*. I'm saying it wouldn't take much to be bigger than something we still haven't recovered from.
+Look at the second bar. **One desk in twenty.** That's all it takes to pass the entire China shock. One in three would be more than seven of them. I'm not predicting either one, and it wouldn't play out the same way. AI could create jobs while it takes others. The government's own forecast has office support jobs shrinking just 4% by 2035, and the other five kinds *growing*. I'm saying it wouldn't take much to be bigger than something we still haven't recovered from.
 
 There's one more difference. The factories were clustered, so if you didn't live near one, you could look away. **Desks are everywhere.**
 
@@ -309,7 +309,7 @@ In the summer of 1932, about [17,000 World War I veterans](https://en.wikipedia.
 
 What they had was a guarantee in writing. Today's graduates don't have one. What they have is the unwritten assumption: *do well in school, borrow the money, get the degree, and there will be a place for you.* Nobody signed it. But a whole generation has organized their lives around it, and so have their parents.
 
-Without one check to demand, that's harder to organize around. But the group is far bigger. This could be the daughter, her father, the man who owns the deli, and the parents four doors down who are still paying the loan. *They just haven't compared notes yet.* Already, [62% of Americans](https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society) want more regulation of AI, including majorities in both parties.
+Without one check to demand, that's harder to organize around. But the group is far bigger. This could be the daughter, her father, the man who owns the deli, and the parents four doors down who are still paying the loan. They won't all want the same thing: she wants a first job, he wants his old one back, and the deli just wants its customers. *But they haven't even compared notes yet.* Already, [62% of Americans](https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society) want more regulation of AI, including majorities in both parties.
 
 **My bet, and it is a bet: this becomes one of the defining fights in American politics before the decade is out, and it won't split neatly into left and right.**
 
@@ -322,6 +322,7 @@ Maybe that street never happens. Maybe the daughter gets a job by October, the f
 - **Employers say they're about to hire more graduates, not fewer.** In this fall's survey by the national association of college recruiters, they projected [14% more hires](https://www.naceweb.org/job-market/trends-and-predictions/employers-expect-hiring-salaries-to-climb-for-the-class-of-2027) from the class of 2027. Only 1% said they were considering replacing entry-level workers with AI, *down from 11% a year earlier.* This is the best evidence against me.
 - **Pay went up in the jobs AI touches most.** The same Indeed study I used for the 10% found advertised pay in those jobs [up about 46% since 2021](https://hiringlab.indeed.com/2026/09/17/ai-exposure-isnt-squeezing-advertised-pay-in-the-us-its-boosting-it/), against 25% in the jobs AI touches least. Its authors think AI looks more like a partner to skilled workers than a replacement. *Some of that rise is just because fewer of the ads are for beginners.*
 - **The whole economy hasn't cracked.** Yale's Budget Lab finds [no economy-wide change](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs) in the mix of jobs since ChatGPT. Unemployment for recent graduates [fell to 5.2%](https://www.newyorkfed.org/research/college-labor-market) in the third quarter.
+- **Most businesses using AI aren't replacing anyone with it.** Last winter, the Census Bureau found that only [about 1 in 10](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf) had it doing work an employee used to do. Of those, just 7% said it had taken over a large number of tasks.
 - **Some of this is just a hangover.** Companies overhired in 2021 and 2022, then interest rates rose. Young workers always feel that first.
 - **Big technologies are usually slow.** Electricity took about 40 years to show up in productivity numbers, because factories had to be rebuilt around it.
 - **We've heard this before.** People have predicted the end of work since the loom, and so far they've been wrong.
@@ -332,14 +333,15 @@ To be clear about what's proven: AI is getting better, fast. That's measured. Fi
 
 But if employers really do hire 14% more graduates next year, I'll have to rethink this. So here's how you'll know which street we're on.
 
-| If I'm wrong, you'll see this | By |
-|---|---|
-| Entry-level job postings grow faster than senior postings for a full year | End of 2027 |
-| Unemployment for recent grads falls back below the rate for all workers | End of 2027 |
-| Workers' share of what businesses produce climbs back above 55% for four quarters | End of 2028 |
-| AI and jobs is barely an issue in the presidential election | November 2028 |
+| What I'm saying | I'm wrong if | By |
+|---|---|---|
+| First jobs keep getting scarcer | Entry-level job postings grow faster than senior postings for a full year | End of 2027 |
+| New grads have it worse than everyone else | Unemployment for recent grads falls back below the rate for all workers | End of 2027 |
+| Workers keep getting a smaller share | Their share of what businesses produce climbs back above 55% for four quarters | End of 2028 |
+| It becomes a defining political fight | AI and jobs is barely an issue in the presidential election | November 2028 |
+| It spreads from first jobs to experienced ones | There are more desk jobs than the 53.5 million in the 2025 count | End of 2030 |
 
-If those happen, I'll say so, and I'll be glad to.
+If those happen, I'll say so, and I'll be glad to. **This version stays up exactly as I wrote it.** Every December through 2030, I'll come back and grade it, and put the score next to the original instead of rewriting it.
 
 <details class="deeper" markdown="1"><summary>Go deeper: the ATM, the farm, and what history really says</summary>
 <div class="deeper-body" markdown="1">
@@ -366,7 +368,7 @@ That street goes wrong quietly, because everybody on it thinks they're alone.
 
 ## Of new things
 
-A huge reason I want to serve in the Navy is that judgment, leadership and trust earned under pressure may be some of the few things about us a machine will never be able to replicate. In the long run, I think they'll only be worth more. So that's what I want to spend the next few years building, along with a kind of credibility and experience that can't be replaced.
+A huge reason I want to serve in the Navy is that judgment, leadership and trust earned under pressure may be some of the few things about us a machine will never be able to replicate. It isn't a place to hide from this. The Navy is building [an "AI-first" fleet](https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4545237/acting-secretary-of-the-navy-signs-strategy-to-weaponize-data-and-artificial-in/) too. But somebody still has to make the call, and answer for the people it lands on. In the long run, I think that'll only be worth more. So that's what I want to spend the next few years building, along with a kind of credibility and experience that can't be replaced.
 
 The title comes from a letter. In 1891, with factories remaking the world and workers paying for it, Pope Leo XIII wrote about what people owe each other when the machinery changes. It opened with *Rerum Novarum,* "of new things." It didn't stop the machines, and it didn't try to. It asked who they were for.
 
