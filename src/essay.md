@@ -8,7 +8,11 @@ Nobody connects it. Why would they? It's a kid, a dad, a deli and some houses.
 
 **It's all the same story.** That street is made up, but I don't think it's far-fetched, and this essay is about how you get there.
 
-I've been obsessed with history for as long as I can remember, mostly the stretches where the rules people lived by got rewritten. The printing press. The factory. Two world wars. People living through those moments rarely saw them clearly. They saw a shop close, a trade dry up, a son who couldn't find work, and they thought it was just them. History doesn't repeat itself, *but it often rhymes.*
+I've been obsessed with history for as long as I can remember, mostly the stretches where the rules people lived by got rewritten. Sometimes it's loud. A king falls, a border moves, the world goes to war, and everybody knows they're living through it.
+
+Sometimes it's quiet. The printing press. The factory. A scribe saw his orders dry up. A weaver saw his pay cut, then cut again. *They thought it was just them.*
+
+And the quiet kind has a way of turning into the loud kind. History doesn't repeat itself, *but it often rhymes.*
 
 In January 1848, Alexis de Tocqueville stood up in the French parliament and warned his colleagues. They kept saying there was no danger, because nobody was rioting. *"I believe,"* he told them, *"that we are at this moment [sleeping on a volcano](https://gutenberg.org/cache/epub/37892/pg37892-images.html)."* About a month later, the king was gone.
 
