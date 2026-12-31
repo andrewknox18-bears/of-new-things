@@ -76,7 +76,7 @@ And that was just 2026. **So what do 2027, 2028 and 2029 look like?**
 
 Think about the mortgage for a second. A 30-year loan is a bet that the paycheck lasts 30 years. In the 2010s, banks wrote millions of them to people in jobs everybody considered safe: the accountant, the analyst, the insurance manager. The bank checked that you had the job. Nobody could have known to ask whether the skill behind it *would last as long as the loan.*
 
-Newer buyers have even less room. More than one in five mortgages now carries a rate of [6% or higher](https://nationalmortgageprofessional.com/news/mortgage-rate-lock-more-high-rate-loans-few-signs-thaw).
+Newer buyers have even less room. More than one in five mortgages now carries a rate of [6% or higher](https://www.housingwire.com/articles/mortgage-lock-in-pandemic-loans/).
 
 <details class="deeper" markdown="1"><summary>Go deeper: more evidence, and how solid it is</summary>
 <div class="deeper-body" markdown="1">
@@ -87,7 +87,7 @@ Newer buyers have even less room. More than one in five mortgages now carries a 
 
 **A second look, with a smaller answer.** A December paper ran a similar test on [government survey data](https://arxiv.org/pdf/2612.08082). It found the same direction but only about half the size, and it doesn't prove AI is the cause. Neither does Stanford's. I'd treat the direction as solid and the exact size as unsettled.
 
-**The companies themselves.** In the third quarter of 2026, Meta's revenue grew [26% while its headcount fell 15%](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm). The share of CEOs planning to cut junior roles [went from 17% to 43%](https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608) in a year.
+**The companies themselves.** In the third quarter of 2026, Meta's revenue grew [26% while its headcount fell 15%](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm). The share of CEOs planning to cut junior roles [went from 17% to 43%](https://www.oliverwyman.com/content/dam/ow/en/documents/2026/owf-ceo-agenda-report.pdf) in a year.
 
 **Big tech.** New-grad hiring at 12 of the biggest tech firms is down [65% from 2019](https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026), while engineering hiring overall is down 11%. 2019 was a boom year, which exaggerates the drop but not the gap.
 
@@ -129,7 +129,7 @@ It still fails the other three. But that's about 16 times better in 13 months. *
 
 A research group called METR asks how long a task AI can finish on its own, at least half the time. In May 2024, about seven minutes. In November 2026, [about 40 hours](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). *A full work week.* That's about 340 times longer in two and a half years. Now think about what the father's team does in a month: reconcile the accounts, chase the numbers that don't match, build the report. *How much of it takes one person more than a week?*
 
-Here's the part most people haven't heard. **AI is now helping build the next AI.** In December, Anthropic said its progress is running [about twice as fast](https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126) as it was before late 2025, and that it has [a stronger model in-house](https://www.anthropic.com/news/risk-report-updates) that the public can't use. It even [put a speed limit on itself](https://www.anthropic.com/news/piloting-a-speed-limit).
+Here's the part most people haven't heard. **AI is now helping build the next AI.** In December, Anthropic said its progress is running [about twice as fast](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf) as it was before late 2025, and that it has [a stronger model in-house](https://www.anthropic.com/news/risk-report-updates) that the public can't use. It even [tested a two-week speed limit on itself](https://www.anthropic.com/news/piloting-a-speed-limit).
 
 You'll hear a word for where this could end up: AGI, a machine that can do most jobs as well as a person, and likely better. Some people say 2027. I don't know, and this essay doesn't need to know or predict the date. **It doesn't take a genius machine to replace a first job. It takes a decent one.**
 
@@ -143,7 +143,7 @@ Look at where all of this hits first: work where you can check the answer. That'
 
 **Now look at the company furthest down this road.** Anthropic makes Claude, the AI I've used for a number of things, from building that hedge fund's terminal to researching, refining and hosting this essay online. In early 2025, Claude wrote a few percent of the company's code. In December, one of its lead engineers said it's [close to 100%](https://simonwillison.net/2026/Dec/23/).
 
-The company is still hiring. In under two years, its staff grew more than [five times over](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm). That sounds like it cuts against me, *so look at who's doing the work.* By October it had about 5,300 employees and [about 43,000 AI agents](https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees) running at once on its main system. That's eight for every person, and it's the low count. In November, the research group METR counted about 50,000 *teams* of agents working in a typical hour. [By one outside calculation](https://fourweekmba.com/anthropic-shadow-company-ai-agents-per-employee/), **that's about nine teams of AI for every employee.**
+The company is still hiring. In under two years, its staff grew more than [five times over](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm). That sounds like it cuts against me, *so look at who's doing the work.* By October it had about 5,300 employees and [about 43,000 AI agents](https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees) running at once on its main system. That's eight for every person, and it's the low count. This fall, the research group METR counted [about 50,000 *teams* of agents](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) working in any given hour. **That's about nine teams of AI for every employee.**
 
 And on its technical teams, the people who build the product, juniors went from [27% of new hires to 9%](https://www.anthropic.com/research/employment-at-anthropic). *That's a drop of two-thirds.*
 
@@ -168,20 +168,22 @@ And the father? He still has his. His company just had its best year. Two people
 <details class="deeper" markdown="1"><summary>Go deeper: is AGI already here?</summary>
 <div class="deeper-body" markdown="1">
 
-**Not by the labs' own account.** Anthropic says it has [not fully automated](https://www.anthropic.com/news/risk-report-updates) its AI research. OpenAI says it [isn't pursuing](https://letsdatascience.com/news/openai-commits-against-full-recursive-self-improvement-pledg-95be7ff5) the version where AI builds its own successors with no humans deciding. OpenAI's CEO, Sam Altman, did say in August that he expected an internal system [he'd call AGI](https://aistify.com/altman-openai-internal-agi-2026-astra/) by the end of 2026. There's no agreed test, so whether anyone "has it" depends on who's defining it.
+**Not by the labs' own account.** Anthropic says it has [not fully automated](https://www.anthropic.com/news/risk-report-updates) its AI research. OpenAI says it [isn't pursuing](https://openai.com/index/preserving-human-understanding) the version where AI builds its own successors with no humans deciding. OpenAI's CEO, Sam Altman, did say in August that he expected an internal system [he'd call AGI](https://the-decoder.com/sam-altman-says-openai-will-have-agi-by-the-end-of-2026-if-you-accept-his-definition/) by the end of 2026. There's no agreed test, so whether anyone "has it" depends on who's defining it.
 
 **What is true: the best models aren't public.** The one Anthropic uses inside the company is, in its words, "substantially more capable" than the ones in its August risk report. So the AI you've tried isn't the best AI there is.
 
-**The speedup is real, but how big is unsettled.** Anthropic's central estimate is 2.17 times its earlier pace, on a scorecard it runs itself. Change one modeling choice and the answer runs [from 1.1 to 4](https://theartificialintelligence.substack.com/p/ai-digest-anthropic-says-its-progress). METR's own test of public models [doesn't show](https://blog.pebblous.ai/report/metr-time-horizon-eval-cost-2026-11/en/) a strong speedup or slowdown.
+**The 40 hours is a rough number.** METR's own range for the top model runs from 13 hours to more than 2,600. The upward trend is much steadier than any one score.
 
-**It's also getting closer to home.** AI you can run on a good laptop matches what the best models could do [about 11 months earlier](https://epoch.ai/data-insights/laptop-open-models-eci-gap), on average. That gap has been slowly widening. But last year's best is already enough for a lot of junior work.
+**The speedup is real, but how big is unsettled.** Anthropic's central estimate is 2.17 times its earlier pace, on a scorecard it runs itself. Change one modeling choice and the answer runs [from 1.1 to 4](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf). METR's own test of public models [doesn't show](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) a strong speedup or slowdown.
+
+**It's also getting closer to home.** AI you can run on a good laptop matches what the best models could do [about 11 months earlier](https://epoch.ai/data-insights/laptop-open-models-eci-gap), on average. That gap is widening, and it's closer to 16 months now. But last year's best is already enough for a lot of junior work.
 
 </div></details>
 
 <details class="deeper" markdown="1"><summary>Go deeper: the stock market, and how much to trust the numbers</summary>
 <div class="deeper-body" markdown="1">
 
-**Investors don't even reliably reward it.** Block cut 40% of its staff, credited AI, and its stock [closed up 17%](https://www.aol.com/articles/block-shares-spike-20-jack-202938942.html) the next day. But of 23 big companies that tied layoffs to AI, [13 were trading lower](https://www.cnbc.com/2026/05/17/ai-related-layoffs-a-boost-for-stocks-not-necessarily.html) by mid-May. *I think they do it anyway, because nobody wants to be the one explaining to investors why they didn't.*
+**Investors don't even reliably reward it.** Block cut 40% of its staff, credited AI, and its stock [closed up 17%](https://finance.yahoo.com/news/block-inc-xyz-skyrockets-16-122706514.html) the next day. But of 23 big companies that tied layoffs to AI, [13 were trading lower](https://www.cnbc.com/2026/05/17/ai-related-layoffs-a-boost-for-stocks-not-necessarily.html) by mid-May. *I think they do it anyway, because nobody wants to be the one explaining to investors why they didn't.*
 
 **It's learning from the inside, too.** Companies won't just use AI off the shelf. They'll train it on their own files and how their own people work. In April, Meta started [recording employees' clicks and keystrokes](https://www.rte.ie/news/business/2026/0422/1569486-meta-to-start-capturing-worker-keystrokes-for-ai-training/) to train its AI.
 
@@ -216,7 +218,7 @@ And the father? He still has his. His company just had its best year. Two people
 
 If you've made it this far, take a breath. **This is the part that matters most:** what this does to you, the people you love, the economy and the country. It's also the part I think most people are struggling to picture.
 
-It isn't that nobody's worried, either. 72% of Americans say AI is [moving too fast](https://www.pewresearch.org/chart/72-of-americans-say-ai-is-moving-too-fast-up-from-early-2026/). Here's the gap that gets me: 71% expect AI to [mean fewer jobs](https://radioink.com/2026/10/06/seven-in-10-americans-expect-ai-to-cost-jobs-pew-finds/) in this country over the next 20 years. Only 27% of workers worry that technology could [make their own job obsolete](https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology).
+It isn't that nobody's worried, either. 72% of Americans say AI is [moving too fast](https://www.pewresearch.org/chart/72-of-americans-say-ai-is-moving-too-fast-up-from-early-2026/). Here's the gap that gets me: 71% expect AI to [mean fewer jobs](https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/) in this country over the next 20 years. Only 27% of workers worry that technology could [make their own job obsolete](https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology).
 
 *We think it's coming for somebody. We just don't think it's coming for our street.*
 
@@ -307,7 +309,7 @@ Without one check to demand, that's harder to organize around. But the group is 
 
 **My bet, and it is a bet: this becomes one of the defining fights in American politics before the decade is out, and it won't split neatly into left and right.**
 
-It could even be one of the rare things both parties move on together. That's how the bonus got paid: Congress [overrode the president](https://paperspast.natlib.govt.nz/newspapers/NEM19360130.2.48). That's the optimistic version. The realistic one is *too little, too late.* Washington is slow with hard problems, and it's slower when there's money on the other side. Since the Supreme Court's *Citizens United* ruling in 2010, companies can spend as much as they want to influence elections, as long as they don't coordinate with a candidate. By the end of June, they had reported [$517 million](https://www.citizen.org/article/corporate-supremacist-super-pacs-500-million-midterm-crypto-ai-sports-betting/) on the 2026 midterms, about $60 million of it from Big Tech and AI companies, according to the watchdog group Public Citizen. Meanwhile, two senators, one from each party, have a bill that would only make companies *report* the jobs they cut because of AI. By July, it had [sat in committee for eight months](https://thecentersquare.com/national/article_24491529-30d2-474d-a02b-e98f2c3ddea7.html?a=).
+It could even be one of the rare things both parties move on together. That's how the bonus got paid: Congress [overrode the president](https://paperspast.natlib.govt.nz/newspapers/NEM19360130.2.48). That's the optimistic version. The realistic one is *too little, too late.* Washington is slow with hard problems, and it's slower when there's money on the other side. Since the Supreme Court's *Citizens United* ruling in 2010, companies can spend as much as they want to influence elections, as long as they don't coordinate with a candidate. By the end of June, they had reported [$517 million](https://www.citizen.org/article/corporate-supremacist-super-pacs-500-million-midterm-crypto-ai-sports-betting/) on the 2026 midterms, about $60 million of it from Big Tech and AI companies, according to the watchdog group Public Citizen. Meanwhile, two senators, one from each party, have a bill that would only make companies *report* the jobs they cut because of AI. It went to [a committee](https://www.govinfo.gov/app/details/BILLS-119s3108is) in November 2025. *A year later, it still hadn't come out.*
 
 ## 4. Where I might be wrong
 
