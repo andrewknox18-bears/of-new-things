@@ -5,14 +5,16 @@ from street import house, KIDS
 SL = [  # key, question, min, max, step, default, today, tag, help
  ("can","How many paid projects will AI be able to do as well as a person?",40,95,5,70,41,"Today: 41%","It was <a href='https://labs.scale.com/leaderboard/rli'>2.5% in October 2025</a>. Your number is where it ends up around 2030."),
  ("use","How many businesses will be using AI by the end of 2030?",25,95,5,70,24.6,"Today: 24.6%","That's <a href='https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html'>the Census count</a>, and it means any use at all in the past two weeks. Most of that is before companies roll out their own in-house systems, where teams of AI agents do the work."),
- ("cut","How many of them will use it to cut junior jobs, not to help juniors?",0,100,5,60,43,"Today: 43%","That's the share of CEOs who <a href='https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608'>plan to cut junior roles</a>. A year earlier it was 17%."),
+ ("cut","How many of them will use it to cut junior jobs, not to help juniors?",0,100,5,60,43,"Survey: 43%","That's the share of CEOs who <a href='https://gizmodo.com/the-young-are-being-battered-by-ai-as-hiring-shifts-to-older-workers-2000759608'>plan to cut junior roles</a>. A year earlier it was 17%."),
  ("new","For every 10 junior jobs AI takes, how many new ones will it create?",0,10,1,3,None,"Nobody knows","This is the real argument between optimists and pessimists. There's no good number for it yet."),
 ]
+
+KIND={"can":"Starts from real data","use":"Starts from real data","cut":"Based on a survey","new":"A guess"}
 
 def html():
     def row(k,q,a,b,st,d,now,t,h):
         tick = f'<u style="left:calc(8px + (100% - 16px) * {(max(now,a)-a)/(b-a):.3f})"></u>' if now is not None else ""
-        return f'''<div class="fs"><label for="f-{k}">{q}</label><div class="fsr"><span class="trk"><input type="range" id="f-{k}" min="{a}" max="{b}" step="{st}" value="{d}">{tick}</span><output id="fo-{k}" for="f-{k}"></output></div><p><i class="{'g' if now is None else ''}">{t}</i>{h}</p></div>'''
+        return f'''<div class="fs"><label for="f-{k}">{q}</label><div class="fsr"><span class="trk"><input type="range" id="f-{k}" min="{a}" max="{b}" step="{st}" value="{d}">{tick}</span><output id="fo-{k}" for="f-{k}"></output></div><p><i class="{'g' if k in ('cut','new') else ''}">{KIND[k]}</i><i class="{'g' if now is None else ''}">{t}</i>{h}</p></div>'''
     s = "".join(row(*x) for x in SL)
     desks = ""
     for i in range(100):
@@ -20,8 +22,9 @@ def html():
         desks += f'<button type="button" tabindex="-1" class="dk tipon" id="dk{i}" data-h="{lv}" data-s="" data-b=""></button>' 
     dk = lambda a,b,l: f'<div class="dkl">{l}</div><div class="dks">{desks_slice(desks,a,b)}</div>'
     return f'''<div class="um-wide" id="street">
-<h2 id="model">Run it forward</h2>
-<p class="um-intro">Now you try it. These are the numbers from the essay, starting where they are today. Decide where they go next, then watch what happens to one company and one street. It isn't a forecast. It shows where your own answers lead.</p>
+<h2 id="model">What if? Run it forward</h2>
+<p class="um-intro">Now you try it. Decide where these numbers go next, then watch what happens to one company and one street. <b>This is a what-if tool, not a forecast.</b> It shows where your own answers lead, and nothing else.</p>
+<p class="um-intro runs"><span><b>2</b> things in it are measured.</span> <span><b>2</b> come from surveys and studies.</span> <span class="g"><b>6</b> are my own guesses.</span> They're all listed at the bottom.</p>
 <div class="lab-panel">
 <div class="how"><button type="button" id="f-tour">Show me how this works</button></div>
 <div id="t-pick"><h3 class="fstp"><b>1</b>Pick a starting point</h3>
@@ -47,23 +50,33 @@ def html():
 <div class="stkey"><span><i class="k1"></i>Upstairs: a graduate is back home</span><span><i class="k2"></i>Downstairs: paychecks coming in</span></div></div></section>
 </div>
 </div>
+<div id="t-two"><h3 class="fstp"><b>6</b>The same AI, used differently</h3>
+<p class="fsub tw">Both streets are at the end of 2030. The AI is exactly as good, and just as many businesses use it. On the right, only 2 in 10 of them use it to cut junior jobs, and 8 new ones show up for every 10 lost.</p>
+<div class="twos"><section class="scene"><h4>Your street</h4><div class="hss" id="two-a"></div><p id="two-at"></p></section><section class="scene"><h4>The hopeful street</h4><div class="hss" id="two-b"></div><p id="two-bt"></p></section></div>
+<p class="fit tw">The hopeful street would take a change of plans: 43% of CEOs say they plan to cut junior roles. <b>But that part is a decision.</b></p></div>
 <p class="note">Hover or tap any desk or house to see why it changed. The company, the street and the people are made up.</p>
 <details class="um-why"><summary>The rules, and which ones are guesses</summary>
-<p><b>Work within reach (red):</b> the share of paid projects AI can do, times the share of businesses using it. It is a rough ceiling, not a forecast of job losses: a business that uses AI may use it for very little, and the test projects are not every kind of job. The same share is shown in every group.</p>
-<p>Nothing here is random, and AI doesn't decide any of it. Every number comes from fixed rules.</p>
-<ul>
-<li><b>Real data, through 2026:</b> the paid projects AI can do (Remote Labor Index), the businesses using it (Census, which reworded its question in late 2025), and how long a task AI can finish (METR). After 2026, the lines follow your answers.</li>
-<li><b>First jobs</b> shrink by three things multiplied together: what AI can do, how many businesses use it, and how many of those use it to cut. That's my simplification.</li>
-<li><b>Some cuts come early.</b> Hiring of young workers fell before AI could do much of the work. So companies that plan to cut start holding back before the AI is ready. I set how much using the studies below, so a match with the past means your answers are possible, not that they're right.</li>
-<li><b>New jobs</b> show up a year after the old ones go, at the same level.</li>
-<li><b>Experienced jobs</b> follow about a year later. At first AI can do much less of their work than a beginner's. The better AI gets, the more that gap closes, because the projects in that test are ones professionals were paid to do. <b>Managers</b> follow their teams. Those are my assumptions.</li>
-<li><b>The company</b> has 100 office desks: 25 first jobs, 60 experienced people, 15 managers.</li>
-<li><b>The street</b> has 24 office paychecks in 12 of its houses, and eight recent graduates. One is back home even in a normal year. I assume 3 in 10 people who lose an office job find one that pays the same. If a house was bought recently on two salaries and one stops, it goes up for sale the next year.</li>
-</ul>
+<p>Nothing here is random, and AI doesn't decide any of it. Every number comes from fixed rules. These are the ten things those rules stand on.</p>
+<h5>Measured</h5><ul>
+<li><b>What AI can do,</b> through November 2026: the share of paid projects it does as well as a person (Remote Labor Index).</li>
+<li><b>How many businesses use it,</b> through late 2026 (Census, which reworded its question in late 2025).</li></ul>
+<h5>From surveys and studies</h5><ul>
+<li><b>How many companies cut junior jobs.</b> It starts from what CEOs say they plan. Plans aren't the same as cuts.</li>
+<li><b>The early hiring freeze.</b> Hiring of young workers fell before AI could do much of the work, so companies here start holding back early. I set how much using the two studies below. That means a match with the past shows your answers are possible, not that they're right.</li></ul>
+<h5>My own guesses</h5><ul>
+<li><b>New jobs:</b> how many show up. They come a year after the old ones go, at the same level.</li>
+<li><b>How it adds up:</b> first jobs shrink by what AI can do, times how many businesses use it, times how many use it to cut.</li>
+<li><b>Experienced jobs</b> follow about a year later, slowly at first and faster as AI gets better.</li>
+<li><b>Managers</b> follow their teams.</li>
+<li><b>Finding new work:</b> 3 in 10 people who lose an office job find one that pays the same.</li>
+<li><b>Houses:</b> if one was bought recently on two salaries and one stops, it goes up for sale the next year.</li></ul>
+<p><b>The range</b> (like "6 to 25 desks") comes from nudging the shakiest guesses both ways. At the low end, 15 points fewer companies cut, two more new jobs show up for every ten lost, and experienced people are hit half as hard. At the high end, 15 points more companies cut, two fewer new jobs show up, and experienced people are hit a quarter harder. It isn't a margin of error. The real answer could land outside it.</p>
+<p><b>Work within reach (red)</b> is the share of paid projects AI can do, times the share of businesses using it. It's a rough ceiling, not a count of lost jobs: a business that uses AI may use it for very little, and the test projects aren't every kind of job.</p>
+<p><b>The setup:</b> the company has 100 office desks: 25 first jobs, 60 experienced people, 15 managers. The street has 24 office paychecks in 12 of its houses, and eight recent graduates. One is back home even in a normal year.</p>
 <p><b>What the studies found:</b> in <a href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/">Stanford's payroll study</a>, young workers in the most AI-exposed jobs were about <a href="https://ai2.work/blog/entry-level-hiring-keeps-sinking-in-ai-exposed-jobs-stanford-finds">15% behind by mid-2025 and 19% by mid-2026</a>. A <a href="https://arxiv.org/pdf/2612.08082">second study</a> found about half that. Neither proves AI is the cause. Overhiring in 2021 and higher interest rates could explain part of it.</p>
 <p><b>What it leaves out:</b> new kinds of companies, people who start something, government help, and what happens when so many customers lose income that companies feel it too. The first three would make it better. The last would make it worse.</p></details>
 </div>
-<p class="bridge">Tap the hopeful one, then the middle one. The AI is exactly as good in both, and just as many businesses use it. <b>The only thing that changed is what people decided to do with it.</b></p>
+
 </div>
 <div id="tour" role="dialog" aria-label="How this works" hidden><em id="tn"></em><b id="th"></b><p id="tb"></p><div><button type="button" id="tback">Back</button><button type="button" id="tnext">Next</button><button type="button" id="tend">Close</button></div></div>
 <dialog id="film" aria-label="The future you set"><canvas id="fc"></canvas><div id="fcap" aria-live="polite"></div><div id="fend" hidden><button type="button" id="fagain">Watch again</button><button type="button" id="fchange">Change my answers</button></div>
@@ -74,13 +87,18 @@ def desks_slice(d,a,b):
     return "</button>".join(p[a:b])+"</button>"
 
 CSS = r'''
+#model{margin-top:64px} .runs{font-size:17px} .runs span{white-space:nowrap;margin-right:10px} .runs b{font-family:var(--mono)} .runs .g{color:var(--red)}
+.um-why h5{font-family:var(--mono);font-size:13px;font-weight:500;margin:18px 0 4px;color:var(--mute)}
+.fsub.tw,.fit.tw{min-height:0;max-width:720px} #t-two{margin-top:36px;padding-top:26px;border-top:1px solid var(--strong)}
+.twos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:16px} .twos .scene{margin:0} #street .twos h4{color:#ece6d8;font-family:var(--display);font-size:20px} .twos .scene p{margin:0;font-size:16px;line-height:1.4;color:#ece6d8} .twos svg{display:block;width:100%;overflow:visible}
+@media (max-width:860px){.twos{grid-template-columns:1fr}}
 #f-soon p{font-family:var(--mono);font-size:12px;color:var(--mute);margin:14px 0 6px}
 #f-soon div{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;align-items:end;margin-bottom:12px}
 #f-soon button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px}
 #f-soon button:focus-visible{outline:2px solid var(--red)}
 #f-soon b{font-family:var(--mono);font-size:12px;color:var(--red)}
 #f-soon i{display:flex;flex-direction:column;justify-content:flex-end;width:100%;background:var(--red);opacity:.6} #f-soon button.on i{opacity:1}
-#f-soon u{display:block;box-sizing:border-box;background:var(--paper,#fff);border:1px solid var(--ink);text-decoration:none} #f-soon em{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--ink)}
+#f-soon u{display:block;box-sizing:border-box;background:var(--paper,#fff);border:1px solid var(--ink);text-decoration:none} #f-soon em{font-family:var(--mono);font-style:normal;font-size:10.5px;letter-spacing:-.03em;color:var(--ink)}
 #f-soon .kr{color:var(--red)} #f-soon .ke{color:var(--ink)}
 .dk.reach{background:var(--red);border-color:var(--red)}
 #f-soon small{font-family:var(--mono);font-size:10px;line-height:1.3;text-align:center;color:var(--mute)}
@@ -152,7 +170,7 @@ function can(t,o){return t<=2026.86?past(RLI,t)/100:(41.3+(Math.max(o.can,41.3)-
 function use(t,o){if(t<=2026.9)return past(BIZ,t)/100;var a=lo(.246);return lg(a+(lo(Math.max(o.use,24.7)/100)-a)*Math.min(1.6,(t-2026.9)/4.1))}
 function run(o){var R=[],c=o.cut/100,b=o.new/10;
  for(var i=0;i<=34;i++){var t=2022.5+i/4,p=R[Math.max(0,i-4)],early=.3*c*Math.min(1,Math.max(0,(t-2022.9)/3.6)),
-  g1=Math.max(early,can(t,o)*use(t,o)*c),g2=can(t-1,o)*can(t-1,o)*use(t-1,o)*c,
+  g1=Math.max(early,can(t,o)*use(t,o)*c),g2=Math.min(1,can(t-1,o)*can(t-1,o)*use(t-1,o)*c*(o.k||1)),
   g=[g1,g2,.9*(p?(25*p.g[0]+60*p.g[1])/85:0)],bk=p?p.g:[0,0,0],n=g.map(function(x,j){return Math.max(0,x-b*bk[j])});
   R.push({t:t,g:g,n:n,early:early>=g1,stop:(60*n[1]+15*n[2])/75*.7})}
  return R}
@@ -165,7 +183,11 @@ function street(R,y){var J=1-yr(R,y).n[0],land=.85*J,m=0,pm=0;
 function ord(a,n,s){var r=[];for(var i=0;i<n;i++)r.push(a+(i*s+3)%n);return r}
 var DO=[ord(75,25,7),ord(15,60,17),ord(0,15,4)];
 function empty(r){return r.n.map(function(x,j){return Math.round(LV[j]*x)})}
-var o={can:70,use:70,cut:60,new:3},R,Y=2029.5,timer=null;
+var o={can:70,use:70,cut:60,new:3},R,RL,RH,Y=2029.5,timer=null;
+/* the range: the same rules with the shakiest guesses nudged down and up */
+function nudge(d){return run({can:o.can,use:o.use,cut:Math.max(0,Math.min(100,o.cut+15*d)),new:Math.max(0,Math.min(10,o.new-2*d)),k:d<0?.5:1.25})}
+function tot(q,y){var e=empty(yr(q,y));return e[0]+e[1]+e[2]}
+function rng(y){var a=tot(RL,y),b=tot(RH,y);return a===b?''+a:a+' to '+b}
 /* ---------- charts ---------- */
 var NS='http://www.w3.org/2000/svg';
 function chart(id,w,h,label){var b=$(id);b.textContent='';var s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 0 '+w+' '+h);s.setAttribute('role','img');s.setAttribute('aria-label',label);b.appendChild(s);
@@ -176,6 +198,7 @@ function line(){var W=Math.max(300,Math.min(620,$('f-line').clientWidth||560)),H
  [2022,2026,2028,2030].forEach(function(v){a('text',{x:X(v+.5),y:H-8,'text-anchor':'middle'},v)});
  a('line',{x1:X(Y+.5),x2:X(Y+.5),y1:t,y2:H-b,style:'stroke:var(--mute);stroke-dasharray:3 3'});
  function path(j,st){a('path',{d:R.map(function(q,i){return (i?'L':'M')+X(q.t).toFixed(1)+' '+Yy(100*(1-q.n[j])).toFixed(1)}).join(''),fill:'none',style:st})}
+ (function(){var q=function(S,i){return X(S[i].t).toFixed(1)+' '+Yy(100*(1-S[i].n[0])).toFixed(1)},d='M',i;for(i=0;i<=34;i++)d+=(i?'L':'')+q(RL,i);for(i=34;i>=0;i--)d+='L'+q(RH,i);a('path',{d:d+'Z',style:'fill:var(--red);opacity:.14'})})();
  path(1,'stroke:var(--teal);stroke-width:2.5');path(0,'stroke:var(--red);stroke-width:3.5');
  var e=R[34],y0=Yy(100*(1-e.n[0])),y1=Yy(100*(1-e.n[1]));if(Math.abs(y0-y1)<30){var m=(y0+y1)/2;y0=m+15;y1=m-15}
  function lab(y,n,v,c){a('text',{x:W-r+9,y:y-1,style:'fill:var(--ink);font-weight:500'},n);a('text',{x:W-r+9,y:y+14,style:'fill:'+c},Math.round(v)+'%')}
@@ -220,9 +243,9 @@ function view(){var r=yr(R,Y),e=empty(r),off={},s=street(R,Y);
   el.dataset.b=red?'AI could take on much of this work. The person is still here.':!x?(firstGone[d]&&firstGone[d]<Y?'It emptied for a while, then the work came back.':'Someone still sits here.'):j===0?(r.early?'Nobody was fired. The company stopped hiring before the AI could really do the job.':'AI does the work this person would have learned on.'):j===1?'They left, or were let go, and the job went with them.':'There aren\'t enough people left to manage.'}
  var n=e[0]+e[1]+e[2];
  var pct=Math.round(100*reach(Y));
- $('f-co').textContent=pct+'% of the work is within AI\u2019s reach (red). '+(n?n+' of 100 desks are empty: '+e[0]+' first jobs, '+e[1]+' experienced, '+e[2]+(e[2]===1?' manager.':' managers.'):'All 100 desks are filled.');
- var Q=[],i;for(i=2026.5;i<=2030.5;i+=.5){var q=empty(yr(R,i));Q.push([i,q[0]+q[1]+q[2],Math.round(100*reach(i))])}
- $('f-soon').innerHTML='<p><span class="kr">Red: within reach.</span> Blank: gone. Black desk: untouched. Every six months, tap a bar.</p><div>'+Q.map(function(q){return '<button type="button" data-y="'+q[0]+'" class="'+(q[0]===Y?'on':'')+'" aria-label="'+lab(q[0])+': '+q[2]+' percent of work within reach, '+q[1]+' empty desks"><b>'+q[2]+'%</b><i style="height:'+Math.round(2+.8*q[2])+'px"><u style="height:'+Math.round(.8*q[1])+'px"></u></i><em>'+q[1]+'</em><small>'+(q[0]===2026.5?'now':(q[0]%1?'Dec':'Jun')+'<br>\u2019'+String(Math.floor(q[0])).slice(2))+'</small></button>'}).join('')+'</div>';
+ $('f-co').textContent=pct+'% of the work is within AI\u2019s reach (red). '+(n?'About '+n+' of 100 desks are empty: '+e[0]+' first jobs, '+e[1]+' experienced, '+e[2]+(e[2]===1?' manager.':' managers.'):'All 100 desks are filled.')+(Y>2026.5?' Nudge my guesses and it\u2019s '+rng(Y)+'.':'');
+ var Q=[],i;for(i=2026.5;i<=2030.5;i+=.5){var q=empty(yr(R,i));Q.push([i,q[0]+q[1]+q[2],Math.round(100*reach(i)),i>2026.5?rng(i).replace(' to ','\u2013'):''+(q[0]+q[1]+q[2])])}
+ $('f-soon').innerHTML='<p><span class="kr">Red: within reach.</span> Blank: gone. Black desk: untouched. Under each bar: empty desks out of 100, low to high. Tap a bar.</p><div>'+Q.map(function(q){return '<button type="button" data-y="'+q[0]+'" class="'+(q[0]===Y?'on':'')+'" aria-label="'+lab(q[0])+': '+q[2]+' percent of work within reach, '+q[3].replace('\u2013',' to ')+' empty desks"><b>'+q[2]+'%</b><i style="height:'+Math.round(2+.8*q[2])+'px"><u style="height:'+Math.round(.8*q[1])+'px"></u></i><em>'+q[3]+'</em><small>'+(q[0]===2026.5?'now':(q[0]%1?'Dec':'Jun')+'<br>\u2019'+String(Math.floor(q[0])).slice(2))+'</small></button>'}).join('')+'</div>';
  [].forEach.call($('f-soon').querySelectorAll('button'),function(el){el.onclick=function(){stop();Y=+el.dataset.y;view()}});
  var tk=TASK[Math.min(2026,Y)],A=100*can(Y+.5,o),B=100*use(Y+.5,o),fut=Y>2026.5;
  $('f-mo').textContent=fut?cap(lab(Y))+', on your answers.':'Today. The AI numbers are real. The desks are a guess.';
@@ -233,12 +256,17 @@ function view(){var r=yr(R,Y),e=empty(r),off={},s=street(R,Y);
   h.dataset.s=cap(lab(Y))+' · '+(st||'doing fine');
   h.dataset.b=b+(c&&LOCAL.indexOf(i)>=0?' Fewer people with office paychecks means fewer customers.':c?' A desk emptied, so a window went dark. The desk is outlined.':kid?' There was a first job with their name on it. The desk is outlined.':'');
   h.setAttribute('aria-label',h.dataset.h+', '+h.dataset.s)});
- $('f-st').textContent=word(s.kids.length)+' of 8 graduates '+(s.kids.length===1?'is':'are')+' back home. '+(s.lost?s.lost+' of 24 office paychecks '+(s.lost===1?'has':'have')+' stopped.':'Every office paycheck is coming in.')+(s.sale.length?' '+word(s.sale.length)+(s.sale.length===1?' house is':' houses are')+' for sale.':'');
+ $('f-st').textContent=word(s.kids.length)+' of 8 graduates '+(s.kids.length===1?'is':'are')+' back home. '+(s.lost?s.lost+' of 24 office paychecks '+(s.lost===1?'has':'have')+' stopped.':'Every office paycheck is coming in.')+(Y>2026.5&&street(RL,Y).lost!==street(RH,Y).lost?' The range is '+street(RL,Y).lost+' to '+street(RH,Y).lost+'.':'')+(s.sale.length?' '+word(s.sale.length)+(s.sale.length===1?' house is':' houses are')+' for sale.':'');
  $('f-t').value=Y;$('f-yr').textContent=cap(lab(Y));$('f-play').textContent=timer?'Pause':Y===2030.5?'Replay':'Play';line()}
+/* two streets: the reader's, and the same AI with different choices */
+function mini(id,s){$(id).innerHTML=baseH.map(function(b,i){var c=Math.min(2,(s.cnt[i]||0)+(s.slow&&LOCAL.indexOf(i)>=0?1:0)),k=s.kids.indexOf(i)>=0,D='#0b0e16',W='#ffcf70';
+ return '<svg viewBox="0 0 60 74" aria-hidden="true"><path d="M4 34 30 10 56 34z" fill="#1c2236"/><rect x="8" y="33" width="44" height="35" fill="'+['#333c5c','#3b3a58','#2f4256'][i%3]+'"/><rect x="25" y="21" width="10" height="10" fill="'+(k?'#8fd6ff':D)+'"/><rect x="12" y="45" width="11" height="12" fill="'+(c>1?D:W)+'"/><rect x="37" y="45" width="11" height="12" fill="'+(c?D:W)+'"/><rect x="26" y="50" width="8" height="18" fill="#1c2236"/>'+(s.sale.indexOf(i)>=0?'<path d="M50 56v15" stroke="#f1ece0" stroke-width="1.6"/><rect x="40" y="51" width="20" height="10" rx="1" fill="#d4566a"/><text x="50" y="58.4" text-anchor="middle" font-size="6.4" font-weight="700" fill="#fff">SALE</text>':'')+'</svg>'}).join('')}
+function two(){var h=run({can:o.can,use:o.use,cut:20,new:8});[['a',R],['b',h]].forEach(function(q){var s=street(q[1],2030.5),n=tot(q[1],2030.5);mini('two-'+q[0],s);
+ $('two-'+q[0]+'t').textContent=word(s.kids.length)+' of 8 graduates back home. '+(s.lost?s.lost+' of 24 office paychecks stopped. ':'Every office paycheck still coming in. ')+n+' of 100 desks empty.'});if(o.cut===20&&o.new===8)$('two-bt').textContent='Your answers already lead here.'}
 function hl(i){document.querySelectorAll('.dk.hl').forEach(function(d){d.classList.remove('hl')});if(i==null)return;var s=street(R,Y);if((s.cnt[i]||s.kids.indexOf(i)>=0)&&LOCAL.indexOf(i)<0){var d=$('dk'+deskFor(i,s));if(d&&d.classList.contains('off'))d.classList.add('hl')}}
 document.querySelectorAll('.hs').forEach(function(h,i){['pointerenter','focus','click'].forEach(function(ev){h.addEventListener(ev,function(){hl(i)})});['pointerleave','blur'].forEach(function(ev){h.addEventListener(ev,function(e){if(e.pointerType!=='touch')hl(null)})})});
 function show(k,v){return k==='new'?v+' in 10':v+'%'}
-function calc(){R=run(o);emptied();NAMES.forEach(function(k){$('f-'+k).value=o[k];$('fo-'+k).textContent=show(k,o[k])});
+function calc(){R=run(o);RL=nudge(-1);RH=nudge(1);emptied();two();NAMES.forEach(function(k){$('f-'+k).value=o[k];$('fo-'+k).textContent=show(k,o[k])});
  var key=NAMES.map(function(k){return o[k]}).join();document.querySelectorAll('.picks button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===key)});picked(key);fit();ai();view()}
 function picked(key){var names={'70,70,20,8':'Compared with the middle one, the AI is the same. What people do with it is different, marked in red below. It doesn\'t match what\'s happened so far, so companies would have to change course.','70,70,60,3':'This is the one the others are compared with. Change an answer below and it turns red.','90,90,70,1':'Compared with the middle one, all four answers are different.','95,95,85,0':'This is the extreme. It\'s already harsher than what\'s happened so far.'};
  $('f-pickn').textContent=names[key]||'These are your own answers now. Anything in red is different from the middle one.';
@@ -251,9 +279,10 @@ $('f-t').addEventListener('input',function(){stop();Y=+this.value;view()});
 /* ---------- walkthrough ---------- */
 var ST=[['t-pick','t-pick','Start with a story','Each box is a different guess about what happens next. Tapping one just fills in the four answers below for you.'],
 ['t-sl','t-sl','These are the four answers','The first two are about the AI. The last two are about what people do with it. The small line on a slider is where that number is today, and red means it\'s different from the middle one.'],
-['t-ch','t-ch','See where it goes','Every dot is real data. The lines after 2026 are your answers. On the second chart, if the red line misses the dots, your answers don\'t match what\'s already happened.'],
+['t-ch','t-ch','See where it goes','Every dot is real data. The lines after 2026 are your answers. On the second chart, if the red line misses the dots, your answers don\'t match what\'s already happened. The shaded part is the range.'],
 ['t-film','t-film','Watch your version','This plays your four answers as a 70-second film. Try the hopeful one, then the one in this essay.'],
-['t-yr','t-yr','See who it hits','Move the year. An empty desk is a job that\'s gone, and a dark window is that paycheck at home. Tap a dark house and it outlines the desk it lost.']],si=0,tour=$('tour');
+['t-yr','t-yr','See who it hits','Move the year. An empty desk is a job that\'s gone, and a dark window is that paycheck at home. Tap a dark house and it outlines the desk it lost.'],
+['t-two','t-two','Now change the people, not the AI','Your street is on the left. On the right, the AI is just as good, but companies use it to help beginners.']],si=0,tour=$('tour');
 function step(n){document.querySelectorAll('.ton').forEach(function(e){e.classList.remove('ton')});si=n;var q=ST[n],e=$(q[1]);$('tn').textContent=(n+1)+' of '+ST.length;$('th').textContent=q[2];$('tb').textContent=q[3];$('tback').disabled=n===0;$('tnext').textContent=n===ST.length-1?'Done':'Next';tour.hidden=false;e.classList.add('ton');
  var h=e.getBoundingClientRect(),room=innerHeight-tour.offsetHeight-60,y=scrollY+h.top-Math.max(28,(room-h.height)/2);scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function endTour(){tour.hidden=true;document.querySelectorAll('.ton').forEach(function(e){e.classList.remove('ton')});$('f-tour').focus({preventScroll:true})}
@@ -279,7 +308,7 @@ function story(){var e=R[34],s=street(R,2030.5),em=empty(e),n=em[0]+em[1]+em[2],
  [31,35,now>.05?'The first jobs go quiet first. Nobody\'s fired. They just stop hiring.':'At first, almost nothing looks different.'],
  [35,39.4,e.n[1]>=.08?'Then the people who would have trained them.':'The experienced people mostly stay.'],
  [39.4,43,team<=7?'A team of nine is now a team of '+W[team]+'.':'The teams are still together. Much of their work isn\'t safe.'],
- [43,46.4,'By the end of 2029, '+Math.round(100*reach(2029.5))+'% of the work is within reach. '+(n29?n29+' of 100 desks are empty.':'Every desk is still filled.')],
+ [43,46.4,'By the end of 2029, '+Math.round(100*reach(2029.5))+'% of the work is within reach. '+(tot(RH,2029.5)?(rng(2029.5)+' of 100 desks are empty.'):'Every desk is still filled.')],
  [46.4,49.4,'Everybody at those desks lives somewhere.'],
  [49.4,52.8,s.kids.length>=3?'\u201cIt\'s just a tough market.\u201d':'\u201cSophie got an offer!\u201d'],
  [52.8,56.4,s.cnt[4]?'\u201cBad luck about Mark.\u201d':s.lost>=1?'\u201cBad luck about the Nguyens.\u201d':'\u201cRemember when everyone was panicking?\u201d'],
@@ -341,7 +370,7 @@ function homes(w,h,top,bot,tall,al){var f=cl((T-48.6)/10.6),yf=2026.5+4*f,y=Math
   win(25,21,10,10,COOL,kid?1:0);win(12,45,11,12,WARM,fl(2));win(37,45,11,12,WARM,fl(1));
   if(i===4){G.globalAlpha=al*ez((T-48.6)/.8);tx('Sophie and Mark',30,5,8.4,INK,'center','m');G.globalAlpha=al}
   if(s.sale.indexOf(i)>=0){G.fillStyle=INK;G.fillRect(49,56,1.6,15);G.fillStyle='#d4566a';G.fillRect(39,50,22,11);tx('SALE',50,58.3,7,'#fff')}G.restore()}}
-function card(w,h,top,bot,tall,al){var s=P.s,rows=[[Math.round(100*(1-P.e.n[0]))+'%','of first jobs left'],[s.lost+' of 24','office paychecks stopped'],[s.kids.length+' of 8','graduates back home']],H=(bot-top-70)/3,big=Math.min(H*.62,w*.13,110);
+function card(w,h,top,bot,tall,al){G.globalAlpha=al;tx('A what-if from your answers, not a forecast',w/2,bot-2,tall?11:14,DIM,'center','m');var s=P.s,rows=[[Math.round(100*(1-P.e.n[0]))+'%','of first jobs left'],[s.lost+' of 24','office paychecks stopped'],[s.kids.length+' of 8','graduates back home']],H=(bot-top-70)/3,big=Math.min(H*.62,w*.13,110);
  rows.forEach(function(r,i){G.globalAlpha=al*ez((T-60.4-i*.7)/.6);var y=top+H*(i+.62);if(tall){tx(r[0],w/2,y,big*1.1,i===0?'#e07a86':i===1?WARM:COOL);tx(r[1],w/2,y+26,16,INK,'center','m')}else{tx(r[0],w/2-18,y,big,i===0?'#e07a86':i===1?WARM:COOL,'right');tx(r[1],w/2+18,y-big*.12,Math.min(24,w*.02),INK,'left','m')}})}
 function tick(n){if(!on)return;T=Math.min(END,T+Math.min(.1,(n-last)/1000));last=n;if(T>=END)on=false;draw();if(on)requestAnimationFrame(tick)}
 function go(){if(T>=END)T=0;on=true;last=performance.now();draw();requestAnimationFrame(tick)}
