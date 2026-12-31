@@ -145,7 +145,7 @@ That isn't the whole forecast. The paper he wrote with two colleagues also finds
 
 Look at where all of this hits first: work where you can check the answer. That's the junior's work. The judgment calls are the senior's. *The gap is closing from the bottom up,* and the father is standing on the rung above the daughter's.
 
-**Now look at the company furthest down this road.** Anthropic makes Claude, the AI I've used for a number of things, from building that hedge fund's terminal to researching, refining and hosting this essay online. In early 2025, Claude wrote a few percent of the company's code. In December, one of its lead engineers said it's [close to 100%](https://simonwillison.net/2026/Dec/23/).
+**Now look at the company furthest down this road.** In early 2025, Anthropic's own AI, Claude, wrote a few percent of its code. In December, one of its lead engineers said it's [close to 100%](https://simonwillison.net/2026/Dec/23/).
 
 The company is still hiring. In under two years, its staff grew more than [five times over](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm). That sounds like it cuts against me, *so look at who's doing the work.* By October it had about 5,300 employees and [about 43,000 AI agents](https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees) running at once on its main system. That's eight for every person, and it's the low count. This fall, the research group METR counted [about 50,000 *teams* of agents](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) working in any given hour. **That's about nine teams of AI for every employee.**
 
